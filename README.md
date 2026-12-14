@@ -1,5 +1,7 @@
 # NS4KGE Knowledge Graph
 
+> **V3 (branch `v3`, in progress):** `kg/ns4kge_kg_v3.ttl` with its validation in `validation/v3/` and statistics in `reports/v3/`; see `CHANGELOG.md`. The rest of this README describes V2.
+
 Instantiated knowledge graph built from the NS4KGE ontology and the NS4KGE extraction pipeline.
 
 ## Contents
