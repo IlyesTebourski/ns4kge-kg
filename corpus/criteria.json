@@ -1,0 +1,142 @@
+{
+  "_readme": "Closed lists used by scripts/validate.py (criteria C1-C5). Python regular expressions applied to the lower-cased full text.",
+  "taches": {
+    "link_prediction": "link prediction|link-prediction",
+    "kg_completion": "knowledge (graph|base) completion|\\bkgc\\b|\\bkbc\\b",
+    "entity_prediction": "entity prediction|tail prediction|head prediction",
+    "relation_prediction": "relation prediction",
+    "triple_classification": "triple classification|triplet classification|fact classification",
+    "entity_alignment": "entity alignment",
+    "kg_reasoning": "knowledge graph reasoning|kg reasoning"
+  },
+  "datasets": {
+    "classique": {
+      "FB15k-237": "fb\\s?15k[\\s_-]?237(?![\\s_-]*v[1-4])(?![\\s_-]*-?img)",
+      "FB15k": "fb\\s?15k(?![\\s_-]?237)(?![\\s_-]*-?img)",
+      "WN18RR": "wn\\s?18[\\s_-]?rr(?![\\s_-]*v[1-4])",
+      "WN18": "wn\\s?18(?![\\s_-]?rr)(?![\\s_-]*-?img)",
+      "YAGO3-10": "yago\\s?3[\\s_-]?10",
+      "NELL-995": "nell[\\s_-]?995(?![\\s_-]*v[1-4])",
+      "Kinship": "\\bkinship\\b",
+      "UMLS": "\\bumls\\b",
+      "Nations": "\\bnations\\b",
+      "CoDEx": "\\bcodex[\\s_-]?(s|m|l|small|medium|large)\\b|\\bcodex\\b",
+      "DB100K": "db\\s?100k",
+      "Wikidata5M": "wikidata\\s?5m",
+      "ogbl-wikikg2": "wikikg2|wikikg90m",
+      "ogbl-biokg": "ogbl[\\s_-]?biokg",
+      "FB13": "\\bfb\\s?13\\b",
+      "WN11": "\\bwn\\s?11\\b",
+      "Countries": "\\bcountries[\\s_-]?s[1-3]\\b",
+      "Hetionet": "\\bhetionet\\b",
+      "DBpedia50/500": "dbpedia\\s?50k?\\b|dbpedia\\s?500k?\\b"
+    },
+    "inductif": {
+      "splits GraIL v1-v4": "(fb\\s?15k[\\s_-]?237|fb\\s?237|wn\\s?18[\\s_-]?rr|nell[\\s_-]?995|nell)[\\s_-]*v[1-4]\\b",
+      "ILPC 2022": "\\bilpc\\b",
+      "InGram splits": "\\b(fb|wk|nl)[\\s_-](0|25|50|75|100)\\b"
+    },
+    "multimodal": {
+      "FB15k-237-IMG": "fb\\s?15k[\\s_-]?237[\\s_-]*img",
+      "FB15k-IMG": "fb\\s?15k[\\s_-]*img",
+      "WN9-IMG": "wn\\s?9[\\s_-]*img",
+      "WN18-IMG": "wn\\s?18[\\s_-]*img",
+      "DB15K": "\\bdb\\s?15k\\b",
+      "MKG-W/Y": "\\bmkg[\\s_-]?(w|y)\\b",
+      "FB-IMG": "\\bfb[\\s_-]img\\b"
+    },
+    "temporel": {
+      "ICEWS": "\\bicews\\s?(14|05[\\s_-]?15|18)?\\b",
+      "GDELT": "\\bgdelt\\b",
+      "YAGO11k": "yago\\s?11k",
+      "Wikidata12k": "wikidata\\s?12k"
+    },
+    "alignement": {
+      "DBP15K": "\\bdbp\\s?15k\\b",
+      "DWY100K": "\\bdwy\\s?100k\\b",
+      "SRPRS": "\\bsrprs\\b",
+      "OpenEA": "\\bopenea\\b"
+    }
+  },
+  "metriques": {
+    "MRR": "\\bmrr\\b|mean reciprocal rank",
+    "MR": "mean rank\\b",
+    "Hits@k": "hits?\\s?@\\s?\\d+|\\bh@\\s?\\d+|hits?\\s?at\\s?\\d+|hits?@\\s?k",
+    "Accuracy": "\\baccuracy\\b|\\bacc\\.",
+    "AUC": "\\bauc\\b|auc[\\s_-]?pr|auc[\\s_-]?roc|\\bauprc\\b|\\bauroc\\b|area under the (precision|roc|curve)",
+    "MAP": "\\bmap\\b|mean average precision",
+    "Precision/Recall/F1": "\\bf1\\b|precision@\\d+"
+  },
+  "metriques_sensible_casse": {
+    "MR": "\\bMR\\b"
+  },
+  "baselines": [
+    "TransE",
+    "TransH",
+    "TransR",
+    "TransD",
+    "TransG",
+    "TranSparse",
+    "DistMult",
+    "ComplEx",
+    "RotatE",
+    "ConvE",
+    "ConvKB",
+    "TuckER",
+    "RESCAL",
+    "HolE",
+    "SimplE",
+    "QuatE",
+    "HAKE",
+    "PairRE",
+    "CompGCN",
+    "R-GCN",
+    "RGCN",
+    "KG-BERT",
+    "SimKGC",
+    "NBFNet",
+    "GraIL",
+    "CrossE",
+    "ANALOGY",
+    "CP",
+    "MuRP",
+    "AttH",
+    "BoxE",
+    "InteractE",
+    "KBGAN",
+    "IGAN",
+    "NSCaching",
+    "SANS",
+    "KG2E",
+    "TorusE",
+    "Rotate3D",
+    "DualE",
+    "GIE",
+    "HousE",
+    "CompoundE",
+    "NodePiece",
+    "StAR",
+    "KEPLER",
+    "LinkBERT"
+  ],
+  "baselines_ns": [
+    "uniform",
+    "bernoulli",
+    "self-adversarial",
+    "adversarial sampling",
+    "random sampling",
+    "kbgan",
+    "igan",
+    "nscaching",
+    "sans",
+    "mdncaching"
+  ],
+  "comparaison": "baselines?|compared (with|to|against)|comparison with|outperform|state-of-the-art|sota",
+  "fin_du_corps": "^\\s*(\\d+\\.?\\s*)?(references|bibliography|r eferences)\\s*$",
+  "debut_annexe": "^\\s*(appendix|appendices|supplementary material|technical appendix|[a-h]\\s*[.:]?\\s+(additional|experiment|implementation|detail|hyper|proof|dataset|result|further))",
+  "regles": {
+    "min_baselines": 2,
+    "min_tableaux_resultats": 1,
+    "fenetre_tableau": 1500
+  }
+}

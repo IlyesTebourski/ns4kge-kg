@@ -7,6 +7,7 @@ Instantiated knowledge graph built from the NS4KGE ontology and the NS4KGE extra
 ## Contents
 - `kg/ns4kge_populated.ttl` is the assembled RDF/Turtle graph used for validation and querying.
 - `per_article/` contains generated per-article JSON and TTL outputs.
+- `corpus/` documents the selection of the 217 articles of the V3 graph: screening decisions, candidates, full-text criteria C1–C5 with per-article verdicts, and the scripts.
 - `provenance/manifest.json` records ontology, pipeline, prompt, model, and source-corpus metadata.
 - `provenance/sources.csv` records article-level source metadata, source DOIs or URLs where available, and local source-file checksums without publishing source paper text.
 - `reports/` contains validation, query, source-audit, and data-quality outputs used by the paper.
