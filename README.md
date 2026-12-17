@@ -4,7 +4,7 @@ Experimental configurations reported in scientific articles on negative sampling
 knowledge graph embeddings (KGE), extracted by the NS4KGE extraction pipeline and described with
 the NS4KGE ontology V3, with PROV-O provenance.
 
-Version **3.0.0** (ESWC 2027). DOI: *to be assigned by Zenodo on release*. License: CC BY 4.0.
+Version **3.0.0** (ESWC 2027). DOI: [10.5281/zenodo.25319201](https://doi.org/10.5281/zenodo.25319201). License: CC BY 4.0.
 The V2 release used by the ISWC 2026 poster is tag `v1.0.2-paper` (DOI [10.5281/zenodo.20160636](https://doi.org/10.5281/zenodo.20160636)).
 
 ## Contents
