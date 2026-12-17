@@ -1,0 +1,73 @@
+Only Table 1 is a main results table; the unlabelled tables 3 and 4 are sweeps over the number of random vectors, so I skip them. Table 1 is on FB15K (dataset name taken from the caption). Values are averages over head and tail prediction, so they count as overall scores.
+
+**MR (lowest is best):**
+- DistMult 42
+- Then a tie at 47 between HolEx with 4 random 0/1 vectors and HolEx with 8 random 0/1 vectors.
+- That makes three kept: 42, 47, 47.
+
+**Hits@10 (highest is best):**
+- DistMult 89.3
+- HolEx with 16 vectors 88.6
+- HolEx with 8 vectors 87.9
+
+**MRR (highest is best):**
+- HolEx with 16 vectors 0.800
+- DistMult 0.798
+- HolEx with 8 vectors 0.786
+
+**Hits@5:** HolEx with 16 vectors 86.0, then 85.0 and 83.9 (8 and 4 vectors).
+
+**Hits@1:** HolEx with 16 vectors 75.0, then 73.1 and 69.8.
+
+**Names:** I keep the HolEx variants exactly as written in the table, because shortening them to "expanded holographic embeddings" would make different rows identical.
+
+**Models with no kept score get one extra row each:**
+- **RESCAL:** only score is MR 683 or Hits@10 44.1. Both rank last, so I take the first in table order, MR 683.
+- **TransE:** ranks better on MR (125) than on Hits@10 (47.1, near the bottom), so I take MR 125.
+- **TransR:** MR 77 is low-ranked, and Hits@10 68.7 is also low; I take MR 77.
+- **TransE + Rev:** treated as a separate model; MR 63.
+- **HolE (original):** Hits@10 73.9 and MRR 0.524 are both near the bottom; I take Hits@1 40.2.
+- **HolE (reimplementation, dim=256):** Hits@5 77.9 ranks 5th of 7, while its MR 51 ranks about 6th. I take Hits@5.
+- **HolE dim=150:** each of its scores ranks near the bottom; I take Hits@5 72.0.
+- **ProjE_listwise:** MR 53 ranks about 7th; Hits@5 78.1 ranks 4th. I take Hits@5 78.1.
+- **ProjE_wlistwise:** Hits@5 76.8 ranks 6th, and its MRR rank is similar; I take Hits@5.
+- **ProjE_pointwise:** Hits@5 74.8; I take it.
+- **ComplEx:** Hits@1 59.9 ranks 5th (after 75.0, 73.1, 69.8, 64.0); I take it.
+- **HolEx 2 vectors:** Hits@5 81.4 ranks 4th; Hits@1 64.0 also ranks 4th. I take Hits@5, as it comes first in table order.
+- **HolEx 8 Haar vectors:** Hits@10 86.7 ranks 5th; MR 51 ranks about 6th. I take Hits@10 86.7.
+- **PTransE:** the len-2 and len-3 rows are separate models. Len-2 MR 54 ranks around 8th; its Hits@10 83.4 ranks 7th or 8th. Len-3 has Hits@10 84.6 at 6th. I take Hits@10 for both, 83.4 and 84.6.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"42"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"HOLEX, 4 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"47"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"HOLEX, 8 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"47"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"89.3%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"HOLEX, 16 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"88.6%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"HOLEX, 8 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.9%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"HOLEX, 16 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.800"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.798"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"HOLEX, 8 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.786"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"HOLEX, 16 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"86.0%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"HOLEX, 8 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"85.0%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"HOLEX, 4 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"83.9%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"HOLEX, 16 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"75.0%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"HOLEX, 8 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"73.1%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"HOLEX, 4 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"69.8%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"RESCAL","NSMethod":"Unknown","EvaluationSetting":null,"result":"683"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"125"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"77"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransE + Rev","NSMethod":"Unknown","EvaluationSetting":null,"result":"63"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"HOLE (original, dim=150)","NSMethod":"Unknown","EvaluationSetting":null,"result":"40.2%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"HOLE (reimplementation, dim=150)","NSMethod":"Unknown","EvaluationSetting":null,"result":"72.0%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"HolE (reimplementation, dim=256)","NSMethod":"Unknown","EvaluationSetting":null,"result":"77.9%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"ProjE_listwise","NSMethod":"Unknown","EvaluationSetting":null,"result":"78.1%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"ProjE_wlistwise","NSMethod":"Unknown","EvaluationSetting":null,"result":"76.8%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"ProjE_pointwise","NSMethod":"Unknown","EvaluationSetting":null,"result":"74.8%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"59.9%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@5","KGEModel":"HOLEX, 2 random 0/1 vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"81.4%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"HOLEX, 8 Haar vectors","NSMethod":"Unknown","EvaluationSetting":null,"result":"86.7%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"PTransE (ADD, len-3 path)","NSMethod":"Unknown","EvaluationSetting":null,"result":"84.6%"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"PTransE (ADD, len-2 path)","NSMethod":"Unknown","EvaluationSetting":null,"result":"83.4%"}
+]}
+```

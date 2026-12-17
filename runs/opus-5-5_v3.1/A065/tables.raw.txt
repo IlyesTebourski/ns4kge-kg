@@ -1,0 +1,71 @@
+Results tables used: Table 4 (link prediction, filtered values only) and Table 7 (triple classification). The unlabelled table is skipped because it breaks scores down by relation category and direction. Tables 1, 3 and 6 are skipped as complexity and hyperparameter tables.
+
+**Link prediction, WN18, MR (filtered)**
+- TransD (bern) 212 is best.
+- TransR (unif) 219 is second.
+- TransR (bern) 225 is third.
+
+**Link prediction, WN18, Hits@10 (filtered)**
+- lppTransD (bern) 94.3 is best.
+- lppTransD (unif) 93.6 is second.
+- lppTransR (bern) 92.8 is third.
+
+**Link prediction, FB15K, MR (filtered)**
+- TransD (unif) 67 is best.
+- lppTransD (unif) 69 is second.
+- TransR (bern) 77 is third.
+
+**Link prediction, FB15K, Hits@10 (filtered)**
+- lppTransD (bern) 78.7 is best.
+- lppTransD (unif) 77.4 is second.
+- TransD (bern) 77.3 is third.
+
+**Triple classification, WN11, Accuracy**
+- TransD (bern) 86.4 is best.
+- lppTransD (bern) 86.2 is second.
+- lppTransD (unif) 86.1 is third.
+
+**Triple classification, FB13, Accuracy**
+- TransD (bern) 89.1 is best.
+- lppTransD (bern) 88.6 is second.
+- lppTransD (unif) 86.6 is third.
+
+**Triple classification, FB15K, Accuracy**
+- lppTransD (bern) 85.3 is best.
+- TransD (bern) 84.8 is second.
+- lppTransD (unif) 84.7 is third.
+
+**Models and methods with no kept score (step 3)**
+- TransE, TransH, lppTransE and lppTransR lack a kept score, except that lppTransR (bern) is already kept on WN18 Hits@10. The bern and unif methods are both covered.
+- **TransE:** the best-ranked placement is FB15K Hits@10 at 47.1, but that ranks last. On WN18 Hits@10, TransE scores 89.2. The values above it are 94.3, 93.6, 92.8, 92.7, 92.7, 92.5, 92.2, 92.0 and 91.7, so 89.2 ranks 10th. On WN18 MR, 251 ranks 7th behind 212, 219, 225, 229, 232 and 238. On Triple classification WN11, TransE has two scores tied at 75.9, which rank last. On FB13, TransE (bern) 81.5 ranks 9th. On FB15K accuracy, it ranks last. The best is therefore WN18 MR at rank 7.
+- **TransH:** on FB15K MR, unif 84 ranks behind 67, 69, 77, 78, 78, 78 and 79, i.e. 8th. On FB13 accuracy, bern 83.3 ranks behind 89.1, 88.6, 86.6, 85.9 and 83.4, i.e. 6th. On WN18 MR, unif 301 ranks around 10th. The best is FB13 TransH (bern) 83.3.
+- **lppTransE:** on FB13, bern 83.4 ranks 5th. On FB15K Hits@10, it ranks behind 78.7, 77.4, 77.3, 77.2, 74.4 and 74.2, i.e. 7th. On WN11, 81.3 ranks 7th. On FB15K accuracy, bern 83.6 ranks behind 85.3, 84.8, 84.7, 84.6 and 84.2, i.e. 6th. On FB15K MR, unif 78 is tied at 4th. The best is FB13 accuracy at rank 5.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransD","NSMethod":"bern","EvaluationSetting":null,"result":"212"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransR","NSMethod":"unif","EvaluationSetting":null,"result":"219"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransR","NSMethod":"bern","EvaluationSetting":null,"result":"225"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"lppTransD","NSMethod":"bern","EvaluationSetting":null,"result":"94.3%"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"lppTransD","NSMethod":"unif","EvaluationSetting":null,"result":"93.6%"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"lppTransR","NSMethod":"bern","EvaluationSetting":null,"result":"92.8%"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransD","NSMethod":"unif","EvaluationSetting":null,"result":"67"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"lppTransD","NSMethod":"unif","EvaluationSetting":null,"result":"69"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransR","NSMethod":"bern","EvaluationSetting":null,"result":"77"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"lppTransD","NSMethod":"bern","EvaluationSetting":null,"result":"78.7%"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"lppTransD","NSMethod":"unif","EvaluationSetting":null,"result":"77.4%"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"TransD","NSMethod":"bern","EvaluationSetting":null,"result":"77.3%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"TransD","NSMethod":"bern","EvaluationSetting":null,"result":"86.4%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"lppTransD","NSMethod":"bern","EvaluationSetting":null,"result":"86.2%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"lppTransD","NSMethod":"unif","EvaluationSetting":null,"result":"86.1%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"TransD","NSMethod":"bern","EvaluationSetting":null,"result":"89.1%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"lppTransD","NSMethod":"bern","EvaluationSetting":null,"result":"88.6%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"lppTransD","NSMethod":"unif","EvaluationSetting":null,"result":"86.6%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB15K","Metric":"Accuracy","KGEModel":"lppTransD","NSMethod":"bern","EvaluationSetting":null,"result":"85.3%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB15K","Metric":"Accuracy","KGEModel":"TransD","NSMethod":"bern","EvaluationSetting":null,"result":"84.8%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB15K","Metric":"Accuracy","KGEModel":"lppTransD","NSMethod":"unif","EvaluationSetting":null,"result":"84.7%"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"251"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"TransH","NSMethod":"bern","EvaluationSetting":null,"result":"83.3%"},
+{"sourceTable":"Table 7","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"lppTransE","NSMethod":"bern","EvaluationSetting":null,"result":"83.4%"}
+]}
+```

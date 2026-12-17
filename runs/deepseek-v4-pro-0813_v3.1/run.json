@@ -1,0 +1,46 @@
+{
+  "run_id": "deepseek-v4-pro-0813_v3.1",
+  "model_config": {
+    "name": "deepseek-v4-pro-0813",
+    "provider": "openai-compatible",
+    "model": "deepseek/deepseek-v4-pro-0813",
+    "max_tokens": 64000,
+    "effort": null,
+    "temperature": 0,
+    "top_p": null,
+    "seed": 0,
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "extra": {},
+    "extra_body": {
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "low"
+      },
+      "usage": {
+        "include": true
+      }
+    },
+    "note": "",
+    "price_usd_per_mtok": {}
+  },
+  "prompt_version": "3.1",
+  "prompts": {
+    "body": {
+      "file": "body_v3.1.txt",
+      "sha256": "566bc2e77a3eabd624ed3cb30a952ef27af75aa80e14268d2acb6aae465ef1a1"
+    },
+    "tables": {
+      "file": "tables_v3.1.txt",
+      "sha256": "ed3de4ea4f62d39c8b52e4a03d28da8edd1d49c9b5e19e5abf9605b07dcefb30"
+    }
+  },
+  "pipeline_version": "c15d6ca61d1b3fa3165374bd70fdf53de51e72ad",
+  "created_utc": "2026-12-10T15:01:12+00:00"
+}

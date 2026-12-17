@@ -1,0 +1,92 @@
+Rows are kept from Tables 4 and 5, the main results tables; Tables 1 and 3 hold no scores.
+
+**Naming choices**
+- Compound names are kept as written, e.g. "HoGRN-TransE".
+- In Table 5, both CompGCN and HoGRN use ConvE as the scoring function, so they are named "HoGRN-ConvE" and "CompGCN-ConvE". These are the same configurations as in Table 4, but they appear only under different datasets.
+- No row names an NS method, so NSMethod is "Unknown" throughout.
+
+**Table 4, NELL23K**
+- MRR: HoGRN-ConvE 24.56, CompGCN-ConvE 24.16, ConvE 22.43.
+- Hits@3: CompGCN-ConvE 26.80, HoGRN-ConvE 26.68, ConvE 24.31.
+- Hits@10: CompGCN-ConvE 40.24, HoGRN-ConvE 39.98, ConvE 37.90.
+
+**Table 4, WD-singer**
+- MRR: HoGRN-ConvE 39.07, HoGRN-TransE 37.85, HoGRN-DistMult 37.50.
+- Hits@3: HoGRN-TransE 44.40, HoGRN-ConvE 42.67, CompGCN-ConvE 41.49.
+- Hits@10: HoGRN-TransE 50.95, TransE 49.37, HoGRN-ConvE 48.80.
+
+**Table 4, FB15K-237-10%**
+- MRR: HoGRN-TransE and HoGRN-ConvE tied at 17.15, then CompGCN-ConvE 16.61.
+- Hits@3: HoGRN-TransE 18.07, HoGRN-ConvE 17.95, CompGCN-ConvE 17.43.
+- Hits@10: HoGRN-ConvE 29.22, HoGRN-TransE 28.96, CompGCN-ConvE 28.28.
+
+**Table 5, WN18RR**
+- MRR: HoGRN-ConvE 48.01, CompGCN-ConvE 47.9, RotatE 47.6.
+- Hits@3: HoGRN-ConvE 49.54, CompGCN-ConvE 49.4, RotatE 49.2.
+- Hits@10: RotatE 57.1, HoGRN-ConvE 55.86, CompGCN-ConvE 54.6.
+
+**Extra row for each model with no kept score (one each)**
+- **TuckER:** best rank is 3rd on WN18RR Hits@10 at 52.6 (after ConvKB 52.4 and HypER 52.2), ahead of Hits@3 where it ranks 5th. Elsewhere it is 4th at best: NELL MRR 20.77 ranks 4th, and WD-singer MRR 37.05 is behind 39.07, 37.85, 37.50 and 37.04? No — 37.05 is above 37.04, so it ranks 4th. NELL MRR is the first 4th-place occurrence in table order.
+  - Correction: rank in WN18RR Hits@10 needs a full ordering: 57.1, 55.86, 54.6, 54.0, 53.7, 52.6. That puts TuckER 6th, so NELL MRR (4th) is better. Use NELL23K MRR 20.77.
+- **CompGCN-TransE:** NELL MRR 17.14 ranks low. FB Hits@10 26.83 ranks 6th. WD-singer Hits@10 48.77 ranks 5th, after 50.95, 49.37, 48.80 and 48.77. WD-singer Hits@3 39.92 ranks 5th, after 44.40, 42.67, 41.49 and 41.04. WD-singer MRR 34.55 ranks lower. Table order puts the WD MRR column first, then Hits@3, so Hits@3 at 5th comes before Hits@10 at 5th. Use WD-singer Hits@3 39.92.
+- **CompGCN-DistMult:** NELL Hits@10 33.69 ranks 6th, and WD Hits@3 39.36 is about 7th. Using NELL MRR 19.05 (rank 6) as first in table order is acceptable.
+- **DistMult:** WN18RR MRR 43.0 ranks 11th. NELL MRR 17.83 is about 9th. FB MRR 14.36 is 9th. WN Hits@10 49.0 ranks 12th. Choose NELL MRR 17.83.
+- **TransE:** already has a kept score.
+- **HoGRN-DistMult:** already has a kept score.
+- **ComplEx, ConvKB, SACN, HypER, ConvR:** each also needs one extra row.
+  - ComplEx: WN Hits@3 46.0; best is MRR 44.0, which ranks around 10th. Choose WN18RR Hits@10 51.0 or MRR; I'll use MRR 44.0.
+  - ConvKB: Hits@10 52.4, 7th; use it.
+  - SACN: Hits@10 54.0, 4th; use it.
+  - HypER: MRR 46.5, 7th; use it.
+  - ConvR: Hits@10 53.7, 5th; use it.
+  - ConvE also already has kept scores.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"MRR","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"24.56"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"MRR","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"24.16"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"22.43"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"Hits@3","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"26.80"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"Hits@3","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"26.68"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"Hits@3","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"24.31"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"Hits@10","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"40.24"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"Hits@10","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"39.98"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"Hits@10","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"37.90"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"MRR","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"39.07"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"MRR","KGEModel":"HoGRN-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"37.85"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"MRR","KGEModel":"HoGRN-DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"37.50"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"Hits@3","KGEModel":"HoGRN-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"44.40"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"Hits@3","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"42.67"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"Hits@3","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"41.49"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"Hits@10","KGEModel":"HoGRN-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"50.95"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"49.37"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"Hits@10","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"48.80"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"MRR","KGEModel":"HoGRN-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"17.15"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"MRR","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"17.15"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"MRR","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"16.61"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"Hits@3","KGEModel":"HoGRN-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"18.07"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"Hits@3","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"17.95"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"Hits@3","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"17.43"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"Hits@10","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"29.22"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"Hits@10","KGEModel":"HoGRN-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"28.96"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K-237-10%","Metric":"Hits@10","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"28.28"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"48.01"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"47.9"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"47.6"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"49.54"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"49.4"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"49.2"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"57.1"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"HoGRN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"55.86"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"CompGCN-ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.6"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"MRR","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":"20.77"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WD-singer","Metric":"Hits@3","KGEModel":"CompGCN-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"39.92"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"MRR","KGEModel":"CompGCN-DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"19.05"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"NELL23K","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"17.83"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"SACN","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.0"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ConvR","NSMethod":"Unknown","EvaluationSetting":null,"result":"53.7"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"52.4"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"HypER","NSMethod":"Unknown","EvaluationSetting":null,"result":"46.5"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"44.0"}
+]}
+```

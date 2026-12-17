@@ -1,0 +1,1400 @@
+{
+ "article": "A014",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "98.03%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "transe",
+    "affinity-dependent-negative-sampling",
+    "98.03"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "68.91%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-1",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "68.91"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "73.63%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-1",
+    "distmult",
+    "distributional-negative-sampling",
+    "73.63"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "58.74%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "mrr",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "58.74"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "TransE",
+    "ns": "Distributional Negative Sampling",
+    "val": "56.81%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "transe",
+    "distributional-negative-sampling",
+    "56.81"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "Random Negative Sampling",
+    "val": "3"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mr",
+    "transe",
+    "uniform-negative-sampling",
+    "3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "99.75%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-10",
+    "distmult",
+    "distributional-negative-sampling",
+    "99.75"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "99.520%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-10",
+    "distmult",
+    "uniform-negative-sampling",
+    "99.52"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "MR",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "5"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "mr",
+    "distmult",
+    "distributional-negative-sampling",
+    "5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "85.94%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-10",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "85.94"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@3",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "86.32%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-3",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "86.32"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "100.00%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-10",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "1E+2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "80.21%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "transe",
+    "affinity-dependent-negative-sampling",
+    "80.21"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "85.38%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-10",
+    "distmult",
+    "uniform-negative-sampling",
+    "85.38"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "85.94%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-10",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "85.94"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@5",
+    "model": "TransE",
+    "ns": "Random Negative Sampling",
+    "val": "93.95%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-5",
+    "transe",
+    "uniform-negative-sampling",
+    "93.95"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "48.45%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "mrr",
+    "distmult",
+    "uniform-negative-sampling",
+    "48.45"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "Distributional Negative Sampling",
+    "val": "3"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mr",
+    "transe",
+    "distributional-negative-sampling",
+    "3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@3",
+    "model": "TransE",
+    "ns": "Distributional Negative Sampling",
+    "val": "86.76%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-3",
+    "transe",
+    "distributional-negative-sampling",
+    "86.76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@5",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "93.78%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-5",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "93.78"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "MR",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "2"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "mr",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@3",
+    "model": "TransE",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "95.54%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-3",
+    "transe",
+    "affinity-dependent-negative-sampling",
+    "95.54"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "TransE",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "64.45%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "transe",
+    "affinity-dependent-negative-sampling",
+    "64.45"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@3",
+    "model": "TransE",
+    "ns": "Random Negative Sampling",
+    "val": "88.12%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-3",
+    "transe",
+    "uniform-negative-sampling",
+    "88.12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "49.50%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-1",
+    "distmult",
+    "uniform-negative-sampling",
+    "49.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Random Negative Sampling",
+    "val": "97.13%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "transe",
+    "uniform-negative-sampling",
+    "97.13"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "MR",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "2"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "mr",
+    "distmult",
+    "distributional-negative-sampling",
+    "2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@3",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "76.12%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-3",
+    "distmult",
+    "uniform-negative-sampling",
+    "76.12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Distributional Negative Sampling",
+    "val": "96.44%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "transe",
+    "distributional-negative-sampling",
+    "96.44"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "44.88%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-1",
+    "distmult",
+    "distributional-negative-sampling",
+    "44.88"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@5",
+    "model": "TransE",
+    "ns": "Distributional Negative Sampling",
+    "val": "92.06%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-5",
+    "transe",
+    "distributional-negative-sampling",
+    "92.06"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "57.19%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "mrr",
+    "distmult",
+    "distributional-negative-sampling",
+    "57.19"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@3",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "88.06%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-3",
+    "distmult",
+    "distributional-negative-sampling",
+    "88.06"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@3",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "61.87%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-3",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "61.87"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@5",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "65.27%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-5",
+    "distmult",
+    "uniform-negative-sampling",
+    "65.27"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "MR",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "3"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "mr",
+    "distmult",
+    "uniform-negative-sampling",
+    "3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "63.69%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "distmult",
+    "distributional-negative-sampling",
+    "63.69"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "71.15%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "distmult",
+    "distributional-negative-sampling",
+    "71.15"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "33.43%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-1",
+    "distmult",
+    "uniform-negative-sampling",
+    "33.43"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "65.34%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "mrr",
+    "distmult",
+    "uniform-negative-sampling",
+    "65.34"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@3",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "54.24%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-3",
+    "distmult",
+    "uniform-negative-sampling",
+    "54.24"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@3",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "61.78%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-3",
+    "distmult",
+    "distributional-negative-sampling",
+    "61.78"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "79.48%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "mrr",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "79.48"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "MR",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "5"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "mr",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Distributional Negative Sampling",
+    "val": "72.90%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "transe",
+    "distributional-negative-sampling",
+    "72.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@5",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "88.31%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-5",
+    "distmult",
+    "uniform-negative-sampling",
+    "88.31"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@5",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "71.09%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-5",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "71.09"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@5",
+    "model": "TransE",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "97.05%"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-5",
+    "transe",
+    "affinity-dependent-negative-sampling",
+    "97.05"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@5",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "71.09%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-5",
+    "distmult",
+    "distributional-negative-sampling",
+    "71.09"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "2"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mr",
+    "transe",
+    "affinity-dependent-negative-sampling",
+    "2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "MR",
+    "model": "DistMult",
+    "ns": "Random Negative Sampling",
+    "val": "6"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "mr",
+    "distmult",
+    "uniform-negative-sampling",
+    "6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "82.32%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "mrr",
+    "distmult",
+    "distributional-negative-sampling",
+    "82.32"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Affinity Dependent Negative Sampling",
+    "val": "47.63%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-1",
+    "distmult",
+    "affinity-dependent-negative-sampling",
+    "47.63"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Kinship",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "83.80%"
+   },
+   "key": [
+    "link-prediction",
+    "kinship",
+    "hits-10",
+    "distmult",
+    "distributional-negative-sampling",
+    "83.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "Nations",
+    "metric": "Hits@5",
+    "model": "DistMult",
+    "ns": "Distributional Negative Sampling",
+    "val": "94.53%"
+   },
+   "key": [
+    "link-prediction",
+    "nations",
+    "hits-5",
+    "distmult",
+    "distributional-negative-sampling",
+    "94.53"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 3759,
+   "output_tokens": 252,
+   "reasoning_tokens": 186,
+   "cost_usd": 0.011916,
+   "latency_s": 3.63,
+   "text": "[\n  {\n    \"id\": 9,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"DistMult ADNS Hits@10 is 100.00% for Nations; 85.94% is for Kinship.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 9,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "DistMult ADNS Hits@10 is 100.00% for Nations; 85.94% is for Kinship."
+  }
+ ]
+}

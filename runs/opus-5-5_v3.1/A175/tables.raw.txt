@@ -1,0 +1,45 @@
+Table 3 holds hyperparameters, so it is skipped. Table 4 is the only results table.
+
+**Rows in Table 4**
+- Yang et al. [29] baseline rows: the caption says these use corrupting positive instances. They are therefore given NSMethod "Corrupting positive instances".
+- "near miss" maps to "Near Miss sampling".
+- "corrupt" also maps to "Corrupting positive instances".
+- This creates duplicate (model, NS method) combinations on WN18, which step 1 resolves by keeping the best score.
+
+**FB15k, MRR**
+- Scores: near miss gives DistMult 0.46, RESCAL 0.42, TransE 0.37; corrupt (Yang) gives 0.35, 0.31, 0.32.
+- Top 3: DistMult 0.46, RESCAL 0.42, TransE 0.37 (all Near Miss).
+
+**FB15k, Hits@10**
+- Top 3: 70.64, 64.34, 62.97 (all Near Miss).
+
+**WN18, MRR**
+- DistMult with corrupt: Yang 0.83 vs. ours 0.82, so keep 0.83.
+- RESCAL with corrupt: 0.92 vs. 0.89, so keep 0.92.
+- TransE with corrupt: 0.40 vs. 0.38, so keep 0.40.
+- These three are all the rows, so all are kept.
+
+**WN18, Hits@10**
+- DistMult: 94.2 vs. 94.06, so keep 94.2.
+- RESCAL: 93.91 vs. 92.8, so keep 93.91.
+- TransE: 90.9 vs. 86.98, so keep 90.9.
+
+**Source and naming of kept WN18 rows**
+All kept WN18 values come from Table 4, but the WN18 DistMult values (0.83, 94.2) and the TransE Hits@10 value (90.9) are the Yang et al. scores. Since resolving "corrupt" makes the Yang and our-method rows identical, those rows should keep the names as written in the table. I record them in the output as "Corrupting positive instances", keeping the best value in each case.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Near Miss sampling","EvaluationSetting":null,"result":"0.46"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Near Miss sampling","EvaluationSetting":null,"result":"0.42"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"TransE","NSMethod":"Near Miss sampling","EvaluationSetting":null,"result":"0.37"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"Near Miss sampling","EvaluationSetting":null,"result":"70.64"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RESCAL","NSMethod":"Near Miss sampling","EvaluationSetting":null,"result":"64.34"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Near Miss sampling","EvaluationSetting":null,"result":"62.97"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Corrupting positive instances","EvaluationSetting":null,"result":"0.83"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Corrupting positive instances","EvaluationSetting":null,"result":"0.92"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"TransE","NSMethod":"Corrupting positive instances","EvaluationSetting":null,"result":"0.40"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"Corrupting positive instances","EvaluationSetting":null,"result":"94.2"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"RESCAL","NSMethod":"Corrupting positive instances","EvaluationSetting":null,"result":"93.91"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Corrupting positive instances","EvaluationSetting":null,"result":"90.9"}
+]}
+```

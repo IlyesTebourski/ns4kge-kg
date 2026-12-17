@@ -1,0 +1,27 @@
+Table 3 is the only overall results table. Tables 1, 4, 5 and the unlabelled chart table are skipped (parameter counts, per-category scores, examples, chart values). From Table 3 only filtered scores are used; FB1M reports raw scores only, so it gives no rows.
+
+**WN, MR (filtered, lower is better):** TransE 251, Unstructured 304, LFM 456.
+**WN, Hits@10 (filtered):** TransE 89.2, LFM 81.6, SE 80.5.
+**FB15k, MR (filtered):** TransE 125, SME(linear) 154, SME(bilinear) 158.
+**FB15k, Hits@10 (filtered):** TransE 47.1, RESCAL 44.1, SME(bilinear) 41.3.
+
+Every model now has at least one kept score: Unstructured, LFM, SE, TransE, SME(linear), SME(bilinear) and RESCAL. No extra rows are needed.
+
+Model names: "SE" resolves to "Structured Embeddings" from the article context. "SME(LINEAR)" and "SME(BILINEAR)" are written as "SME(linear)" and "SME(bilinear)" to match the context.
+
+No NS method is stated anywhere, so NSMethod is "Unknown" for every row. No table says transductive or inductive, so EvaluationSetting is null. The Hits@10 header gives the unit as percent, so "%" is appended to those values.
+
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"251"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN","Metric":"MR","KGEModel":"Unstructured","NSMethod":"Unknown","EvaluationSetting":null,"result":"304"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN","Metric":"MR","KGEModel":"LFM","NSMethod":"Unknown","EvaluationSetting":null,"result":"456"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"89.2%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN","Metric":"Hits@10","KGEModel":"LFM","NSMethod":"Unknown","EvaluationSetting":null,"result":"81.6%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN","Metric":"Hits@10","KGEModel":"Structured Embeddings","NSMethod":"Unknown","EvaluationSetting":null,"result":"80.5%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"125"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"SME(linear)","NSMethod":"Unknown","EvaluationSetting":null,"result":"154"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"SME(bilinear)","NSMethod":"Unknown","EvaluationSetting":null,"result":"158"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"47.1%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RESCAL","NSMethod":"Unknown","EvaluationSetting":null,"result":"44.1%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"SME(bilinear)","NSMethod":"Unknown","EvaluationSetting":null,"result":"41.3%"}
+]}

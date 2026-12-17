@@ -1,0 +1,1658 @@
+{
+ "article": "A027",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "188"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "transd",
+    "unknown",
+    "188"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "52.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transh",
+    "generative-adversarial-architecture",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "GN (CNN) + DN (TransE)",
+    "ns": "Adversarial Learning Framework",
+    "val": "83.0%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "gn-cnn-dn-transe",
+    "adversarial-learning-framework",
+    "83"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "GN (TransH) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "48.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "gn-transh-dn-cnn",
+    "adversarial-learning-framework",
+    "48"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "GN (MLP) + DN (TransE)",
+    "ns": "Adversarial Learning Framework",
+    "val": "1789"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "gn-mlp-dn-transe",
+    "adversarial-learning-framework",
+    "1789"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "generative adversarial architecture",
+    "val": "1789"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "transe",
+    "generative-adversarial-architecture",
+    "1789"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "50.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "conve",
+    "unknown",
+    "50.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "CNN",
+    "ns": "GN (TransH)",
+    "val": "83.6%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "cnn",
+    "gn-transh",
+    "83.6"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "KBGAN₁",
+    "val": "0.278"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "-",
+    "kbgan",
+    "0.278"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "KG2E",
+    "ns": "Unknown",
+    "val": "85.4%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "kg2e",
+    "unknown",
+    "85.4"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "KG2E",
+    "ns": "Unknown",
+    "val": "85.4%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "kg2e",
+    "unknown",
+    "85.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "TransE",
+    "ns": "GN (CNN)",
+    "val": "83.0%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "transe",
+    "gn-cnn",
+    "83"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "1899"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "transh",
+    "generative-adversarial-architecture",
+    "1899"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "51.2%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transh",
+    "generative-adversarial-architecture",
+    "51.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "GN (TransH) + DN (MLP)",
+    "ns": "Adversarial Learning Framework",
+    "val": "51.2%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "gn-transh-dn-mlp",
+    "adversarial-learning-framework",
+    "51.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.430"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.43"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "TransE",
+    "ns": "generative adversarial architecture",
+    "val": "83.0%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "transe",
+    "generative-adversarial-architecture",
+    "83"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "GN (TransH) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "85.5%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "gn-transh-dn-cnn",
+    "adversarial-learning-framework",
+    "85.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "MLP",
+    "ns": "GN (TransD)",
+    "val": "0.287"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "mlp",
+    "gn-transd",
+    "0.287"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "CNN",
+    "ns": "GN (TransH)",
+    "val": "52.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "cnn",
+    "gn-transh",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "MLP",
+    "ns": "GN (TransH)",
+    "val": "47.7%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "mlp",
+    "gn-transh",
+    "47.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "unif",
+    "val": "77.7%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "transh",
+    "uniform-negative-sampling",
+    "77.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "CNN",
+    "ns": "GN (TransH)",
+    "val": "85.5%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "cnn",
+    "gn-transh",
+    "85.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "generative adversarial architecture",
+    "val": "188"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "transe",
+    "generative-adversarial-architecture",
+    "188"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "83.6%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "transh",
+    "generative-adversarial-architecture",
+    "83.6"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "CNN",
+    "ns": "GN (TransD)",
+    "val": "0.292"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "cnn",
+    "gn-transd",
+    "0.292"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "KBGAN",
+    "ns": "Unknown",
+    "val": "0.278"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "-",
+    "unknown",
+    "0.278"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "GN (MLP) + DN (TransH)",
+    "ns": "Adversarial Learning Framework",
+    "val": "1555"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "gn-mlp-dn-transh",
+    "adversarial-learning-framework",
+    "1555"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "MLP",
+    "ns": "GN (TransE)",
+    "val": "188"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "mlp",
+    "gn-transe",
+    "188"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "GN (TransD) + DN (MLP)",
+    "ns": "Adversarial Learning Framework",
+    "val": "178"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "gn-transd-dn-mlp",
+    "adversarial-learning-framework",
+    "178"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "KBGAN₂",
+    "ns": "KBGAN",
+    "val": "0.277"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "-",
+    "kbgan",
+    "0.277"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "GN (TransD) + DN (MLP)",
+    "ns": "Adversarial Learning Framework",
+    "val": "0.287"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "gn-transd-dn-mlp",
+    "adversarial-learning-framework",
+    "0.287"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "KG2E",
+    "ns": "Unknown",
+    "val": "85.3%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "kg2e",
+    "unknown",
+    "85.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransD",
+    "ns": "generative adversarial architecture",
+    "val": "0.287"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd",
+    "generative-adversarial-architecture",
+    "0.287"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "52.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "conve",
+    "unknown",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "CNN",
+    "ns": "GN (TransH)",
+    "val": "1899"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "cnn",
+    "gn-transh",
+    "1899"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "GN (TransE) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "47.5%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "gn-transe-dn-cnn",
+    "adversarial-learning-framework",
+    "47.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "GN (TransD) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "173"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "gn-transd-dn-cnn",
+    "adversarial-learning-framework",
+    "173"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "85.5%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "transh",
+    "generative-adversarial-architecture",
+    "85.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "bern",
+    "val": "83.3%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "transh",
+    "bernoulli-negative-sampling",
+    "83.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "48.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transh",
+    "generative-adversarial-architecture",
+    "48"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "CNN",
+    "ns": "GN (TransH)",
+    "val": "48.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "cnn",
+    "gn-transh",
+    "48"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "MLP",
+    "ns": "GN (TransH)",
+    "val": "51.2%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "mlp",
+    "gn-transh",
+    "51.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "TransE",
+    "ns": "bern",
+    "val": "81.5%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "transe",
+    "bernoulli-negative-sampling",
+    "81.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "GN (TransE) + DN (MLP)",
+    "ns": "Adversarial Learning Framework",
+    "val": "188"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "gn-transe-dn-mlp",
+    "adversarial-learning-framework",
+    "188"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "GN (TransD) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "0.292"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "gn-transd-dn-cnn",
+    "adversarial-learning-framework",
+    "0.292"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "GN (TransH) + DN (MLP)",
+    "ns": "Adversarial Learning Framework",
+    "val": "47.7%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "gn-transh-dn-mlp",
+    "adversarial-learning-framework",
+    "47.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "GN (TransH) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "52.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "gn-transh-dn-cnn",
+    "adversarial-learning-framework",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "KBGAN₂",
+    "val": "45.8%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "-",
+    "kbgan",
+    "45.8"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "47.7%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transh",
+    "generative-adversarial-architecture",
+    "47.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.325"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.325"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "TransD",
+    "ns": "generative adversarial architecture",
+    "val": "178"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "transd",
+    "generative-adversarial-architecture",
+    "178"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "TransH",
+    "ns": "GN (MLP)",
+    "val": "1555"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "transh",
+    "gn-mlp",
+    "1555"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "CNN",
+    "ns": "GN (TransD)",
+    "val": "173"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "cnn",
+    "gn-transd",
+    "173"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "GN (CNN) + DN (TransH)",
+    "ns": "Adversarial Learning Framework",
+    "val": "2050"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "gn-cnn-dn-transh",
+    "adversarial-learning-framework",
+    "2.05E+3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "GN (CNN) + DN (TransD)",
+    "ns": "Adversarial Learning Framework",
+    "val": "3963"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "gn-cnn-dn-transd",
+    "adversarial-learning-framework",
+    "3963"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.440"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.44"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "GN (MLP)",
+    "val": "1789"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "transe",
+    "gn-mlp",
+    "1789"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransD",
+    "ns": "generative adversarial architecture",
+    "val": "0.292"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd",
+    "generative-adversarial-architecture",
+    "0.292"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "MLP",
+    "ns": "GN (TransD)",
+    "val": "178"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "mlp",
+    "gn-transd",
+    "178"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "GN (MLP) + DN (TransD)",
+    "ns": "Adversarial Learning Framework",
+    "val": "2585"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "gn-mlp-dn-transd",
+    "adversarial-learning-framework",
+    "2585"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 61,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "GN (TransH) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "1899"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "gn-transh-dn-cnn",
+    "adversarial-learning-framework",
+    "1899"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 62,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MR",
+    "model": "TransH",
+    "ns": "generative adversarial architecture",
+    "val": "1555"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mr",
+    "transh",
+    "generative-adversarial-architecture",
+    "1555"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 63,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.430"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.43"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 64,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "GN (TransH) + DN (CNN)",
+    "ns": "Adversarial Learning Framework",
+    "val": "83.6%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "gn-transh-dn-cnn",
+    "adversarial-learning-framework",
+    "83.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 65,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MR",
+    "model": "TransD",
+    "ns": "generative adversarial architecture",
+    "val": "173"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mr",
+    "transd",
+    "generative-adversarial-architecture",
+    "173"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 4719,
+   "output_tokens": 3482,
+   "reasoning_tokens": 2860,
+   "cost_usd": 0.046616,
+   "latency_s": 51.53,
+   "text": "[\n  {\"id\":1,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The matching adversarial row uses TransH as generator and CNN as discriminator.\"},\n  {\"id\":8,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.278 is in the KBGAN₁ model row; the configuration does not identify that model.\"},\n  {\"id\":9,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"KG2E scores 85.3% on FB13; 85.4% is its WN11 score.\"},\n  {\"id\":12,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"1899 belongs to GN (TransH) + DN (CNN), with CNN as discriminator.\"},\n  {\"id\":13,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"51.2% belongs to GN (TransH) + DN (MLP), with MLP as discriminator.\"},\n  {\"id\":23,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The matching adversarial row uses TransE as generator and MLP as discriminator.\"},\n  {\"id\":24,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"83.6% belongs to the CNN discriminator paired with the TransH generator.\"},\n  {\"id\":26,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"KBGAN is underspecified: KBGAN₁ reports 0.278, while KBGAN₂ reports 0.277.\"},\n  {\"id\":33,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.287 belongs to the MLP discriminator paired with the TransD generator.\"},\n  {\"id\":38,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"85.5% belongs to the CNN discriminator paired with the TransH generator.\"},\n  {\"id\":40,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"48.0% belongs to the CNN discriminator paired with the TransH generator.\"},\n  {\"id\":48,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"45.8% is in the KBGAN₂ model row; the configuration does not identify that model.\"},\n  {\"id\":49,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"47.7% belongs to the MLP discriminator paired with the TransH generator.\"},\n  {\"id\":51,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"178 belongs to the MLP discriminator paired with the TransD generator.\"},\n  {\"id\":58,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.292 belongs to the CNN discriminator paired with the TransD generator.\"},\n  {\"id\":65,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"173 belongs to the CNN discriminator paired with the TransD generator.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 1,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The matching adversarial row uses TransH as generator and CNN as discriminator."
+  },
+  {
+   "id": 8,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.278 is in the KBGAN₁ model row; the configuration does not identify that model."
+  },
+  {
+   "id": 9,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "KG2E scores 85.3% on FB13; 85.4% is its WN11 score."
+  },
+  {
+   "id": 12,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "1899 belongs to GN (TransH) + DN (CNN), with CNN as discriminator."
+  },
+  {
+   "id": 13,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "51.2% belongs to GN (TransH) + DN (MLP), with MLP as discriminator."
+  },
+  {
+   "id": 23,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The matching adversarial row uses TransE as generator and MLP as discriminator."
+  },
+  {
+   "id": 24,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "83.6% belongs to the CNN discriminator paired with the TransH generator."
+  },
+  {
+   "id": 26,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "KBGAN is underspecified: KBGAN₁ reports 0.278, while KBGAN₂ reports 0.277."
+  },
+  {
+   "id": 33,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.287 belongs to the MLP discriminator paired with the TransD generator."
+  },
+  {
+   "id": 38,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "85.5% belongs to the CNN discriminator paired with the TransH generator."
+  },
+  {
+   "id": 40,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "48.0% belongs to the CNN discriminator paired with the TransH generator."
+  },
+  {
+   "id": 48,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "45.8% is in the KBGAN₂ model row; the configuration does not identify that model."
+  },
+  {
+   "id": 49,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "47.7% belongs to the MLP discriminator paired with the TransH generator."
+  },
+  {
+   "id": 51,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "178 belongs to the MLP discriminator paired with the TransD generator."
+  },
+  {
+   "id": 58,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.292 belongs to the CNN discriminator paired with the TransD generator."
+  },
+  {
+   "id": 65,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "173 belongs to the CNN discriminator paired with the TransD generator."
+  }
+ ]
+}

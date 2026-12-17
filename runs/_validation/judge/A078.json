@@ -1,0 +1,1343 @@
+{
+ "article": "A078",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "model-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@3",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "43.6%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-3",
+    "distmult",
+    "unknown",
+    "43.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "93.5%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "distmult",
+    "unknown",
+    "93.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "F1",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "85.0%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "f1",
+    "transc",
+    "uniform-negative-sampling",
+    "85"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@3",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "50.0%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-3",
+    "transc",
+    "uniform-negative-sampling",
+    "5E+1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "80.0%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "accuracy",
+    "transr",
+    "unknown",
+    "8E+1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.362"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.362"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Precision",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "86.8%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "precision",
+    "distmult",
+    "unknown",
+    "86.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@1",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "29.8%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-1",
+    "transc",
+    "bernoulli-negative-sampling",
+    "29.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "MRR",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "0.421"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "mrr",
+    "transc",
+    "uniform-negative-sampling",
+    "0.421"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "85.3%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "accuracy",
+    "transc",
+    "bernoulli-negative-sampling",
+    "85.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.362"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.362"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "83.7%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "transc",
+    "bernoulli-negative-sampling",
+    "83.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "F1",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "93.4%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "f1",
+    "transc",
+    "uniform-negative-sampling",
+    "93.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Precision",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "86.1%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "precision",
+    "distmult",
+    "unknown",
+    "86.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Precision",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "84.4%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "precision",
+    "transd",
+    "unknown",
+    "84.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Recall",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "93.7%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "recall",
+    "transc",
+    "uniform-negative-sampling",
+    "93.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "F1",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "82.3%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "f1",
+    "transr",
+    "unknown",
+    "82.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "76.1%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "accuracy",
+    "transd",
+    "unknown",
+    "76.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Recall",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "93.9%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "recall",
+    "transc",
+    "bernoulli-negative-sampling",
+    "93.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "83.9%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "distmult",
+    "unknown",
+    "83.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Precision",
+    "model": "HolE",
+    "ns": "Unknown",
+    "val": "86.3%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "precision",
+    "hole",
+    "unknown",
+    "86.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "F1",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "93.5%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "f1",
+    "distmult",
+    "unknown",
+    "93.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "93.8%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "transc",
+    "bernoulli-negative-sampling",
+    "93.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "51.1%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-10",
+    "transe",
+    "unknown",
+    "51.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "83.3%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "complex",
+    "unknown",
+    "83.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Precision",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "86.1%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "precision",
+    "transc",
+    "bernoulli-negative-sampling",
+    "86.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "F1",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "85.0%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "f1",
+    "transr",
+    "unknown",
+    "85"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "83.2%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "transd",
+    "unknown",
+    "83.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@10",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "69.2%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-10",
+    "transc",
+    "uniform-negative-sampling",
+    "69.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "Unknown",
+    "val": "79.1%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "accuracy",
+    "transh",
+    "unknown",
+    "79.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "MRR",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "0.420"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "mrr",
+    "transc",
+    "bernoulli-negative-sampling",
+    "0.42"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "F1",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "93.7%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "f1",
+    "transc",
+    "bernoulli-negative-sampling",
+    "93.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Recall",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "93.1%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "recall",
+    "transc",
+    "uniform-negative-sampling",
+    "93.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "F1",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "85.3%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "f1",
+    "transc",
+    "bernoulli-negative-sampling",
+    "85.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Precision",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "88.3%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "precision",
+    "transc",
+    "uniform-negative-sampling",
+    "88.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "F1",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "83.3%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "f1",
+    "distmult",
+    "unknown",
+    "83.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Recall",
+    "model": "TransH",
+    "ns": "Unknown",
+    "val": "92.9%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "recall",
+    "transh",
+    "unknown",
+    "92.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Recall",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "92.9%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "recall",
+    "transr",
+    "unknown",
+    "92.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "M-YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "85.5%"
+   },
+   "key": [
+    "triple-classification",
+    "m-yago39k",
+    "accuracy",
+    "transc",
+    "uniform-negative-sampling",
+    "85.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@3",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "50.2%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-3",
+    "transc",
+    "bernoulli-negative-sampling",
+    "50.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@10",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "69.8%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-10",
+    "transc",
+    "bernoulli-negative-sampling",
+    "69.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@1",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "28.3%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-1",
+    "transc",
+    "uniform-negative-sampling",
+    "28.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "HolE",
+    "ns": "Unknown",
+    "val": "92.3%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "hole",
+    "unknown",
+    "92.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "F1",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "84.6%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "f1",
+    "transc",
+    "uniform-negative-sampling",
+    "84.6"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "66.0%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "66"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "F1",
+    "model": "TransC",
+    "ns": "bern",
+    "val": "85.2%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "f1",
+    "transc",
+    "bernoulli-negative-sampling",
+    "85.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransC",
+    "ns": "unif",
+    "val": "93.5%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "transc",
+    "uniform-negative-sampling",
+    "93.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Accuracy",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "82.6%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "accuracy",
+    "transe",
+    "unknown",
+    "82.6"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO39K",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "29.2%"
+   },
+   "key": [
+    "link-prediction",
+    "yago39k",
+    "hits-1",
+    "complex",
+    "unknown",
+    "29.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "YAGO39K",
+    "metric": "Recall",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "91.9%"
+   },
+   "key": [
+    "triple-classification",
+    "yago39k",
+    "recall",
+    "transr",
+    "unknown",
+    "91.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 4653,
+   "output_tokens": 1390,
+   "reasoning_tokens": 618,
+   "cost_usd": 0.025531,
+   "latency_s": 16.43,
+   "text": "[\n  {\"id\":0,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":1,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":3,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":5,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":7,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":8,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":10,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":12,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":21,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":22,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":23,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":26,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"TransR’s M-YAGO39K F1 scores are 69.5% and 82.3%, not 85.0%.\"},\n  {\"id\":28,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":30,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":31,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":39,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":40,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":41,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":42,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":44,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":46,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"},\n  {\"id\":48,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 2 reports the matching score but does not identify the dataset.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 0,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 1,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 3,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 5,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 7,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 8,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 10,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 12,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 21,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 22,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 23,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 26,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "TransR’s M-YAGO39K F1 scores are 69.5% and 82.3%, not 85.0%."
+  },
+  {
+   "id": 28,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 30,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 31,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 39,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 40,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 41,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 42,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 44,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 46,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  },
+  {
+   "id": 48,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 2 reports the matching score but does not identify the dataset."
+  }
+ ]
+}

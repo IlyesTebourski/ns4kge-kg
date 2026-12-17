@@ -1,0 +1,3806 @@
+{
+ "article": "A048",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "53.0"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-3",
+    "house",
+    "tans",
+    "53"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Uniq subsampling",
+    "val": "62.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "self-adversarial-negative-sampling-loss-uniq-subsampling",
+    "62"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "HAKE",
+    "ns": "Unknown",
+    "val": "50.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "hake",
+    "unknown",
+    "50.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "12.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "12.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "51.4"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling",
+    "51.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "NS + Uniq",
+    "val": "12.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "ns-uniq",
+    "12.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "53.0"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-3",
+    "house",
+    "self-adversarial-negative-sampling",
+    "53"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "15.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "15.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "52.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "52.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "60.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling",
+    "60.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "TANS + Uniq",
+    "val": "15.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "tans-uniq",
+    "15.1"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "71.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "71.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "51.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling",
+    "51.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "71.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "71.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "tans-freq",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "SANS + Freq",
+    "val": "62.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "sans-freq",
+    "62"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "60.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "60.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Negative Sampling loss + Freq subsampling",
+    "val": "12.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "negative-sampling-loss-freq-subsampling",
+    "12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237-HL",
+    "metric": "MRR",
+    "model": "HAKE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "14.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237-hl",
+    "mrr",
+    "hake",
+    "tans",
+    "14.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "HAKE",
+    "ns": "TANS",
+    "val": "12.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "hake",
+    "tans",
+    "12.1"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "60.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling",
+    "60.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "57.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "57.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS + Base",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "tans-base",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "TANS + Uniq",
+    "val": "62.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "tans-uniq",
+    "62.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "62.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "62"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "52.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "tans-freq",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "51.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "51.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "12.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "12.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "60.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "60.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Base subsampling",
+    "val": "51.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling-loss-base-subsampling",
+    "51.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "SANS + Freq",
+    "val": "51.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "sans-freq",
+    "51.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "SANS + Freq",
+    "val": "60.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "sans-freq",
+    "60.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "49.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "tans-freq",
+    "49.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "SANS",
+    "val": "50.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "sans",
+    "50.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Negative Sampling loss + Uniq subsampling",
+    "val": "12.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "negative-sampling-loss-uniq-subsampling",
+    "12.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS + Uniq",
+    "val": "44.7"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "hits-1",
+    "house",
+    "tans-uniq",
+    "44.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "44.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "house",
+    "tans",
+    "44.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss",
+    "val": "50.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling",
+    "50.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "SANS + Uniq",
+    "val": "46.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "sans-uniq",
+    "46.8"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "44.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "44.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "49.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "tans",
+    "49.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "TANS + Base",
+    "val": "71.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "tans-base",
+    "71.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "12.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "45.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "house",
+    "tans",
+    "45.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "SANS + Base",
+    "val": "53.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "sans-base",
+    "53"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HAKE",
+    "ns": "NS + Freq",
+    "val": "50.8"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "hake",
+    "ns-freq",
+    "50.8"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "57.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "tans",
+    "57.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "TANS + Uniq",
+    "val": "45.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "distmult",
+    "tans-uniq",
+    "45"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "44.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "complex",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "44.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "TANS + Uniq",
+    "val": "12.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "tans-uniq",
+    "12.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "12.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237-hl",
+    "hits-1",
+    "rotate",
+    "tans",
+    "12.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Uniq subsampling",
+    "val": "49.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling-loss-uniq-subsampling",
+    "49.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS + Uniq",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "tans-uniq",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "49.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling",
+    "49.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "SANS + Uniq",
+    "val": "57.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "sans-uniq",
+    "57.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Uniq subsampling",
+    "val": "46.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling-loss-uniq-subsampling",
+    "46.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "57.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "57.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS + Uniq",
+    "val": "49.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "tans-uniq",
+    "49.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "tans-freq",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "62.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "62.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 61,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "71.4"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 62,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "TANS + Uniq",
+    "val": "57.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "tans-uniq",
+    "57.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 63,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Base subsampling",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling-loss-base-subsampling",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 64,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "14.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "tans",
+    "14.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 65,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "SANS + Freq",
+    "val": "53.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "sans-freq",
+    "53.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 66,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "44.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "house",
+    "tans",
+    "44.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 67,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "15.1"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237-hl",
+    "mrr",
+    "rotate",
+    "tans",
+    "15.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 68,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "Hits@1",
+    "model": "HAKE",
+    "ns": "Negative Sampling loss + Base subsampling",
+    "val": "43.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "hits-1",
+    "hake",
+    "negative-sampling-loss-base-subsampling",
+    "43"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 69,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "SANS + Uniq",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "sans-uniq",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 70,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "60.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "60.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 71,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "TANS + Freq",
+    "val": "12.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "rotate",
+    "tans-freq",
+    "12.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 72,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "49.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "49.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 73,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "54.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "54.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 74,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "SANS + Freq",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "sans-freq",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 75,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "53.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "53.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 76,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "SANS + Freq",
+    "val": "46.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "sans-freq",
+    "46.8"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 77,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HAKE",
+    "ns": "NS + Base",
+    "val": "50.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "hake",
+    "ns-base",
+    "50.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 78,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "51.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "51.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 79,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "60.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "tans-freq",
+    "60.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 80,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Uniq subsampling",
+    "val": "57.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling-loss-uniq-subsampling",
+    "57.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 81,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "49.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "49"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 82,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HAKE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "45.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "hake",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "45.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 83,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Base subsampling",
+    "val": "44.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling-loss-base-subsampling",
+    "44.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 84,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "46.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "46.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 85,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "12.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 86,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS",
+    "val": "45.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "hits-1",
+    "house",
+    "tans",
+    "45.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 87,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "TANS + Uniq",
+    "val": "71.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "tans-uniq",
+    "71.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 88,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "46.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling",
+    "46.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 89,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "57.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling",
+    "57.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 90,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 91,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "TANS + Base",
+    "val": "51.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "tans-base",
+    "51.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 92,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "53.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "tans-freq",
+    "53.1"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 93,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 94,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "40.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "distmult",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "40.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 95,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237-HL",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "12.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237-hl",
+    "hits-1",
+    "rotate",
+    "tans",
+    "12.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 96,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "53.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "53"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 97,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "52.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "house",
+    "tans",
+    "52.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 98,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "SANS + Uniq",
+    "val": "49.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "sans-uniq",
+    "49.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 99,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "52.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 100,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "TANS + Freq",
+    "val": "15.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "tans-freq",
+    "15.1"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 101,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "TANS + Uniq",
+    "val": "44.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "complex",
+    "tans-uniq",
+    "44.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 102,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Uniq subsampling",
+    "val": "51.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling-loss-uniq-subsampling",
+    "51.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 103,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "house",
+    "tans",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 104,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "48.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "complex",
+    "tans",
+    "48.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 105,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Negative Sampling loss + Freq subsampling",
+    "val": "14.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "negative-sampling-loss-freq-subsampling",
+    "14.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 106,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Uniq subsampling",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling-loss-uniq-subsampling",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 107,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "TANS + Base",
+    "val": "60.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "tans-base",
+    "60.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 108,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "51.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "tans-freq",
+    "51.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 109,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "57.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "tans",
+    "57.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 110,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "14.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "unknown",
+    "14.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 111,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "TANS + Uniq",
+    "val": "54.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe",
+    "tans-uniq",
+    "54.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 112,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Base subsampling",
+    "val": "51.9"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling-loss-base-subsampling",
+    "51.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 113,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "14.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "14.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 114,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "51.9"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "51.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 115,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Negative Sampling loss + Uniq subsampling",
+    "val": "14.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "negative-sampling-loss-uniq-subsampling",
+    "14.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 116,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 117,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "44.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "hits-1",
+    "house",
+    "tans-freq",
+    "44.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 118,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "49.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "49"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 119,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "SANS + Base",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "sans-base",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 120,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "TANS + Base",
+    "val": "53.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "tans-base",
+    "53"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 121,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "49.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "49.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 122,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "54.4"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe",
+    "tans",
+    "54.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 123,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "71.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "tans",
+    "71.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 124,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Base subsampling",
+    "val": "57.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "triplet-adaptive-negative-sampling-base-subsampling",
+    "57"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 125,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "15.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "15.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 126,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "TANS + Uniq",
+    "val": "52.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "tans-uniq",
+    "52.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 127,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "62.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "62.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 128,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "46.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "46.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 129,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "12.0"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237-hl",
+    "hits-1",
+    "house",
+    "tans",
+    "12"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 130,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "62.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "tans-freq",
+    "62.3"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 131,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "TANS",
+    "val": "52.5"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "mrr",
+    "house",
+    "tans",
+    "52.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 132,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "TANS + Base",
+    "val": "14.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "rotate",
+    "tans-base",
+    "14.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 133,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "51.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "51.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 134,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "54.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "distmult",
+    "tans",
+    "54.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 135,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "52.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "house",
+    "tans",
+    "52.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 136,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "tans",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 137,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "62.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "self-adversarial-negative-sampling",
+    "62"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 138,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "62.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "tans",
+    "62.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 139,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Base subsampling",
+    "val": "60.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling-loss-base-subsampling",
+    "60.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 140,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Freq subsampling",
+    "val": "71.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "triplet-adaptive-negative-sampling-freq-subsampling",
+    "71.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 141,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Base subsampling",
+    "val": "53.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "self-adversarial-negative-sampling-loss-base-subsampling",
+    "53"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 142,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "51.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "house",
+    "tans",
+    "51.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 143,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR-HL",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "52.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr-hl",
+    "mrr",
+    "house",
+    "tans",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 144,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "62.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "tans",
+    "62.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 145,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "60.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "house",
+    "tans",
+    "60.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 146,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "TANS + Freq",
+    "val": "57.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "tans-freq",
+    "57.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 147,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "SANS + Uniq",
+    "val": "62.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "house",
+    "sans-uniq",
+    "62"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 148,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Base subsampling",
+    "val": "71.3"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "house",
+    "self-adversarial-negative-sampling-loss-base-subsampling",
+    "71.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 149,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling",
+    "val": "53.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-3",
+    "house",
+    "self-adversarial-negative-sampling",
+    "53.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 150,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10-HL",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling + Uniq subsampling",
+    "val": "44.7"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10-hl",
+    "hits-1",
+    "house",
+    "triplet-adaptive-negative-sampling-uniq-subsampling",
+    "44.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 151,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@3",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "53.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-3",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "53.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 152,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "HousE",
+    "ns": "Triplet Adaptive Negative Sampling",
+    "val": "49.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "house",
+    "tans",
+    "49.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 153,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HousE",
+    "ns": "Self-Adversarial Negative Sampling loss + Freq subsampling",
+    "val": "57.0"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "house",
+    "self-adversarial-negative-sampling-loss-freq-subsampling",
+    "57"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 30927,
+   "output_tokens": 3594,
+   "reasoning_tokens": 1644,
+   "cost_usd": 0.113256,
+   "latency_s": 40.34,
+   "text": "[\n  {\"id\":0,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 53.0 with Base subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":2,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HAKE's 50.8 MRR is under YAGO3-10-HL, not WN18RR-HL.\"},\n  {\"id\":4,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS scores 51.4 with Freq subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":6,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS scores 53.0 with Base subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":9,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS scores 60.3 with Base subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":12,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS reaches 51.2 MRR under WN18RR, not FB15k-237.\"},\n  {\"id\":18,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HAKE TANS scores 14.2 with Freq subsampling under WN18RR-HL, not FB15k-237-HL.\"},\n  {\"id\":20,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS scores 60.5 with Freq subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":36,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 44.5 with Freq subsampling under YAGO3-10-HL, not WN18RR-HL.\"},\n  {\"id\":40,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 49.3 with Freq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":43,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS without subsampling scores 45.4 under YAGO3-10-HL, not WN18RR-HL.\"},\n  {\"id\":46,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS reaches 57.2 MRR with Freq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":50,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"RotatE TANS scores 12.3 with Uniq subsampling under WN18RR-HL, not FB15k-237-HL.\"},\n  {\"id\":53,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS scores 49.3 with Uniq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":54,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS reaches 71.4 Hits@10 under YAGO3-10, not WN18RR.\"},\n  {\"id\":61,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS with Freq scores 60.5 under WN18RR; 71.4 is under YAGO3-10.\"},\n  {\"id\":66,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 44.7 with Uniq subsampling under YAGO3-10-HL, not WN18RR-HL.\"},\n  {\"id\":67,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"RotatE TANS reaches 15.1 MRR under WN18RR-HL, not FB15k-237-HL.\"},\n  {\"id\":85,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS with Freq scores 12.0; RotatE TANS with Freq scores 12.2.\"},\n  {\"id\":88,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS reaches 46.8 Hits@1 under WN18RR, not FB15k-237.\"},\n  {\"id\":89,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS reaches 57.2 MRR with Uniq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":95,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"RotatE TANS scores 12.2 with Freq subsampling under WN18RR-HL, not FB15k-237-HL.\"},\n  {\"id\":97,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 52.2 with Uniq subsampling under YAGO3-10-HL, not WN18RR-HL.\"},\n  {\"id\":103,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS reaches 46.7 Hits@1 under WN18RR, not FB15k-237.\"},\n  {\"id\":104,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"ComplEx TANS scores 48.3 with Uniq subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":109,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 57.3 with Uniq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":122,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"TransE TANS scores 54.4 with Uniq subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":123,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS reaches 71.5 Hits@10 under YAGO3-10, not WN18RR.\"},\n  {\"id\":129,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 12.0 with Freq subsampling under WN18RR-HL, not FB15k-237-HL.\"},\n  {\"id\":134,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"DistMult TANS scores 54.5 with Uniq subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":135,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS without subsampling scores 52.5 under YAGO3-10-HL, not WN18RR-HL.\"},\n  {\"id\":136,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 71.4 with Freq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":137,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS reaches 62.0 Hits@3 under YAGO3-10, not WN18RR.\"},\n  {\"id\":138,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 62.2 with Uniq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":142,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS reaches 51.3 MRR under WN18RR, not FB15k-237.\"},\n  {\"id\":143,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS reaches 52.0 MRR with Freq subsampling under YAGO3-10-HL, not WN18RR-HL.\"},\n  {\"id\":144,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 62.3 with Freq subsampling under YAGO3-10, not WN18RR.\"},\n  {\"id\":145,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 60.5 with Freq subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":149,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE SANS scores 53.2 with Freq subsampling under WN18RR, not FB15k-237.\"},\n  {\"id\":152,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"HousE TANS scores 49.5 with Uniq subsampling under YAGO3-10, not WN18RR.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 0,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 53.0 with Base subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 2,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HAKE's 50.8 MRR is under YAGO3-10-HL, not WN18RR-HL."
+  },
+  {
+   "id": 4,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS scores 51.4 with Freq subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 6,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS scores 53.0 with Base subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 9,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS scores 60.3 with Base subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 12,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS reaches 51.2 MRR under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 18,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HAKE TANS scores 14.2 with Freq subsampling under WN18RR-HL, not FB15k-237-HL."
+  },
+  {
+   "id": 20,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS scores 60.5 with Freq subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 36,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 44.5 with Freq subsampling under YAGO3-10-HL, not WN18RR-HL."
+  },
+  {
+   "id": 40,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 49.3 with Freq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 43,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS without subsampling scores 45.4 under YAGO3-10-HL, not WN18RR-HL."
+  },
+  {
+   "id": 46,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS reaches 57.2 MRR with Freq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 50,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "RotatE TANS scores 12.3 with Uniq subsampling under WN18RR-HL, not FB15k-237-HL."
+  },
+  {
+   "id": 53,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS scores 49.3 with Uniq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 54,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS reaches 71.4 Hits@10 under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 61,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS with Freq scores 60.5 under WN18RR; 71.4 is under YAGO3-10."
+  },
+  {
+   "id": 66,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 44.7 with Uniq subsampling under YAGO3-10-HL, not WN18RR-HL."
+  },
+  {
+   "id": 67,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "RotatE TANS reaches 15.1 MRR under WN18RR-HL, not FB15k-237-HL."
+  },
+  {
+   "id": 85,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS with Freq scores 12.0; RotatE TANS with Freq scores 12.2."
+  },
+  {
+   "id": 88,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS reaches 46.8 Hits@1 under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 89,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS reaches 57.2 MRR with Uniq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 95,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "RotatE TANS scores 12.2 with Freq subsampling under WN18RR-HL, not FB15k-237-HL."
+  },
+  {
+   "id": 97,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 52.2 with Uniq subsampling under YAGO3-10-HL, not WN18RR-HL."
+  },
+  {
+   "id": 103,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS reaches 46.7 Hits@1 under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 104,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "ComplEx TANS scores 48.3 with Uniq subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 109,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 57.3 with Uniq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 122,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "TransE TANS scores 54.4 with Uniq subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 123,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS reaches 71.5 Hits@10 under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 129,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 12.0 with Freq subsampling under WN18RR-HL, not FB15k-237-HL."
+  },
+  {
+   "id": 134,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "DistMult TANS scores 54.5 with Uniq subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 135,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS without subsampling scores 52.5 under YAGO3-10-HL, not WN18RR-HL."
+  },
+  {
+   "id": 136,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 71.4 with Freq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 137,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS reaches 62.0 Hits@3 under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 138,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 62.2 with Uniq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 142,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS reaches 51.3 MRR under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 143,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS reaches 52.0 MRR with Freq subsampling under YAGO3-10-HL, not WN18RR-HL."
+  },
+  {
+   "id": 144,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 62.3 with Freq subsampling under YAGO3-10, not WN18RR."
+  },
+  {
+   "id": 145,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 60.5 with Freq subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 149,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE SANS scores 53.2 with Freq subsampling under WN18RR, not FB15k-237."
+  },
+  {
+   "id": 152,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "HousE TANS scores 49.5 with Uniq subsampling under YAGO3-10, not WN18RR."
+  }
+ ]
+}

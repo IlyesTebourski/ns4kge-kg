@@ -1,0 +1,837 @@
+{
+ "article": "A207",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "bern",
+    "val": "78.8%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "transh",
+    "bernoulli-negative-sampling",
+    "78.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "cluster-based TransR",
+    "ns": "bern",
+    "val": "218"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "218"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransR",
+    "ns": "bern",
+    "val": "68.7%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transr",
+    "bernoulli-negative-sampling",
+    "68.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "SME (bilinear)",
+    "ns": "Unknown",
+    "val": "158"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "sme-bilinear",
+    "unknown",
+    "158"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "TransR",
+    "ns": "unif",
+    "val": "85.5%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "transr",
+    "uniform-negative-sampling",
+    "85.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "Neural Tensor Network",
+    "ns": "Unknown",
+    "val": "87.1%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "ntn",
+    "unknown",
+    "87.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransR",
+    "ns": "bern",
+    "val": "92.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transr",
+    "bernoulli-negative-sampling",
+    "92"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "cluster-based TransR",
+    "ns": "bern",
+    "val": "75"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "75"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransR",
+    "ns": "unif",
+    "val": "78"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transr",
+    "uniform-negative-sampling",
+    "78"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransR",
+    "ns": "bern",
+    "val": "225"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transr",
+    "bernoulli-negative-sampling",
+    "225"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "cluster-based TransR",
+    "ns": "unif",
+    "val": "66.3%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "ctransr",
+    "uniform-negative-sampling",
+    "66.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransH",
+    "ns": "bern",
+    "val": "64.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transh",
+    "bernoulli-negative-sampling",
+    "64.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "Structured Embedding",
+    "ns": "Unknown",
+    "val": "75.2%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "se",
+    "unknown",
+    "75.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "cluster-based TransR",
+    "ns": "bern",
+    "val": "85.7%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "85.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "Semantic Matching Energy (bilinear)",
+    "ns": "Unknown",
+    "val": "509"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "sme-bilinear",
+    "unknown",
+    "509"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "cluster-based TransR",
+    "ns": "bern",
+    "val": "70.2%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "70.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "Single Layer Model",
+    "ns": "Unknown",
+    "val": "85.3%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "slm",
+    "unknown",
+    "85.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "cluster-based TransR",
+    "ns": "bern",
+    "val": "92.3%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "92.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB13",
+    "metric": "Accuracy",
+    "model": "Latent Factor Model",
+    "ns": "Unknown",
+    "val": "84.3%"
+   },
+   "key": [
+    "triple-classification",
+    "fb13",
+    "accuracy",
+    "lfm",
+    "unknown",
+    "84.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "89.2%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "unknown",
+    "89.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransR",
+    "ns": "bern",
+    "val": "77"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transr",
+    "bernoulli-negative-sampling",
+    "77"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "Unstructured Model",
+    "ns": "Unknown",
+    "val": "304"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "um",
+    "unknown",
+    "304"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "251"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe",
+    "unknown",
+    "251"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "RESCAL",
+    "ns": "Unknown",
+    "val": "44.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "rescal",
+    "unknown",
+    "44.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransR",
+    "ns": "unif",
+    "val": "219"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transr",
+    "uniform-negative-sampling",
+    "219"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "cluster-based TransR",
+    "ns": "unif",
+    "val": "92.3%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "ctransr",
+    "uniform-negative-sampling",
+    "92.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "Structured Embedding",
+    "ns": "Unknown",
+    "val": "80.5%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "se",
+    "unknown",
+    "80.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "TransR",
+    "ns": "unif",
+    "val": "81.7%"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "transr",
+    "uniform-negative-sampling",
+    "81.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "cluster-based TransR",
+    "ns": "bern",
+    "val": "75"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "75"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "WN11",
+    "metric": "Accuracy",
+    "model": "TransR",
+    "ns": "bern",
+    "val": "85.9%"
+   },
+   "key": [
+    "triple-classification",
+    "wn11",
+    "accuracy",
+    "transr",
+    "bernoulli-negative-sampling",
+    "85.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "TransR",
+    "ns": "bern",
+    "val": "83.9%"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "transr",
+    "bernoulli-negative-sampling",
+    "83.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "cluster-based TransR",
+    "ns": "bern",
+    "val": "84.5%"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "84.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "SME (linear)",
+    "ns": "Unknown",
+    "val": "154"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "sme-linear",
+    "unknown",
+    "154"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 4389,
+   "output_tokens": 306,
+   "reasoning_tokens": 242,
+   "cost_usd": 0.014031,
+   "latency_s": 4.82,
+   "text": "[\n  {\n    \"id\": 28,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"CTransR (bern) filtered MR is 218 on WN18; 75 is on FB15K.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 28,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "CTransR (bern) filtered MR is 218 on WN18; 75 is on FB15K."
+  }
+ ]
+}

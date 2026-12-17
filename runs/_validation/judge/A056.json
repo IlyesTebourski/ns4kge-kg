@@ -1,0 +1,1010 @@
+{
+ "article": "A056",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Bilinear-diag",
+    "ns": "Unknown",
+    "val": "57.7"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "bilinear-diag",
+    "unknown",
+    "57.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "Bilinear-diag",
+    "ns": "Unknown",
+    "val": "0.83"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "bilinear-diag",
+    "unknown",
+    "0.83"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "DISTADD",
+    "val": "0.32"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "transe",
+    "distadd",
+    "0.32"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MAP",
+    "model": "DISTMULT-tanh-EV-init",
+    "ns": "Unknown",
+    "val": "88.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "map",
+    "distmult-tanh-ev-init",
+    "unknown",
+    "88.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "Bilinear",
+    "ns": "Unknown",
+    "val": "51.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "bilinear",
+    "unknown",
+    "51.9"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "Hits@10",
+    "model": "Bilinear",
+    "ns": "Unknown",
+    "val": "52.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "hits-10",
+    "bilinear",
+    "unknown",
+    "52.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "Blinear+Linear",
+    "ns": "Unknown",
+    "val": "91.6"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "blinear-linear",
+    "unknown",
+    "91.6"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "Bilinear",
+    "ns": "Unknown",
+    "val": "0.89"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "bilinear",
+    "unknown",
+    "0.89"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "94.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "94.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "0.32"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "mrr",
+    "transe",
+    "unknown",
+    "0.32"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MRR",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "0.36"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.36"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "0.32"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "transe",
+    "unknown",
+    "0.32"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "54.7"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "hits-10",
+    "transe",
+    "unknown",
+    "54.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Bilinear",
+    "ns": "Unknown",
+    "val": "51.9"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "bilinear",
+    "unknown",
+    "51.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "0.35"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.35"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "DISTADD",
+    "val": "54.7"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "hits-10",
+    "transe",
+    "distadd",
+    "54.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MAP",
+    "model": "DISTMULT-tanh",
+    "ns": "Unknown",
+    "val": "76.0"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "map",
+    "distmult-tanh",
+    "unknown",
+    "76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MRR",
+    "model": "DISTMULT-tanh-EV-init",
+    "ns": "Unknown",
+    "val": "0.42"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "mrr",
+    "distmult-tanh-ev-init",
+    "unknown",
+    "0.42"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "Bilinear-diag",
+    "ns": "Unknown",
+    "val": "94.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "bilinear-diag",
+    "unknown",
+    "94.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MRR",
+    "model": "DISTMULT-tanh",
+    "ns": "Unknown",
+    "val": "0.39"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "mrr",
+    "distmult-tanh",
+    "unknown",
+    "0.39"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Bilinear",
+    "ns": "Unknown",
+    "val": "0.31"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "bilinear",
+    "unknown",
+    "0.31"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "0.83"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.83"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "Neural Tensor Network",
+    "ns": "Unknown",
+    "val": "0.53"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "ntn",
+    "unknown",
+    "0.53"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "Bilinear+Linear",
+    "ns": "Unknown",
+    "val": "0.87"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "bilinear-linear",
+    "unknown",
+    "0.87"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MRR",
+    "model": "Bilinear",
+    "ns": "Unknown",
+    "val": "0.32"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "mrr",
+    "bilinear",
+    "unknown",
+    "0.32"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "57.7"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "57.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MRR",
+    "model": "Bilinear-diag",
+    "ns": "Unknown",
+    "val": "0.36"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "mrr",
+    "bilinear-diag",
+    "unknown",
+    "0.36"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "Hits@10",
+    "model": "Bilinear-diag",
+    "ns": "Unknown",
+    "val": "58.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "hits-10",
+    "bilinear-diag",
+    "unknown",
+    "58.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MAP",
+    "model": "DISTMULT-tanh-WV-init",
+    "ns": "Unknown",
+    "val": "65.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "map",
+    "distmult-tanh-wv-init",
+    "unknown",
+    "65.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "53.9"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "unknown",
+    "53.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Bilinear-diag",
+    "ns": "Unknown",
+    "val": "0.35"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "bilinear-diag",
+    "unknown",
+    "0.35"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "NTN",
+    "ns": "Unknown",
+    "val": "0.25"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "ntn",
+    "unknown",
+    "0.25"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "Blinear+Linear",
+    "ns": "Unknown",
+    "val": "0.87"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "blinear-linear",
+    "unknown",
+    "0.87"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "Hits@10",
+    "model": "DISTMULT-tanh-EV-init",
+    "ns": "Unknown",
+    "val": "73.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "hits-10",
+    "distmult-tanh-ev-init",
+    "unknown",
+    "73.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "Hits@10",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "58.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "58.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "DISTADD",
+    "val": "53.9"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "distadd",
+    "53.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "Hits@10",
+    "model": "DISTMULT-tanh",
+    "ns": "Unknown",
+    "val": "63.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "hits-10",
+    "distmult-tanh",
+    "unknown",
+    "63.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "Bilinear+Linear",
+    "ns": "Unknown",
+    "val": "91.6"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "bilinear-linear",
+    "unknown",
+    "91.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-401",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "DISTADD",
+    "val": "0.32"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-401",
+    "mrr",
+    "transe",
+    "distadd",
+    "0.32"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "Bilinear",
+    "ns": "Unknown",
+    "val": "92.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "bilinear",
+    "unknown",
+    "92.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 3468,
+   "output_tokens": 1368,
+   "reasoning_tokens": 1083,
+   "cost_usd": 0.0223485,
+   "latency_s": 19.26,
+   "text": "[\n  {\"id\":3,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 4 reports this score but does not identify the dataset.\"},\n  {\"id\":4,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"Bilinear's WN Hits@10 is 92.8; 51.9 is its FB15k score.\"},\n  {\"id\":16,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 4 reports this score but does not identify the dataset.\"},\n  {\"id\":17,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 4 reports this score but does not identify the dataset.\"},\n  {\"id\":19,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 4 reports this score but does not identify the dataset.\"},\n  {\"id\":28,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 4 reports this score but does not identify the dataset.\"},\n  {\"id\":33,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 4 reports this score but does not identify the dataset.\"},\n  {\"id\":36,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 4 reports this score but does not identify the dataset.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 3,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 4 reports this score but does not identify the dataset."
+  },
+  {
+   "id": 4,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "Bilinear's WN Hits@10 is 92.8; 51.9 is its FB15k score."
+  },
+  {
+   "id": 16,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 4 reports this score but does not identify the dataset."
+  },
+  {
+   "id": 17,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 4 reports this score but does not identify the dataset."
+  },
+  {
+   "id": 19,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 4 reports this score but does not identify the dataset."
+  },
+  {
+   "id": 28,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 4 reports this score but does not identify the dataset."
+  },
+  {
+   "id": 33,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 4 reports this score but does not identify the dataset."
+  },
+  {
+   "id": 36,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 4 reports this score but does not identify the dataset."
+  }
+ ]
+}

@@ -1,0 +1,1787 @@
+{
+ "article": "A225",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.495"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "rotate",
+    "unknown",
+    "0.495"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "CompoundE3D",
+    "ns": "RRF",
+    "val": "0.707"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "compounde3d",
+    "rrf",
+    "0.707"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@1",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.378"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-1",
+    "compounde3d-wds",
+    "unknown",
+    "0.378"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.551"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "compounde3d",
+    "wds",
+    "0.551"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@1",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.373"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-1",
+    "compounde3d",
+    "unknown",
+    "0.373"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "DihEdral",
+    "ns": "Unknown",
+    "val": "0.472"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "dihedral",
+    "unknown",
+    "0.472"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@3",
+    "model": "RUGE",
+    "ns": "Unknown",
+    "val": "0.325"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-3",
+    "ruge",
+    "unknown",
+    "0.325"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "AutoSF+NodePiece",
+    "ns": "Unknown",
+    "val": "0.5703"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "autosf-nodepiece",
+    "unknown",
+    "0.5703"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "Analogy",
+    "ns": "Unknown",
+    "val": "0.252"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "analogy",
+    "unknown",
+    "0.252"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@3",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.506"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-3",
+    "compounde3d",
+    "wds",
+    "0.506"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "CompoundE3D RRF",
+    "ns": "Unknown",
+    "val": "0.607"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "compounde3d-rrf",
+    "unknown",
+    "0.607"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "CompoundE3D",
+    "ns": "RRF",
+    "val": "0.607"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "compounde3d",
+    "rrf",
+    "0.607"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "ComplEx-N3-RP",
+    "ns": "Unknown",
+    "val": "0.6481"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "complex-n3-rp",
+    "unknown",
+    "0.6481"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@3",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.506"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-3",
+    "compounde3d-wds",
+    "unknown",
+    "0.506"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@10",
+    "model": "CompoundE3D RRF",
+    "ns": "Unknown",
+    "val": "0.607"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-10",
+    "compounde3d-rrf",
+    "unknown",
+    "0.607"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "0.111"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "transe",
+    "unknown",
+    "0.111"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.701"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "compounde3d",
+    "unknown",
+    "0.701"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.450"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "compounde3d",
+    "unknown",
+    "0.45"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@10",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.616"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-10",
+    "compounde3d-wds",
+    "unknown",
+    "0.616"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "AcrE (Parallel)",
+    "ns": "Unknown",
+    "val": "0.413"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "acre-parallel",
+    "unknown",
+    "0.413"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.703"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "compounde3d",
+    "wds",
+    "0.703"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "Rotate3D",
+    "ns": "Unknown",
+    "val": "0.5568"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "rotate3d",
+    "unknown",
+    "0.5568"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@3",
+    "model": "CompoundE3D",
+    "ns": "RRF",
+    "val": "0.497"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-3",
+    "compounde3d",
+    "rrf",
+    "0.497"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@10",
+    "model": "CompoundE3D",
+    "ns": "RRF",
+    "val": "0.607"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-10",
+    "compounde3d",
+    "rrf",
+    "0.607"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.462"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "compounde3d",
+    "wds",
+    "0.462"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.551"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "compounde3d-wds",
+    "unknown",
+    "0.551"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "DihEdral",
+    "ns": "Unknown",
+    "val": "0.643"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "dihedral",
+    "unknown",
+    "0.643"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "0.4256"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "transe",
+    "unknown",
+    "0.4256"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.7006"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "compounde3d",
+    "unknown",
+    "0.7006"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.463"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "compounde3d-wds",
+    "unknown",
+    "0.463"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "SEEK",
+    "ns": "Unknown",
+    "val": "0.338"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "seek",
+    "unknown",
+    "0.338"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.4027"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.4027"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.463"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "compounde3d",
+    "wds",
+    "0.463"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.3729"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.3729"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "CompoundE",
+    "ns": "Unknown",
+    "val": "0.6515"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "compounde",
+    "unknown",
+    "0.6515"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.450"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "compounde3d",
+    "unknown",
+    "0.45"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.602"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "compounde3d",
+    "unknown",
+    "0.602"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@10",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.616"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-10",
+    "compounde3d",
+    "wds",
+    "0.616"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.44"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-10",
+    "complex",
+    "unknown",
+    "0.44"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "Rot-Pro",
+    "ns": "Unknown",
+    "val": "0.542"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "rot-pro",
+    "unknown",
+    "0.542"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@10",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.600"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-10",
+    "pairre",
+    "unknown",
+    "0.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "CompoundE3D",
+    "ns": "RRF",
+    "val": "0.457"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "compounde3d",
+    "rrf",
+    "0.457"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "HAKE",
+    "ns": "Unknown",
+    "val": "0.462"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "hake",
+    "unknown",
+    "0.462"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "CompoundE3D RRF",
+    "ns": "Unknown",
+    "val": "0.457"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "compounde3d-rrf",
+    "unknown",
+    "0.457"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.462"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "compounde3d-wds",
+    "unknown",
+    "0.462"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "DensE",
+    "ns": "Unknown",
+    "val": "0.465"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "dense",
+    "unknown",
+    "0.465"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "ComplEx-NNE+AER",
+    "ns": "Unknown",
+    "val": "0.306"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "complex-nne-aer",
+    "unknown",
+    "0.306"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.542"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "compounde3d",
+    "unknown",
+    "0.542"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "HolE",
+    "ns": "Unknown",
+    "val": "0.26"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "hole",
+    "unknown",
+    "0.26"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@3",
+    "model": "CompoundE3D RRF",
+    "ns": "Unknown",
+    "val": "0.497"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-3",
+    "compounde3d-rrf",
+    "unknown",
+    "0.497"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.608"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "compounde3d-wds",
+    "unknown",
+    "0.608"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.4353"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "rotate",
+    "unknown",
+    "0.4353"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.242"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.242"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "CompoundE3D RRF",
+    "ns": "Unknown",
+    "val": "0.707"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "compounde3d-rrf",
+    "unknown",
+    "0.707"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@3",
+    "model": "AcrE (Parallel)",
+    "ns": "Unknown",
+    "val": "0.472"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-3",
+    "acre-parallel",
+    "unknown",
+    "0.472"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.448"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "0.448"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "CompoundE3D WDS",
+    "ns": "Unknown",
+    "val": "0.703"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "compounde3d-wds",
+    "unknown",
+    "0.703"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@1",
+    "model": "CompoundE3D",
+    "ns": "RRF",
+    "val": "0.376"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-1",
+    "compounde3d",
+    "rrf",
+    "0.376"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@3",
+    "model": "CompoundE3D",
+    "ns": "Unknown",
+    "val": "0.488"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-3",
+    "compounde3d",
+    "unknown",
+    "0.488"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "TransSHER",
+    "ns": "Unknown",
+    "val": "0.431"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "transsher",
+    "unknown",
+    "0.431"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.49"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "conve",
+    "unknown",
+    "0.49"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 61,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "TripleRE",
+    "ns": "Unknown",
+    "val": "0.5794"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "triplere",
+    "unknown",
+    "0.5794"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 62,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "InteractE",
+    "ns": "Unknown",
+    "val": "0.462"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "interacte",
+    "unknown",
+    "0.462"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 63,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.233"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.233"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 64,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.44"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.44"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 65,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "MRR",
+    "model": "RUGE",
+    "ns": "Unknown",
+    "val": "0.246"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "mrr",
+    "ruge",
+    "unknown",
+    "0.246"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 66,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "HAKE",
+    "ns": "Unknown",
+    "val": "0.545"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "hake",
+    "unknown",
+    "0.545"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 67,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@1",
+    "model": "CompoundE3D RRF",
+    "ns": "Unknown",
+    "val": "0.376"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-1",
+    "compounde3d-rrf",
+    "unknown",
+    "0.376"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 68,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB100K",
+    "metric": "Hits@1",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.378"
+   },
+   "key": [
+    "link-prediction",
+    "db100k",
+    "hits-1",
+    "compounde3d",
+    "wds",
+    "0.378"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 69,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@3",
+    "model": "CompoundE3D",
+    "ns": "WDS",
+    "val": "0.608"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-3",
+    "compounde3d",
+    "wds",
+    "0.608"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 8220,
+   "output_tokens": 1139,
+   "reasoning_tokens": 516,
+   "cost_usd": 0.0319385,
+   "latency_s": 14.01,
+   "text": "[\n  {\"id\":1,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling.\"},\n  {\"id\":3,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"},\n  {\"id\":9,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"},\n  {\"id\":11,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling.\"},\n  {\"id\":17,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"On YAGO3-10, plain CompoundE3D has MRR 0.542; 0.450 is Hits@1.\"},\n  {\"id\":20,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"},\n  {\"id\":22,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling.\"},\n  {\"id\":23,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling.\"},\n  {\"id\":24,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"},\n  {\"id\":32,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"},\n  {\"id\":37,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"},\n  {\"id\":41,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling.\"},\n  {\"id\":57,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling.\"},\n  {\"id\":68,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"},\n  {\"id\":69,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 1,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling."
+  },
+  {
+   "id": 3,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  },
+  {
+   "id": 9,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  },
+  {
+   "id": 11,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling."
+  },
+  {
+   "id": 17,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "On YAGO3-10, plain CompoundE3D has MRR 0.542; 0.450 is Hits@1."
+  },
+  {
+   "id": 20,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  },
+  {
+   "id": 22,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling."
+  },
+  {
+   "id": 23,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling."
+  },
+  {
+   "id": 24,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  },
+  {
+   "id": 32,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  },
+  {
+   "id": 37,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  },
+  {
+   "id": 41,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling."
+  },
+  {
+   "id": 57,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D RRF; RRF is rank fusion, not negative sampling."
+  },
+  {
+   "id": 68,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  },
+  {
+   "id": 69,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "The score belongs to CompoundE3D WDS; WDS combines distances, not negative samples."
+  }
+ ]
+}

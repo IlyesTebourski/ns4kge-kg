@@ -1,0 +1,82 @@
+Only the first Table 1 is a main results table; the second "Table 1" is dataset statistics, and Tables 4 and 5 give per-relation scores, so they are skipped. No NS method appears in the results table, so every row uses NSMethod "Unknown". "rotatE" is resolved to "RotatE".
+
+**WN18RR**
+- MR: QuatDE 1977, QuatE 2314, Rotate3D 3328.
+- MRR: QuatDE and Rotate3D tie at 0.489, then QuatE 0.488.
+- Hits@10: QuatDE 58.6, QuatE 58.2, Rotate3D 57.9.
+- Hits@3: QuatDE 50.9, QuatE 50.8, Rotate3D 50.5.
+- Hits@1: ATTH and CompGCN tie at 44.3, then Rotate3D 44.2.
+
+**FB15K-237**
+- MR: QuatE 87, QuatDE 90, Rotate3D 165.
+- MRR: QuatDE 0.365, CompGCN 0.355, InteractE 0.354.
+- Hits@10: QuatDE 56.3, QuatE 55.0, Rotate3D 54.3.
+- Hits@3: QuatDE 40.0, CompGCN 39.0, ATTH 38.4.
+- Hits@1: QuatDE 26.8, InteractE 26.3, CompGCN 25.4.
+
+**WN18**
+- MR: QuatDE 120, QuatE 162, Rotate3D 214.
+- MRR: Rotate3D 0.951, then QuatE and QuatDE tie at 0.950.
+- Hits@10: Rotate3D and QuatDE tie at 96.1, then QuatE and RotatE tie at 95.9.
+- Hits@3: QuatE and QuatDE tie at 95.4, then Rotate3D 95.3.
+- Hits@1: Rotate3D and QuatE tie at 94.5, then RotatE and QuatDE tie at 94.4.
+
+**Models still missing after the top-3 step**
+- TransE: its best ranks are 4th in both MR and MRR, and 5th in Hits@10 and Hits@3. The first in table order is WN18RR MR 3384, which ranks 4th behind 1977, 2314 and 3328.
+- ComplEx: its best rank is WN18 MRR 0.941, which is 5th.
+- ConvE: WN18 MR 374 ranks 5th, behind 120, 162, 214 and 309. Its best is 4th, at WN18 Hits@10 95.6 (after 96.1, 96.1, 95.9, 95.9), WN18 Hits@3 94.6 and WN18 MRR 0.943. Table order gives WN18 MRR 0.943 first.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"1977"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"2314"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"3328"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"3384"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.489"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.489"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.488"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"58.6"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"58.2"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"57.9"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"50.9"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"50.8"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"50.5"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":"44.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"CompGCN","NSMethod":"Unknown","EvaluationSetting":null,"result":"44.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"44.2"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MR","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"87"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MR","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"90"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MR","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"165"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.365"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"CompGCN","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.355"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"InteractE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.354"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"56.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"55.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"40.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"CompGCN","NSMethod":"Unknown","EvaluationSetting":null,"result":"39.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":"38.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"26.8"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"InteractE","NSMethod":"Unknown","EvaluationSetting":null,"result":"26.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"CompGCN","NSMethod":"Unknown","EvaluationSetting":null,"result":"25.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"120"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"162"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"214"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.951"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.950"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.950"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.943"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.941"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"96.1"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"96.1"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.9"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.9"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"Rotate3D","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.5"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"QuatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.5"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"QuatDE","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.4"}
+]}
+```

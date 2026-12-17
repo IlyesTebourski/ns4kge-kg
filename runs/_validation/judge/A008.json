@@ -1,0 +1,742 @@
+{
+ "article": "A008",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TRANSE",
+    "ns": "Unknown",
+    "val": "42.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe",
+    "unknown",
+    "42.8"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TRANSE + COMPLEX",
+    "ns": "KBGAN",
+    "val": "47.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe-complex",
+    "kbgan",
+    "47.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TRANSD",
+    "ns": "Unknown",
+    "val": "92.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transd",
+    "unknown",
+    "92.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TRANSD + DISTMULT",
+    "ns": "KBGAN",
+    "val": "27.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd-distmult",
+    "kbgan",
+    "27.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "COMPLEX",
+    "ns": "Unknown",
+    "val": "94.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "complex",
+    "unknown",
+    "94.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TRANSE",
+    "ns": "Unknown",
+    "val": "91.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "unknown",
+    "91.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TRANSE + COMPLEX",
+    "ns": "KBGAN",
+    "val": "45.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe-complex",
+    "kbgan",
+    "45.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TRANSE (pre-trained)",
+    "ns": "Unknown",
+    "val": "24.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe-pre-trained",
+    "unknown",
+    "24.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TRANSD (pre-trained)",
+    "ns": "Unknown",
+    "val": "24.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd-pre-trained",
+    "unknown",
+    "24.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TRANSE + DISTMULT",
+    "ns": "KBGAN",
+    "val": "94.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe-distmult",
+    "kbgan",
+    "94.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "COMPLEX",
+    "ns": "Unknown",
+    "val": "94.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "complex",
+    "unknown",
+    "94.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "82.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "distmult",
+    "unknown",
+    "82.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "TRANSD + COMPLEX",
+    "ns": "KBGAN",
+    "val": "27.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "transd-complex",
+    "kbgan",
+    "27.7"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TRANSD",
+    "ns": "Unknown",
+    "val": "45.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd",
+    "unknown",
+    "45.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "TRANSD + DISTMULT",
+    "ns": "KBGAN",
+    "val": "21.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "transd-distmult",
+    "kbgan",
+    "21.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "COMPLEX",
+    "ns": "Unknown",
+    "val": "44.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex",
+    "unknown",
+    "44.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TRANSD + DISTMULT",
+    "ns": "KBGAN",
+    "val": "94.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transd-distmult",
+    "kbgan",
+    "94.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TRANSE + COMPLEX",
+    "ns": "KBGAN",
+    "val": "94.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe-complex",
+    "kbgan",
+    "94.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TRANSD + COMPLEX",
+    "ns": "KBGAN",
+    "val": "94.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transd-complex",
+    "kbgan",
+    "94.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TRANSD + COMPLEX",
+    "ns": "KBGAN",
+    "val": "45.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd-complex",
+    "kbgan",
+    "45.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TRANSD + DISTMULT",
+    "ns": "KBGAN",
+    "val": "45.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd-distmult",
+    "kbgan",
+    "45.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TRANSD + COMPLEX",
+    "ns": "KBGAN",
+    "val": "27.7"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd-complex",
+    "kbgan",
+    "27.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "TRANSD + COMPLEX",
+    "ns": "KBGAN",
+    "val": "77.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "transd-complex",
+    "kbgan",
+    "77.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "49.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "49.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TRANSE + DISTMULT",
+    "ns": "KBGAN",
+    "val": "48.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe-distmult",
+    "kbgan",
+    "48.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "42.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "distmult",
+    "unknown",
+    "42.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "COMPLEX",
+    "ns": "Unknown",
+    "val": "50.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "complex",
+    "unknown",
+    "50.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TRANSE + COMPLEX",
+    "ns": "KBGAN",
+    "val": "27.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe-complex",
+    "kbgan",
+    "27.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "TRANSD + COMPLEX",
+    "ns": "KBGAN",
+    "val": "21.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "transd-complex",
+    "kbgan",
+    "21.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 3270,
+   "output_tokens": 215,
+   "reasoning_tokens": 69,
+   "cost_usd": 0.0103235,
+   "latency_s": 3.51,
+   "text": "[\n  {\"id\":2,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"WN18 Hits@10 is 92.2 for TRANSD; 92.8 belongs to pre-trained TRANSD.\"},\n  {\"id\":5,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"WN18 Hits@10 is 89.2 for TRANSE; 91.5 belongs to pre-trained TRANSE.\"},\n  {\"id\":12,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"WN18RR MRR is 21.5; 27.7 is the FB15k-237 MRR for this configuration.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 2,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "WN18 Hits@10 is 92.2 for TRANSD; 92.8 belongs to pre-trained TRANSD."
+  },
+  {
+   "id": 5,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "WN18 Hits@10 is 89.2 for TRANSE; 91.5 belongs to pre-trained TRANSE."
+  },
+  {
+   "id": 12,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "WN18RR MRR is 21.5; 27.7 is the FB15k-237 MRR for this configuration."
+  }
+ ]
+}

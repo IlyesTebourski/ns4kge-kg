@@ -1,0 +1,766 @@
+{
+ "article": "A249",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RESCAL",
+    "ns": "Unknown",
+    "val": "79.9%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rescal",
+    "unknown",
+    "79.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "RESCAL + HolE + TransE",
+    "ns": "Unknown",
+    "val": "85.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "rescal-hole-transe",
+    "unknown",
+    "85.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "69.2%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "complex",
+    "unknown",
+    "69.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "ANALOGY",
+    "ns": "Unknown",
+    "val": "72.5%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "analogy",
+    "unknown",
+    "72.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "94.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "complex",
+    "unknown",
+    "94.1"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "RESCAL",
+    "ns": "Unknown",
+    "val": "94.6"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "rescal",
+    "unknown",
+    "94.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "HolE + TransE",
+    "ns": "Unknown",
+    "val": "96.5"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "hole-transe",
+    "unknown",
+    "96.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "HolE + TransE",
+    "ns": "Unknown",
+    "val": "507"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "hole-transe",
+    "unknown",
+    "507"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "Gaifman",
+    "ns": "Unknown",
+    "val": "352"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "gaifman",
+    "unknown",
+    "352"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "RESCAL + HolE + TransE",
+    "ns": "Unknown",
+    "val": "52"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "rescal-hole-transe",
+    "unknown",
+    "52"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ANALOGY",
+    "ns": "Unknown",
+    "val": "85.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "analogy",
+    "unknown",
+    "85.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "HolE + TransE",
+    "ns": "Unknown",
+    "val": "67"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "hole-transe",
+    "unknown",
+    "67"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "HolE",
+    "ns": "Unknown",
+    "val": "93.8%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "hole",
+    "unknown",
+    "93.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "RESCAL + TransE",
+    "ns": "Unknown",
+    "val": "61"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "rescal-transe",
+    "unknown",
+    "61"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "RESCAL + TransE",
+    "ns": "Unknown",
+    "val": "96.7"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "rescal-transe",
+    "unknown",
+    "96.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "RESCAL + HolE + TransE",
+    "ns": "Unknown",
+    "val": "96.9"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "rescal-hole-transe",
+    "unknown",
+    "96.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RESCAL + HolE + TransE",
+    "ns": "Unknown",
+    "val": "94.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rescal-hole-transe",
+    "unknown",
+    "94"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RESCAL + HolE",
+    "ns": "Unknown",
+    "val": "94.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rescal-hole",
+    "unknown",
+    "94"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "HolE + TransE",
+    "ns": "Unknown",
+    "val": "94.9%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "hole-transe",
+    "unknown",
+    "94.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "94.1%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "complex",
+    "unknown",
+    "94.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "474"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe",
+    "unknown",
+    "474"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "65.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "distmult",
+    "unknown",
+    "65.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "R-GCN+DISTMULT",
+    "ns": "Unknown",
+    "val": "69.6%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "r-gcn-distmult",
+    "unknown",
+    "69.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "RESCAL + HolE + TransE",
+    "ns": "Unknown",
+    "val": "507"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "rescal-hole-transe",
+    "unknown",
+    "507"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "R-GCN+DISTMULT",
+    "ns": "Unknown",
+    "val": "96.4%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "r-gcn-distmult",
+    "unknown",
+    "96.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "HolE",
+    "ns": "Unknown",
+    "val": "94.1%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "hole",
+    "unknown",
+    "94.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RESCAL + HolE + TransE",
+    "ns": "Unknown",
+    "val": "95.0%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rescal-hole-transe",
+    "unknown",
+    "95"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "HolE + TransE",
+    "ns": "Unknown",
+    "val": "84.6%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "hole-transe",
+    "unknown",
+    "84.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "DISTMULT",
+    "ns": "Unknown",
+    "val": "82.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "82.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ANALOGY",
+    "ns": "Unknown",
+    "val": "94.2%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "analogy",
+    "unknown",
+    "94.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 3884,
+   "output_tokens": 250,
+   "reasoning_tokens": 191,
+   "cost_usd": 0.0122085,
+   "latency_s": 3.73,
+   "text": "[\n  {\"id\": 4, \"verdict\": \"contradicted\", \"exists\": true, \"why\": \"ComplEx MRR is 94.1% on WN18 and 69.2% on FB15k.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 4,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "ComplEx MRR is 94.1% on WN18 and 69.2% on FB15k."
+  }
+ ]
+}

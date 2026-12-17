@@ -1,0 +1,37 @@
+Main results table: Table 2. The other tables are ablations or breakdowns by relation bin, so they are skipped.
+
+**WN18 MR (lowest is best):** ITransF 205, STransE 206, TransD 212. STransE's bracketed 244 is an alternate result; take the main value 206.
+
+**WN18 Hits@10 (highest is best):** IRN 95.3, ITransF+domain sampling 95.2, Random Walk 94.8. STransE's bracketed 94.7 is excluded as the alternate result.
+
+**FB15k MR:** IRN 38, RTransE 50, then a tie at 58 between PTransE and TATEC. Both tied rows are kept.
+
+**FB15k Hits@10:** IRN 92.7, NLFeat 87.0, PTransE 84.6.
+
+**Models and methods without a kept score:**
+- **TransE:** its best rank is WN18 Hits@10 89.2 (about 11th) and FB15k MR 125. Its best position is on WN18 MR 251, around 10th. FB15k MR 125 is worse. Ranks for TransE are 8th on WN18 MR (189? no — 251 after 212, 218, 225, 244? no) and 8th on WN18 Hits@10 (89.2 after 95.3, 95.2, 94.8, 94.3, 94.2, 94.2, 93.4, 93.2, 92.3, 92.2, 92.0 → 12th). On WN18 MR the order is 205, 206, 212, 218, 225, 223, 249, 251 (8th) versus FB15k MR. I choose WN18 MR 251.
+- **TransR:** WN18 MR 225 ranks 6th (after 205, 206, 212, 218, 223). FB15k MR 77 ranks well below that. I choose WN18 MR 225.
+- **CTransR:** WN18 MR 218 ranks 4th. I choose that.
+- **Unknown NS:** covered.
+- **Bernoulli:** not present in any table.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"ITransF","NSMethod":"Unknown","EvaluationSetting":null,"result":"205"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"STransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"206"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransD","NSMethod":"Unknown","EvaluationSetting":null,"result":"212"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"IRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.3"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"ITransF","NSMethod":"domain sampling","EvaluationSetting":null,"result":"95.2"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"Random Walk","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.8"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"IRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"38"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"RTransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"50"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"TATEC","NSMethod":"Unknown","EvaluationSetting":null,"result":"58"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"PTransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"58"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"IRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"92.7"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"NLFeat","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.0"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"PTransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"84.6"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"CTransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"218"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"225"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"251"}
+]}
+```

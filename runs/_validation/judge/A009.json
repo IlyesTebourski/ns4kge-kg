@@ -1,0 +1,944 @@
+{
+ "article": "A009",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "fake-value",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransE+ComplEx",
+    "ns": "KSGAN",
+    "val": "27.9"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe-complex",
+    "ksgan",
+    "27.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransD",
+    "ns": "knowledge selective adversarial network",
+    "val": "46.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd",
+    "ksgan",
+    "46.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransD",
+    "ns": "knowledge selective adversarial network",
+    "val": "95.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transd",
+    "ksgan",
+    "95.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "knowledge selective adversarial network",
+    "val": "46.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe",
+    "ksgan",
+    "46.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "92.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transd",
+    "unknown",
+    "92.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ComplEx+TransE",
+    "ns": "KSGAN",
+    "val": "92.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "complex-transe",
+    "ksgan",
+    "92.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransE+ComplEx",
+    "ns": "KBGAN",
+    "val": "27.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe-complex",
+    "kbgan",
+    "27.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "knowledge selective adversarial network",
+    "val": "27.9"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe",
+    "ksgan",
+    "27.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "ComplEx+TransD",
+    "ns": "KSGAN",
+    "val": "95.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "complex-transd",
+    "ksgan",
+    "95"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransD+ComplEx",
+    "ns": "KSGAN",
+    "val": "95.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transd-complex",
+    "ksgan",
+    "95.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransD+ComplEx",
+    "ns": "KSGAN",
+    "val": "46.5"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd-complex",
+    "ksgan",
+    "46.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "26.04"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex",
+    "unknown",
+    "26.04"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx+TransE",
+    "ns": "KSGAN",
+    "val": "40.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex-transe",
+    "ksgan",
+    "40.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransD+ComplEx",
+    "ns": "KSGAN",
+    "val": "47.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transd-complex",
+    "ksgan",
+    "47.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransE+ComplEx",
+    "ns": "KSGAN",
+    "val": "46.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe-complex",
+    "ksgan",
+    "46.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransD",
+    "ns": "knowledge selective adversarial network",
+    "val": "28.0"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd",
+    "ksgan",
+    "28"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransD+ComplEx",
+    "ns": "KSGAN",
+    "val": "28.0"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd-complex",
+    "ksgan",
+    "28"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Knowledge Selective Adversarial Network",
+    "val": "79.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "transe",
+    "ksgan",
+    "79.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "37.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex",
+    "unknown",
+    "37.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE+ComplEx",
+    "ns": "KSGAN",
+    "val": "95.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe-complex",
+    "ksgan",
+    "95.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransE+ComplEx",
+    "ns": "KBGAN",
+    "val": "47.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe-complex",
+    "kbgan",
+    "47.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransD",
+    "ns": "KBGAN",
+    "val": "45.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd",
+    "kbgan",
+    "45.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "knowledge selective adversarial network",
+    "val": "95.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "ksgan",
+    "95.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransE+ComplEx",
+    "ns": "KSGAN",
+    "val": "48.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe-complex",
+    "ksgan",
+    "48.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Knowledge Selective Adversarial Network",
+    "val": "40.6"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex",
+    "ksgan",
+    "40.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "KBGAN",
+    "val": "47.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe",
+    "kbgan",
+    "47.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "TransD",
+    "ns": "knowledge selective adversarial network",
+    "val": "81.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "transd",
+    "ksgan",
+    "81.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransD+ComplEx",
+    "ns": "KBGAN",
+    "val": "45.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd-complex",
+    "kbgan",
+    "45.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "TransD+ComplEx",
+    "ns": "KSGAN",
+    "val": "81.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "transd-complex",
+    "ksgan",
+    "81.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "TransD",
+    "ns": "Knowledge Selective Adversarial Network",
+    "val": "22.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "transd",
+    "ksgan",
+    "22"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ComplEx+TransD",
+    "ns": "KSGAN",
+    "val": "92.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "complex-transd",
+    "ksgan",
+    "92.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "KBGAN",
+    "val": "27.8"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe",
+    "kbgan",
+    "27.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransD",
+    "ns": "knowledge selective adversarial network",
+    "val": "47.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transd",
+    "ksgan",
+    "47.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Knowledge Selective Adversarial Network",
+    "val": "92.8"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "complex",
+    "ksgan",
+    "92.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Knowledge Selective Adversarial Network",
+    "val": "95.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "complex",
+    "ksgan",
+    "95"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "ComplEx+TransE",
+    "ns": "KSGAN",
+    "val": "95.0"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "complex-transe",
+    "ksgan",
+    "95"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "91.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "unknown",
+    "91.5"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "knowledge selective adversarial network",
+    "val": "48.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "transe",
+    "ksgan",
+    "48.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx+TransD",
+    "ns": "KSGAN",
+    "val": "40.6"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex-transd",
+    "ksgan",
+    "40.6"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 4974,
+   "output_tokens": 304,
+   "reasoning_tokens": 241,
+   "cost_usd": 0.0154735,
+   "latency_s": 5.01,
+   "text": "[\n  {\n    \"id\": 11,\n    \"verdict\": \"contradicted\",\n    \"exists\": false,\n    \"why\": \"Pre-trained ComplEx has WN18RR MRR of 37.2, not 26.04.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 11,
+   "verdict": "contradicted",
+   "exists": false,
+   "why": "Pre-trained ComplEx has WN18RR MRR of 37.2, not 26.04."
+  }
+ ]
+}

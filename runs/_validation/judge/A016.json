@@ -1,0 +1,728 @@
+{
+ "article": "A016",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adv. RW-SANS",
+    "val": "0.4805"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "rotate",
+    "self-adv-rw-sans",
+    "0.4805"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adv. SANS",
+    "val": "0.3358"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "rotate",
+    "self-adv-sans",
+    "0.3358"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adv. SANS",
+    "val": "57.12%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "rotate",
+    "self-adv-sans",
+    "57.12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adversarial negative sampling",
+    "val": "53.03%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "rotate",
+    "self-adversarial-negative-sampling",
+    "53.03"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adversarial SANS",
+    "val": "57.12%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "rotate",
+    "self-adversarial-sans",
+    "57.12"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Self-Adversarial negative sampling",
+    "val": "0.3296"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe",
+    "self-adversarial-negative-sampling",
+    "0.3296"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Uniform RW-SANS",
+    "val": "96.07%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rotate",
+    "uniform-rw-sans",
+    "96.07"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adversarial negative sampling",
+    "val": "57.29%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "rotate",
+    "self-adversarial-negative-sampling",
+    "57.29"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Self-Adv. SANS",
+    "val": "0.3100"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "distmult",
+    "self-adv-sans",
+    "0.31"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Uniform SANS",
+    "val": "0.9499"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rotate",
+    "uniform-sans",
+    "0.9499"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adversarial RW-SANS",
+    "val": "96.09%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rotate",
+    "self-adversarial-rw-sans",
+    "96.09"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Uniform SANS",
+    "val": "0.4769"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "rotate",
+    "uniform-sans",
+    "0.4769"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adversarial RW-SANS",
+    "val": "0.9496"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rotate",
+    "self-adversarial-rw-sans",
+    "0.9496"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Uniform RW-SANS",
+    "val": "57.12%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "rotate",
+    "uniform-rw-sans",
+    "57.12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Uniform RW-SANS",
+    "val": "0.4796"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "rotate",
+    "uniform-rw-sans",
+    "0.4796"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adversarial negative sampling",
+    "val": "0.3362"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "rotate",
+    "self-adversarial-negative-sampling",
+    "0.3362"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adversarial negative sampling",
+    "val": "0.9498"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rotate",
+    "self-adversarial-negative-sampling",
+    "0.9498"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adversarial negative sampling",
+    "val": "53.03%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "rotate",
+    "self-adversarial-negative-sampling",
+    "53.03"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "KBGAN",
+    "val": "94.80%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "kbgan",
+    "94.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adversarial SANS",
+    "val": "0.3358"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "rotate",
+    "self-adversarial-sans",
+    "0.3358"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adv. RW-SANS",
+    "val": "0.9496"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rotate",
+    "self-adv-rw-sans",
+    "0.9496"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Self-Adversarial RW-SANS",
+    "val": "0.4805"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "rotate",
+    "self-adversarial-rw-sans",
+    "0.4805"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Self-Adversarial SANS",
+    "val": "0.3100"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "distmult",
+    "self-adversarial-sans",
+    "0.31"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adv. SANS",
+    "val": "53.12%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "rotate",
+    "self-adv-sans",
+    "53.12"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Self-Adversarial negative sampling",
+    "val": "52.73%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe",
+    "self-adversarial-negative-sampling",
+    "52.73"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "NSCaching",
+    "val": "0.8306"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "distmult",
+    "nscaching",
+    "0.8306"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adv. RW-SANS",
+    "val": "96.09%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rotate",
+    "self-adv-rw-sans",
+    "96.09"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Uniform negative sampling",
+    "val": "96.09%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rotate",
+    "uniform-negative-sampling",
+    "96.09"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Self-Adversarial SANS",
+    "val": "53.12%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "rotate",
+    "self-adversarial-sans",
+    "53.12"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 8663,
+   "output_tokens": 168,
+   "reasoning_tokens": 103,
+   "cost_usd": 0.023336,
+   "latency_s": 2.78,
+   "text": "[\n  {\n    \"id\": 3,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"53.03% is for FB15K-237; the WN18RR score is 57.29%.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 3,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "53.03% is for FB15K-237; the WN18RR score is 57.29%."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+Only Table 2 is a main results table; Tables 1, 4 and 5 are dataset statistics or per-relation breakdowns and are skipped. "HypHKGE (Ours)" is kept as written, since the context lists only "Hyperbolic Hierarchical KGE" and "EucHKGE" and HypHKGE is not clearly that name. No NS method is stated, so every row uses "Unknown".
+
+**WN18RR**
+- MRR: HypHKGE .477, MuRMP .470, AttH .466
+- Hits@1: HypHKGE .437, MuRMP .426, EucHKGE .425
+- Hits@3: HypHKGE .492, MuRP .484 and AttH .484 tie for second, so the third-ranked score is .484 and no other row is kept.
+- Hits@10: HypHKGE .556, AttH .551, MuRMP .547
+
+**FB15K-237**
+- MRR: HypHKGE .330, AttH .324, then 5⋆E .323 and MuRP .323 tied for third.
+- Hits@1: HypHKGE .240 and 5⋆E .240 tie for first, then AttH .236.
+- Hits@3: HypHKGE .361, 5⋆E .355, AttH .354
+- Hits@10: HypHKGE .510, then MuRMP .502, then 5⋆E .501, MuRP .501 and AttH .501 tied for third.
+
+**YAGO3-10**
+- MRR: HypHKGE .427, AttH .397, MuRMP .395
+- Hits@1: HypHKGE .344, AttH .310, then MuRMP .308 and EucHKGE .308 tied for third.
+- Hits@3: HypHKGE .470, AttH .437, EucHKGE .432
+- Hits@10: HypHKGE .588, then MuRMP .566 and AttH .566 tied for second, so the third-ranked score is .566 and no other row is kept.
+
+**Models with no kept score**
+- MuRE: its best placing is 5th, on WN18RR Hits@1 (.421), behind HypHKGE, MuRMP, EucHKGE and MuRP (.420 is lower, so MuRE is actually 4th there). On WN18RR Hits@3 it is 5th, behind HypHKGE, MuRP, AttH and EucHKGE. The best is therefore WN18RR Hits@1 .421.
+- AttE: its best placing is 4th, on YAGO3-10 Hits@3 (.410), behind HypHKGE, AttH and EucHKGE.
+- HAKE, RotatE and ComplEx: these rank low everywhere, so each needs one extra score.
+  - HAKE: its best is 10th out of 10 or 9 in most columns. Its WN18RR Hits@10 (.467) is 9th of 10, ahead only of ComplEx. YAGO3-10 Hits@10 (.430) is 7th of 9, ahead of RotatE, ComplEx and MuRP. YAGO3-10 MRR (.253) is also 7th, ahead of RotatE, MuRP and ComplEx. On YAGO3-10 Hits@1 (.164) it is 7th, and on Hits@3 (.286) it is 7th, ahead of RotatE, MuRP and ComplEx. The first 7th place in table order is YAGO3-10 MRR .253.
+  - RotatE: on YAGO3-10 MRR (.235) it is 8th, ahead of MuRP .230 and ComplEx. On Hits@1 (.153) it is 8th, and on Hits@3 (.260) it is 8th, ahead of .247. On Hits@10 (.410) it is 8th, ahead of .392. It is 9th on WN18RR. The first 8th place is YAGO3-10 MRR .235.
+  - ComplEx: on YAGO3-10 Hits@1 (.116) it is last, and on YAGO3-10 MRR (.198) it is also last. It is last everywhere, so the first in table order is WN18RR MRR .367.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".477"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"MuRMP","NSMethod":"Unknown","EvaluationSetting":null,"result":".470"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".466"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".437"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"MuRMP","NSMethod":"Unknown","EvaluationSetting":null,"result":".426"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"EucHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".425"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"MuRE","NSMethod":"Unknown","EvaluationSetting":null,"result":".421"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".492"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"MuRP","NSMethod":"Unknown","EvaluationSetting":null,"result":".484"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".484"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".556"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".551"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"MuRMP","NSMethod":"Unknown","EvaluationSetting":null,"result":".547"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".330"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".324"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"5⋆E","NSMethod":"Unknown","EvaluationSetting":null,"result":".323"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"MuRP","NSMethod":"Unknown","EvaluationSetting":null,"result":".323"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".240"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"5⋆E","NSMethod":"Unknown","EvaluationSetting":null,"result":".240"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".236"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".361"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"5⋆E","NSMethod":"Unknown","EvaluationSetting":null,"result":".355"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".354"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".510"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"MuRMP","NSMethod":"Unknown","EvaluationSetting":null,"result":".502"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"5⋆E","NSMethod":"Unknown","EvaluationSetting":null,"result":".501"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"MuRP","NSMethod":"Unknown","EvaluationSetting":null,"result":".501"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".501"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".427"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".397"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"MuRMP","NSMethod":"Unknown","EvaluationSetting":null,"result":".395"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@1","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".344"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@1","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".310"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@1","KGEModel":"MuRMP","NSMethod":"Unknown","EvaluationSetting":null,"result":".308"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@1","KGEModel":"EucHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".308"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@3","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".470"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@3","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".437"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@3","KGEModel":"EucHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".432"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@3","KGEModel":"AttE","NSMethod":"Unknown","EvaluationSetting":null,"result":".410"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"HypHKGE","NSMethod":"Unknown","EvaluationSetting":null,"result":".588"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"MuRMP","NSMethod":"Unknown","EvaluationSetting":null,"result":".566"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"AttH","NSMethod":"Unknown","EvaluationSetting":null,"result":".566"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"HAKE","NSMethod":"Unknown","EvaluationSetting":null,"result":".253"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".235"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":".367"}
+]}
+```

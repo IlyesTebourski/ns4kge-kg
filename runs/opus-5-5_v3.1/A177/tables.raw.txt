@@ -1,0 +1,80 @@
+Rows are kept as the top 3 per dataset and metric over the filtered setting, plus one best-ranked score for each KGE model with nothing kept. No NS method is named in the table, so every row uses "Unknown". Hits@10 is reported in %, so values carry a "%" suffix. Duplicate DistMult rows are kept with the names as written in the table.
+
+**WN18 MR (lowest is best):** TEKE_H 114, SSP 156, STransE 206.
+
+**WN18 Hits@10:** R-GCN+ 96.4%, IRN 95.3%, Ensemble DistMult 95.0%.
+
+**WN18 MRR:** ComplEx 0.941, NLFeat 0.940, HolE 0.938.
+
+**FB15k MR:** ProjE wlistwise 34, Ensemble DistMult 35.9, IRN 38.
+
+**FB15k Hits@10:** IRN 92.7%, Ensemble DistMult 90.4%, Single DistMult 89.3%.
+
+**FB15k MRR:** Ensemble DistMult 0.837, NLFeat 0.822, Single DistMult 0.798.
+
+**Models with no kept score, one extra row each (their best rank, first in table order if tied):**
+- **SE:** best rank is Hits@10 WN18 80.5 (rank 32) versus FB15k MR 162 (rank 26). It ranks higher on FB15k MR 162, which is kept.
+- **Unstructured:** WN18 MR 304 is rank 9 or 10. Ranks on WN18 MR are 114, 156, 206, 211, 212, 218, 225, 249, 251, 270, 303, 304, so 304 is rank 12; this is the best available.
+- **TransE:** WN18 MR 251, rank 9.
+- **TransH:** FB15k MR. Ranks on FB15k MR are 34, 35.9, 38, 42.2, 50, 58, 58, 59, 69, 75, 75, 77, 78, 82, 82, 87, so 87 is rank 16. WN18 MR 303 is rank 11, so WN18 MR 303 is kept.
+- **TransR:** WN18 MR 225, rank 7.
+- **CTransR:** WN18 MR 218, rank 6.
+- **KG2E:** FB15k MR 59, rank 8.
+- **TransD:** WN18 MR 212, rank 5.
+- **lppTransD:** WN18 MR 270 is rank 10. FB15k Hits@10 ranks are 92.7, 90.4, 89.3, 88.4, 87.0, 84.6, 84.2, 84.2, 84.0, 82.4, 79.7, 79.7, 79.5, 79.0, 78.7, so 78.7 is rank 15. FB15k MR 78 is rank 13. WN18 MR 270 is kept.
+- **TranSparse:** WN18 MR 211, rank 4.
+- **TATEC:** FB15k MR 58, rank 6 (tie).
+- **NTN:** MRR WN18 0.53. WN18 MRR ranks are 0.941, 0.940, 0.938, 0.83, 0.822, 0.819, 0.797, 0.790, 0.691, 0.657, 0.53, so 0.53 is rank 11. FB15k MRR 0.25 is last. WN18 MRR 0.53 is kept.
+- **ProjE, IRN, HolE, ComplEx:** already kept.
+- **STransE:** already kept.
+- **RTransE:** FB15k MR 50, rank 5.
+- **PTransE:** FB15k MR 58 is rank 6; FB15k Hits@10 84.6 is also rank 6. MR comes first in table order, so FB15k MR 58 is kept.
+- **GAKE:** FB15k MR 119 is rank 18. FB15k Hits@10 64.8 is lower ranked. FB15k MR 119 is kept.
+- **Gaifman:** FB15k MR 75 is rank 10; FB15k Hits@10 84.2 is rank 7. FB15k Hits@10 84.2 is kept.
+- **Hiri:** WN18 MRR 0.691 is rank 9; FB15k MRR 0.603 is rank 7 (0.837, 0.822, 0.798, 0.696, 0.692, 0.654, 0.603). FB15k MRR 0.603 is kept.
+- **DistMult (orig):** WN18 MRR 0.83, rank 4.
+- **DistMult (Toutanova and Chen, 2015):** FB15k MRR 0.555 is rank 8; FB15k Hits@10 79.7 is rank 11. FB15k MRR 0.555 is kept.
+- **DistMult (Trouillon et al., 2017):** WN18 MRR 0.822, rank 5.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TEKE_H","NSMethod":"Unknown","EvaluationSetting":null,"result":"114"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"SSP","NSMethod":"Unknown","EvaluationSetting":null,"result":"156"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"STransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"206"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"R-GCN+","NSMethod":"Unknown","EvaluationSetting":null,"result":"96.4%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"IRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.3%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"Ensemble DistMult (this work)","NSMethod":"Unknown","EvaluationSetting":null,"result":"95.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.941"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"Node+LinkFeat","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.940"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.938"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"ProjE","NSMethod":"Unknown","EvaluationSetting":null,"result":"34"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"Ensemble DistMult (this work)","NSMethod":"Unknown","EvaluationSetting":null,"result":"35.9"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"IRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"38"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"IRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"92.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"Ensemble DistMult (this work)","NSMethod":"Unknown","EvaluationSetting":null,"result":"90.4%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"Single DistMult (this work)","NSMethod":"Unknown","EvaluationSetting":null,"result":"89.3%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"Ensemble DistMult (this work)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.837"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"Node+LinkFeat","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.822"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"Single DistMult (this work)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.798"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"SE","NSMethod":"Unknown","EvaluationSetting":null,"result":"162"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"Unstructured","NSMethod":"Unknown","EvaluationSetting":null,"result":"304"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"251"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransH","NSMethod":"Unknown","EvaluationSetting":null,"result":"303"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"225"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"CTransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"218"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"KG2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"59"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransD","NSMethod":"Unknown","EvaluationSetting":null,"result":"212"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"lppTransD","NSMethod":"Unknown","EvaluationSetting":null,"result":"270"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TranSparse","NSMethod":"Unknown","EvaluationSetting":null,"result":"211"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"TATEC","NSMethod":"Unknown","EvaluationSetting":null,"result":"58"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"NTN","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.53"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"RTransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"50"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"PTransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"58"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"GAKE","NSMethod":"Unknown","EvaluationSetting":null,"result":"119"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"Gaifman","NSMethod":"Unknown","EvaluationSetting":null,"result":"84.2%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"Hiri","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.603"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"DistMult (orig) (Yang et al., 2015)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.83"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"DistMult (Toutanova and Chen, 2015)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.555"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"DistMult (Trouillon et al., 2017)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.822"}
+]}
+```

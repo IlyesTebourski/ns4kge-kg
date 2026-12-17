@@ -1,0 +1,39 @@
+Only Table 2 qualifies as a main results table (test-set scores). The others are skipped: Table 1 lists training strategies, Table 3 and Table 7 are hyperparameter tables, and Table 9 reports validation scores.
+
+Table 2 gives no NS method per row, so every row uses NSMethod "Unknown". Values are percentages per the caption, so "%" is appended. For TransE, ComplEx and ConvE the best of their duplicate scores is kept.
+
+**Top 3 per dataset and metric**
+- FB15K-237 MRR: ComplEx-N3 37.0; RESCAL 35.8 (Recent, TuckER); TuckER 35.8 and DistMult 35.7 (Large) come next. Treating models by name, the order is ComplEx-N3 37.0, TuckER 35.8, then RESCAL and DistMult tied at 35.7, so the top 3 plus the tie gives ComplEx-N3, TuckER, RESCAL, DistMult.
+- FB15K-237 Hits@10: ComplEx-N3 56.0, DistMult 54.8, TuckER 54.4.
+- WNRR MRR: ComplEx-N3 49.0, RotatE 47.6, ComplEx 47.5.
+- WNRR Hits@10: ComplEx-N3 58.0, RotatE 57.1, ComplEx 54.7.
+
+**Extra rows for models with no kept score**
+- TransE: its best rank is on WNRR Hits@10 with 52.0 (ours), but its rank is lower on the other metrics. Comparing ranks across metrics:
+  - FB15K-237 MRR: 31.3 ranks after 37.0, 35.8, 35.7, 35.7, 35.0, 34.8, 34.3, 33.9, 33.8, 32.5, so about 11th.
+  - WNRR Hits@10: 52.0 ranks after 58.0, 57.1, 54.7, 54.4, 54.4, 53.1, 52.6, so 8th.
+  - FB15K-237 Hits@10: 49.7 is lower still.
+  - The extra row is therefore TransE WNRR Hits@10 52.0.
+- ConvE: FB15K-237 MRR 33.9 ranks 8th. WNRR MRR 44.2 ranks after 49.0, 47.6, 47.5, 47.0, 47.0, 46.7, 45.5, 45.2, so 9th. FB15K-237 Hits@10 52.1 ranks after 56.0, 54.8, 54.4, 54.1, 54.0, 53.6, 53.3, 53.1, so 9th. The extra row is ConvE FB15K-237 MRR 33.9.
+- SACN: FB15K-237 MRR 35.0 ranks 5th. WNRR MRR 47.0 ranks 4th (tied with TuckER). The extra row is SACN WNRR MRR 47.0.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"ComplEx-N3","NSMethod":"Unknown","EvaluationSetting":null,"result":"37.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":"35.8%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Unknown","EvaluationSetting":null,"result":"35.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"35.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"ComplEx-N3","NSMethod":"Unknown","EvaluationSetting":null,"result":"56.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.8%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.4%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"MRR","KGEModel":"ComplEx-N3","NSMethod":"Unknown","EvaluationSetting":null,"result":"49.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"47.6%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"47.5%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"Hits@10","KGEModel":"ComplEx-N3","NSMethod":"Unknown","EvaluationSetting":null,"result":"58.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"57.1%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"52.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"33.9%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WNRR","Metric":"MRR","KGEModel":"SACN","NSMethod":"Unknown","EvaluationSetting":null,"result":"47.0%"}
+]}
+```

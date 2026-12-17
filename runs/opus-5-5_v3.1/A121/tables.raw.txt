@@ -1,0 +1,33 @@
+Only one table holds main results: the second "Table 2", which reports FB15k-237 scores even though its caption says WN18RR. The first "Table 2" is dataset statistics and Table 5 is a per-relation breakdown, so both are skipped. No NS method appears in the results table, so every row uses NSMethod "Unknown". "DisMult" is taken as an abbreviation of DistMult from the article context.
+
+**MRR** (TransE .294, DistMult .241, ConvE .325, HyperKG .280, MuRP .323, RotatE .338, HBE .336): the top 3 are RotatE .338, HBE .336 and ConvE .325.
+
+**Hits@1** (DistMult .155, ConvE .237, MuRP .235, RotatE .241, HBE .239): the top 3 are RotatE, HBE and ConvE.
+
+**Hits@3** (DistMult .263, ConvE .356, MuRP .353, RotatE .375, HBE .372): the top 3 are RotatE, HBE and ConvE.
+
+**Hits@10** (TransE .465, DistMult .419, ConvE .501, HyperKG .452, MuRP .501, RotatE .533, HBE .534): the top 3 are HBE .534, RotatE .533, and ConvE and MuRP tied at .501, so both tied rows are kept.
+
+**Extra rows (step 3)** go to models with no score kept anywhere: TransE, DistMult and HyperKG.
+- TransE ranks 5th in MRR and 4th in Hits@10, so it gets Hits@10 .465.
+- HyperKG ranks 5th in MRR and 5th in Hits@10. On a tie the first in table order wins, and MRR comes first, so it gets MRR .280.
+- DistMult ranks 7th in MRR, 5th in Hits@1, 5th in Hits@3 and 7th in Hits@10. Its best rank is 5th, shared by Hits@1 and Hits@3; Hits@1 comes first in table order, so it gets Hits@1 .155.
+
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".338"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"HBE","NSMethod":"Unknown","EvaluationSetting":null,"result":".336"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":".325"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".241"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"HBE","NSMethod":"Unknown","EvaluationSetting":null,"result":".239"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":".237"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".375"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"HBE","NSMethod":"Unknown","EvaluationSetting":null,"result":".372"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":".356"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"HBE","NSMethod":"Unknown","EvaluationSetting":null,"result":".534"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".533"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":".501"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"MuRP","NSMethod":"Unknown","EvaluationSetting":null,"result":".501"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":".465"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"HyperKG","NSMethod":"Unknown","EvaluationSetting":null,"result":".280"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":".155"}
+]}

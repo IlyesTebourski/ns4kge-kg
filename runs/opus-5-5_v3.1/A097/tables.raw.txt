@@ -1,0 +1,90 @@
+Table 2 is the only main results table. Table 3 is broken down by relation, Table 4 by relation category, and Table 5 is a model summary, so all three are skipped.
+
+AprilE(w/o PR.) and AprilE(sym.) are ablation variants that appear as rows in the main table. I keep them as distinct rows, with names as written.
+
+Top-3 scores per (dataset, metric):
+
+**FB15k MR** (values: TransE 125, TransH 87, DistMult 97, ConvE 64, RotatE 40, w/o 43, sym 41, AprilE 40)
+- RotatE 40
+- AprilE 40
+- AprilE(sym.) 41
+
+The two 40s tie for 1st, so the 3rd place goes to 41. That gives three rows.
+
+**FB15k Hits@10**
+- AprilE .889
+- AprilE(sym.) .887
+- RotatE .884
+
+**WN18 MR** (values: 251, 388, 902, 504, 309, 257, 247, 244)
+- AprilE 244
+- AprilE(sym.) 247
+- TransE 251
+
+**WN18 Hits@10**
+- R-GCN+ .964
+- RotatE .959
+- AprilE .959
+
+The 3rd score is .959 and there are no further ties with it.
+
+**FB15k-237 MR**
+- AprilE 165
+- RotatE 177
+- AprilE(sym.) 178
+
+**FB15k-237 Hits@10**
+- AprilE .535
+- RotatE .533
+- AprilE(sym.) .526
+
+**WN18RR MR**
+- AprilE 3104
+- AprilE(sym.) 3239
+- RotatE 3340
+
+**WN18RR Hits@10**
+- RotatE .571
+- AprilE .553
+- AprilE(sym.) .542
+
+Models with no score kept yet get one extra row each, at their best rank:
+- **TransH:** ranks are FB15k MR 87 (5th), FB15k H@10 (9th), WN18 MR 388 (6th), WN18 H@10 (9th). Best is 5th on FB15k MR, 87.
+- **DistMult:** FB15k MR 97 (6th). WN18RR H@10 .490 is 5th among 6 entries (.571, .553, .542, .532, .510, .490 → 6th). FB15k-237 MR 254 is 6th or 7th. WN18 H@10 .936 is 7th. Best is FB15k MR, 6th. A tie with WN18RR H@10 (6th) is resolved by table order, which picks FB15k MR first.
+- **ComplEx:** WN18RR H@10 .510 is 5th. FB15k H@10 .840 is 7th. FB15k-237 MR 339 is 7th. Best is WN18RR H@10, 5th.
+- **ConvE:** FB15k H@10 .873 is 5th. FB15k-237 MR 246 is 5th. FB15k MR 64 is 5th. WN18 H@10 .955 is 4th (tied with sym). Best is WN18 H@10 .955.
+- **AprilE(w/o PR.):** FB15k MR 43 is 4th. WN18 MR 257 is 4th. FB15k-237 H@10 .521 is 4th. WN18RR MR 3750 is 4th. FB15k H@10 .880 is 4th. All are 4th, so the first in table order is FB15k MR 43.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"40"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":"40"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"AprilE(sym.)","NSMethod":"Unknown","EvaluationSetting":null,"result":"41"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":".889"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"AprilE(sym.)","NSMethod":"Unknown","EvaluationSetting":null,"result":".887"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".884"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":"244"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"AprilE(sym.)","NSMethod":"Unknown","EvaluationSetting":null,"result":"247"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"251"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"R-GCN+","NSMethod":"Unknown","EvaluationSetting":null,"result":".964"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".959"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":".959"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":"165"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"177"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"AprilE(sym.)","NSMethod":"Unknown","EvaluationSetting":null,"result":"178"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":".535"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".533"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"AprilE(sym.)","NSMethod":"Unknown","EvaluationSetting":null,"result":".526"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":"3104"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"AprilE(sym.)","NSMethod":"Unknown","EvaluationSetting":null,"result":"3239"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"3340"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".571"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"AprilE","NSMethod":"Unknown","EvaluationSetting":null,"result":".553"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"AprilE(sym.)","NSMethod":"Unknown","EvaluationSetting":null,"result":".542"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"TransH","NSMethod":"Unknown","EvaluationSetting":null,"result":"87"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"97"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":".510"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":".955"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"AprilE(w/o PR.)","NSMethod":"Unknown","EvaluationSetting":null,"result":"43"}
+]}
+```

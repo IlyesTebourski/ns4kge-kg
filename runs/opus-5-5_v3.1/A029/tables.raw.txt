@@ -1,0 +1,51 @@
+Only Table 3 is a results table. NS names are resolved from the article context: SANS → Structure Aware Negative Sampling; MDNCaching → Matrix Decomposed Negative Caching; Bernoulli → Bernoulli Negative Sampling.
+
+**Top 3 per dataset and metric**
+
+| Dataset | Metric | 1st | 2nd | 3rd |
+|---|---|---|---|---|
+| WN18RR | MRR | ComplEx+MDN 0.4729 | ComplEx+NSC 0.4463 | ComplEx+Bern 0.4431 |
+| WN18RR | MR | DistMult+MDN 2946 | TransE+MDN 3054 | TransD+NSC 3104 |
+| WN18RR | Hits@10 | ComplEx+MDN 54.05 | TransE+SANS 53.41 | TransE+MDN 53.20 |
+| FB15K237 | MRR | ComplEx+MDN 0.3594 | TransE+MDN 0.3330 | ComplEx+NSC 0.3021 |
+| FB15K237 | MR | TransE+NSC 186 | TransD+Bern 188 | TransD+NSC 189 |
+| FB15K237 | Hits@10 | ComplEx+MDN 53.29 | TransE+MDN 52.30 | TransE+SANS 48.50 |
+
+**Coverage check**
+- All four models appear in the kept rows: ComplEx, DistMult, TransE and TransD.
+- Four NS methods appear: MDN, NSCaching, Bernoulli and SANS.
+- KBGAN appears in no kept row, so it gets one extra score:
+  - Its best rank is 2nd: WN18RR Hits@10 under TransD, where KBGAN's 46.41 ties with Bernoulli for second behind NSCaching's 48.39.
+  - Elsewhere it ranks lower: on WN18RR MRR under TransE it is 2nd among non-MDN rows but 3rd overall, after SANS and MDN.
+  - "Closest to the top" is read as rank within the full (dataset, metric) group across all models. In that reading KBGAN's best ranks are:
+    - FB15K237 MRR, TransE (0.2926): about 6th.
+    - FB15K237 Hits@10, TransE (46.59): ranks after 53.29, 52.30, 48.50, 48.05, 47.85, 47.64, so 7th.
+    - FB15K237 MR: 276 is the best KBGAN value.
+    - FB15K237 MRR at 0.2926 is the top KBGAN entry, at 6th.
+  - Its best rank is therefore 6th, on FB15K237 MRR (TransE+KBGAN 0.2926), which is the extra row included.
+
+Uniform and IGAN have no results in the tables, so they get no rows.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"0.4729"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"NSCaching","EvaluationSetting":null,"result":"0.4463"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Bernoulli Negative Sampling","EvaluationSetting":null,"result":"0.4431"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"DistMult","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"2946"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TransE","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"3054"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TransD","NSMethod":"NSCaching","EvaluationSetting":null,"result":"3104"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"54.05"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Structure Aware Negative Sampling","EvaluationSetting":null,"result":"53.41"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"53.20"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"0.3594"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MRR","KGEModel":"TransE","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"0.3330"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"NSCaching","EvaluationSetting":null,"result":"0.3021"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MR","KGEModel":"TransE","NSMethod":"NSCaching","EvaluationSetting":null,"result":"186"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MR","KGEModel":"TransD","NSMethod":"Bernoulli Negative Sampling","EvaluationSetting":null,"result":"188"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MR","KGEModel":"TransD","NSMethod":"NSCaching","EvaluationSetting":null,"result":"189"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"53.29"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Matrix Decomposed Negative Caching","EvaluationSetting":null,"result":"52.30"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Structure Aware Negative Sampling","EvaluationSetting":null,"result":"48.50"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MRR","KGEModel":"TransE","NSMethod":"KBGAN","EvaluationSetting":null,"result":"0.2926"}
+]}
+```

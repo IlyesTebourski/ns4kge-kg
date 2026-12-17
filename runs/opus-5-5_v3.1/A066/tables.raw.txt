@@ -1,0 +1,48 @@
+Only the first [Table 2] is a main results table. The second [Table 2] is a per-relation breakdown, so it is skipped. Raw MRR is excluded, which leaves filtered MRR, Hits@1, Hits@3 and Hits@10 for each dataset.
+
+**WN18**
+- MRR: ComplEx 0.941, HolE 0.938, DistMult 0.822
+- Hits@1: ComplEx 0.936, HolE 0.93, DistMult 0.728
+- Hits@3: ComplEx 0.945 and HolE 0.945 (tied), DistMult 0.914
+- Hits@10: HolE 0.949, ComplEx 0.947, DistMult 0.936
+
+**FB15K**
+- MRR: ComplEx 0.692, DistMult 0.654, HolE 0.524
+- Hits@1: ComplEx 0.599, DistMult 0.546, HolE 0.402
+- Hits@3: ComplEx 0.759, DistMult 0.733, HolE 0.613
+- Hits@10: ComplEx 0.840, DistMult 0.824, HolE 0.739
+
+**Models with no score kept**
+- TransE ranks 4th in every metric except WN18 Hits@3, where it ranks 5th. The first tie in table order is WN18 MRR, at 0.454.
+- CP (Canonical Polyadic) ranks 5th everywhere except WN18 Hits@3, where it ranks 4th at 0.080. It does not rank 4th in any metric that comes earlier in table order, so WN18 Hits@3 is its best rank and that score is kept.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.941"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.938"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.822"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.454"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.936"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.93"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.728"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.945"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.945"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.914"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"Canonical Polyadic","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.080"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.949"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.947"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.936"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.692"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.654"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.524"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.599"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.546"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.402"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@3","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.759"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@3","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.733"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@3","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.613"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.840"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.824"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"HolE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.739"}
+]}
+```

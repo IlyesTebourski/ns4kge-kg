@@ -2,46 +2,200 @@
   "@context": {
     "@language": "en",
     "@vocab": "https://schema.org/",
-    "cr": "http://mlcommons.org/croissant/",
-    "dct": "http://purl.org/dc/terms/",
-    "sc": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
     "conformsTo": "dct:conformsTo",
-    "sha256": "cr:sha256",
-    "encodingFormat": "sc:encodingFormat",
-    "contentUrl": "sc:contentUrl",
-    "citeAs": "cr:citeAs"
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "samplingRate": "cr:samplingRate",
+    "equivalentProperty": "cr:equivalentProperty"
   },
   "@type": "sc:Dataset",
   "conformsTo": "http://mlcommons.org/croissant/1.0",
   "name": "NS4KGE-KG",
-  "description": "Knowledge graph of configuration-level experimental results for negative sampling in KGE, populated from 55 scientific articles (2013–2025). 53,057 RDF triples; 6,563 experimental configurations.",
+  "description": "Knowledge graph of the experimental configurations reported in 217 scientific articles on knowledge graph embedding (KGE) models and negative sampling (NS) methods: 12,109 configurations from 209 articles, 926 KGE models, 377 NS methods and 136 datasets, with training settings, code repositories and PROV-O provenance (178,603 RDF triples).",
   "url": "https://w3id.org/ns4kge/kg",
-  "version": "1.0.2",
-  "datePublished": "2026-05-13",
+  "sameAs": "https://github.com/IlyesTebourski/ns4kge-kg",
+  "version": "3.0.0",
+  "datePublished": "2026-12-17",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "citeAs": "Tebourski, Paris, Preda, Saïs. An Ontology for Analyzing Negative Sampling in Knowledge Graph Embedding Literature.",
+  "keywords": [
+    "negative sampling",
+    "knowledge graph embeddings",
+    "experimental configurations",
+    "scientific knowledge graph",
+    "RDF"
+  ],
+  "citeAs": "Tebourski, I., Paris, P.-H., Preda, N., Saïs, F.: NS4KGE Knowledge Graph, version 3.0.0 (2026). https://w3id.org/ns4kge/kg",
   "creator": [
-    { "@type": "sc:Person", "name": "Ilyes Tebourski" },
-    { "@type": "sc:Person", "name": "Pierre-Henri Paris" },
-    { "@type": "sc:Person", "name": "Nicoleta Preda" },
-    { "@type": "sc:Person", "name": "Fatiha Saïs" }
+    {
+      "@type": "sc:Person",
+      "name": "Ilyes Tebourski"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Pierre-Henri Paris"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Nicoleta Preda"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Fatiha Saïs"
+    }
   ],
   "distribution": [
     {
       "@type": "cr:FileObject",
-      "@id": "ns4kge_populated.ttl",
-      "name": "ns4kge_populated.ttl",
-      "description": "Assembled RDF/Turtle knowledge graph.",
-      "contentUrl": "https://raw.githubusercontent.com/IlyesTebourski/ns4kge-kg/v1.0.2-paper/kg/ns4kge_populated.ttl",
-      "encodingFormat": "text/turtle"
+      "@id": "kg-ttl",
+      "name": "ns4kge_kg_v3.ttl",
+      "description": "The knowledge graph (178,603 triples), RDF/Turtle.",
+      "contentUrl": "https://raw.githubusercontent.com/IlyesTebourski/ns4kge-kg/v3.0.0/kg/ns4kge_kg_v3.ttl",
+      "encodingFormat": "text/turtle",
+      "sha256": "3009b8e78580a2b7624eb8b11bf06f35aae12ef474b70b0ec88f607f118de909"
     },
     {
       "@type": "cr:FileObject",
-      "@id": "sources.csv",
-      "name": "sources.csv",
-      "description": "Article-level source metadata (titles, years, source DOIs/URLs, checksums).",
-      "contentUrl": "https://raw.githubusercontent.com/IlyesTebourski/ns4kge-kg/v1.0.2-paper/provenance/sources.csv",
-      "encodingFormat": "text/csv"
+      "@id": "void-ttl",
+      "name": "void.ttl",
+      "description": "VoID statistics of the graph.",
+      "contentUrl": "https://raw.githubusercontent.com/IlyesTebourski/ns4kge-kg/v3.0.0/void.ttl",
+      "encodingFormat": "text/turtle",
+      "sha256": "54d7104f8023fa076befc40a189966c8356e300e9c1d27aae0de2ab38d58304f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "corpus-csv",
+      "name": "inclus_217.csv",
+      "description": "The 217 corpus articles: identifier, title, year, DOI and OpenAlex id.",
+      "contentUrl": "https://raw.githubusercontent.com/IlyesTebourski/ns4kge-kg/v3.0.0/corpus/inclus_217.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "c74c1494fe2600e76c2e5178144a541d9ec97fca230b46a9bcc86258c50908d5"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "articles",
+      "name": "articles",
+      "description": "Articles of the corpus.",
+      "key": {
+        "@id": "articles/id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "articles/id",
+          "name": "id",
+          "description": "Article identifier in the graph (A001...).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "corpus-csv"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "articles/titre",
+          "name": "titre",
+          "description": "Title.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "corpus-csv"
+            },
+            "extract": {
+              "column": "titre"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "articles/annee",
+          "name": "annee",
+          "description": "Publication year.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "corpus-csv"
+            },
+            "extract": {
+              "column": "annee"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "articles/doi",
+          "name": "doi",
+          "description": "DOI, if any.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "corpus-csv"
+            },
+            "extract": {
+              "column": "doi"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "articles/openalex_id",
+          "name": "openalex_id",
+          "description": "OpenAlex work identifier.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "corpus-csv"
+            },
+            "extract": {
+              "column": "openalex_id"
+            }
+          }
+        }
+      ]
     }
   ]
 }

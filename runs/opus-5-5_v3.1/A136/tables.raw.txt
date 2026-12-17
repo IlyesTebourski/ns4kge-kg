@@ -1,0 +1,51 @@
+Only Table 3 is a main results table. The others are pattern support, model sizes, per-relation scores, embedding constructions, cardinality breakdowns, pattern-stratified scores, reasoning steps and dataset statistics. Model names are resolved from the context: "Func. ExpressivE" becomes Functional ExpressivE, and "Base ExpressivE" is kept as is. No NS method appears in Table 3, so every row uses "Unknown".
+
+**Top 3 per dataset and metric**
+
+| Dataset | Metric | 1st | 2nd | 3rd |
+|---|---|---|---|---|
+| WN18RR | Hits@1 | Base .464 | TuckER .443 | RotatE .428 |
+| WN18RR | Hits@3 | Base .522 | Func .519 | RotatE .492 |
+| WN18RR | Hits@10 | Func .619 | Base .597 | RotatE .571 |
+| WN18RR | MRR | Base .508 | Func .482 | RotatE .476 |
+| FB15k-237 | Hits@1 | TuckER .266 | Func .256 | Base .243 |
+| FB15k-237 | Hits@3 | TuckER .394 | Func .387 | RotatE .375 |
+| FB15k-237 | Hits@10 | TuckER .544 | BoxE .538 | ComplEx .536 |
+| FB15k-237 | MRR | TuckER .358 | Func .350 | ComplEx .348 |
+
+**Models with no kept score**
+
+- **BoxE** already has FB15k-237 Hits@10 .538, so it needs nothing extra.
+- **TransE** has no kept score. Its best placement is FB15k-237 Hits@3 .372, which ranks 5th (after TuckER, Func, RotatE .375, BoxE .374). In FB15k-237 Hits@10 it ranks 6th, and in MRR .332 it ranks 7th. So FB15k-237 Hits@3 is its extra score.
+- **DistMult** has no kept score. In WN18RR MRR (.452) it ranks behind Base, Func, RotatE, ComplEx .475 and TuckER .470, which is 6th. In FB15k-237 MRR (.343) it ranks behind TuckER, Func, ComplEx and RotatE .338? No: .343 is higher than .338, so it ranks 4th. In FB15k-237 Hits@10 (.531) it ranks behind .544, .538, .536, .535 and .533, which is 6th. So FB15k-237 MRR is its extra score.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"Base ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".464"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":".443"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".428"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"Base ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".522"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"Functional ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".519"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".492"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"Functional ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".619"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"Base ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".597"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".571"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"Base ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".508"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"Functional ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".482"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".476"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":".266"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"Functional ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".256"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"Base ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".243"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":".394"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"Functional ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".387"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".375"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":".544"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"BoxE","NSMethod":"Unknown","EvaluationSetting":null,"result":".538"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":".536"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"TuckER","NSMethod":"Unknown","EvaluationSetting":null,"result":".358"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"Functional ExpressivE","NSMethod":"Unknown","EvaluationSetting":null,"result":".350"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":".348"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":".343"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":".372"}
+]}
+```

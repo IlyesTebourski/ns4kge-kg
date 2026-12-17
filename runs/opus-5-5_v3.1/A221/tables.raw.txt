@@ -1,0 +1,82 @@
+Results tables: Table 4 (FB15K) and Table 5 (FB15k-237, WN18RR). Table 6 is a relation-category breakdown and is skipped. No NS method is stated in either table, so all rows use "Unknown".
+
+**FB15K (Table 4; dataset name written as "FB15K" in the caption).** The column header says "FB15K"? Table 4 has no dataset header, only the caption, so "FB15K" is used.
+- MRR: RotatE .797, TimE .795, ReflectE .786.
+- MR: ReflectE 36, RotatE 40, TimE 45.9.
+- Hits@1: TimE .747, RotatE .746, ConvR .720.
+- Hits@3: ReflectE .844, RotatE .830, ConvR .826.
+- Hits@10: ReflectE .898, ConvR .887, RotatE .884.
+
+**FB15k-237 (Table 5).**
+- MRR: ConvKB .396, ReflectE .358, InteractE .354.
+- MR: ReflectE 148, TimE 171, InteractE 172.
+- Hits@1: ReflectE .263 and InteractE .263 (tied), ConvR .261.
+- Hits@3: ReflectE .396, ConvR .385, ATTH .384.
+- Hits@10: ReflectE .546, ATTH .540, TimE .537.
+
+**WN18RR (Table 5).**
+- MRR: ReflectE .488, ATTH .486, TimE .477.
+- MR: ReflectE 1730, ConvKB 2554, TimE 2858.
+- Hits@1: ReflectE .450, then ConvR .443 and ATTH .443 (tied for second, so both kept).
+- Hits@3: ReflectE .501, ATTH .499, TimE .493.
+- Hits@10: TimE .577, ATTH .573, RotatE .571.
+
+**Models with no score kept (step 3).** TransE, ComplEx, SimplE and ConvE each get one extra score: the one where they rank closest to the top.
+- TransE: its best rank is 6th on FB15K MR, but the "–" entries are missing values. FB15K MR has only 4 values, so TransE has no score there. Its other ranks are FB15k-237 MR (347, last) and WN18RR MR (3384, rank 5 after 1730, 2554, 2858, 3340), and it is lower elsewhere. Its MRR ranks are low; WN18RR H@10 .501 is last. Checking WN18RR MR again: 1730, 2554, 2858, 3340, 3384, 5202, 5261, 5277, so TransE is 5th. FB15k-237 H@10 .465 is last. FB15K H@10 .749 is last. So TransE's extra score is WN18RR MR, rank 5.
+- ComplEx: its best rank is 4th, on WN18RR MR (5261) after 1730, 2554, 2858, 3340, 3384, 5202, i.e. 7th there. Ranks elsewhere: FB15k-237 MR 339 is 6th; WN18RR H@3 .46 ranks behind .501, .499, .493, .492, .489, so 6th; FB15K MRR .692 is 7th. WN18RR H@1 is .45, .443, .443, .430, .428, .428, .41, so 7th. WN18RR MRR .44 is last. WN18RR H@10 .51 ranks behind .577, .573, .571, .559, .537, .528, .525, so 8th. The best is 6th, occurring on FB15k-237 MR and WN18RR H@3. In table order the FB15k-237 MR column comes first, so ComplEx's extra score is FB15k-237 MR 339.
+- SimplE: FB15K MR has no value. Its ranks on FB15K are H@1 .660 (6th), H@3 .773 (6th), MRR .727 (6th), H@10 .838 (7th). In table order MRR comes first, so its extra score is FB15K MRR .727.
+- ConvE: its ranks are FB15K MR 64 (4th), FB15K H@3 .801 (5th) and FB15K MRR .745 (5th). Its extra score is FB15K MR 64.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".797"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":".795"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".786"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":"36"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"40"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":"45.9"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":".747"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".746"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"ConvR","NSMethod":"Unknown","EvaluationSetting":null,"result":".720"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@3","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".844"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".830"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@3","KGEModel":"ConvR","NSMethod":"Unknown","EvaluationSetting":null,"result":".826"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".898"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"ConvR","NSMethod":"Unknown","EvaluationSetting":null,"result":".887"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".884"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MRR","KGEModel":"SimplE","NSMethod":"Unknown","EvaluationSetting":null,"result":".727"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"64"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":".396"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".358"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"InteractE","NSMethod":"Unknown","EvaluationSetting":null,"result":".354"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":"148"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":"171"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"InteractE","NSMethod":"Unknown","EvaluationSetting":null,"result":"172"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"339"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".263"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"InteractE","NSMethod":"Unknown","EvaluationSetting":null,"result":".263"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"ConvR","NSMethod":"Unknown","EvaluationSetting":null,"result":".261"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".396"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"ConvR","NSMethod":"Unknown","EvaluationSetting":null,"result":".385"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":".384"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".546"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":".540"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":".537"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".488"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":".486"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":".477"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":"1730"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"2554"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":"2858"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"3384"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".450"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ConvR","NSMethod":"Unknown","EvaluationSetting":null,"result":".443"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":".443"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ReflectE","NSMethod":"Unknown","EvaluationSetting":null,"result":".501"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":".499"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":".493"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"TimE","NSMethod":"Unknown","EvaluationSetting":null,"result":".577"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ATTH","NSMethod":"Unknown","EvaluationSetting":null,"result":".573"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".571"}
+]}
+```

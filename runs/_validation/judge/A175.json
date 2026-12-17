@@ -1,0 +1,570 @@
+{
+ "article": "A175",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "fake-value",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RESCAL",
+    "ns": "Corrupting positive instances",
+    "val": "93.91"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rescal",
+    "corrupting-positive-instances",
+    "93.91"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Near Miss sampling",
+    "val": "70.64"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "distmult",
+    "near-miss-sampling",
+    "70.64"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Corrupting positive instances",
+    "val": "94.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "distmult",
+    "corrupting-positive-instances",
+    "94.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Near Miss sampling",
+    "val": "0.37"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "transe",
+    "near-miss-sampling",
+    "0.37"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RESCAL",
+    "ns": "Corrupting positive instances",
+    "val": "0.89"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rescal",
+    "corrupting-positive-instances",
+    "0.89"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RESCAL",
+    "ns": "corrupt",
+    "val": "0.92"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rescal",
+    "corrupt",
+    "0.92"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Corrupting positive instances",
+    "val": "65.94"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "distmult",
+    "corrupting-positive-instances",
+    "65.94"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "corrupt",
+    "val": "94.06"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "distmult",
+    "corrupt",
+    "94.06"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Near Miss sampling",
+    "val": "0.46"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "distmult",
+    "near-miss-sampling",
+    "0.46"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "RESCAL",
+    "ns": "Near Miss sampling",
+    "val": "64.34"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "rescal",
+    "near-miss-sampling",
+    "64.34"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "near miss",
+    "val": "70.64"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "distmult",
+    "near-miss",
+    "70.64"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "near miss",
+    "val": "0.46"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "distmult",
+    "near-miss",
+    "0.46"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RESCAL",
+    "ns": "Corrupting positive instances",
+    "val": "0.92"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rescal",
+    "corrupting-positive-instances",
+    "0.92"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Corrupting positive instances",
+    "val": "90.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "corrupting-positive-instances",
+    "90.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RESCAL",
+    "ns": "corrupt",
+    "val": "93.91"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rescal",
+    "corrupt",
+    "93.91"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "near miss",
+    "val": "0.37"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "transe",
+    "near-miss",
+    "0.37"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Near Miss sampling",
+    "val": "62.97"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "near-miss-sampling",
+    "62.97"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "RESCAL",
+    "ns": "near miss",
+    "val": "0.42"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "rescal",
+    "near-miss",
+    "0.42"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "RESCAL",
+    "ns": "near miss",
+    "val": "64.34"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "rescal",
+    "near-miss",
+    "64.34"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "near miss",
+    "val": "62.97"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "near-miss",
+    "62.97"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Corrupting positive instances",
+    "val": "0.40"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "transe",
+    "corrupting-positive-instances",
+    "0.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "RESCAL",
+    "ns": "Near Miss sampling",
+    "val": "0.42"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "rescal",
+    "near-miss-sampling",
+    "0.42"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Corrupting positive instances",
+    "val": "0.83"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "distmult",
+    "corrupting-positive-instances",
+    "0.83"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 2619,
+   "output_tokens": 134,
+   "reasoning_tokens": 68,
+   "cost_usd": 0.007886,
+   "latency_s": 2.66,
+   "text": "[\n  {\n    \"id\": 6,\n    \"verdict\": \"contradicted\",\n    \"exists\": false,\n    \"why\": \"65.94 is absent; WN18 DistMult Hits@10 scores are 94.2 and 94.06.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 6,
+   "verdict": "contradicted",
+   "exists": false,
+   "why": "65.94 is absent; WN18 DistMult Hits@10 scores are 94.2 and 94.06."
+  }
+ ]
+}

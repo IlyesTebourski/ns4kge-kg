@@ -1,0 +1,88 @@
+Two tables share the label "Table 2". The rows are model-wise; NSMethod is "Unknown" for all rows. The model "DistMult" is written that way in the table, while the context says "DisMult"; I keep the table spelling.
+
+For each (Dataset, Metric), I keep the top-3 scores plus any score tied with the 3rd.
+
+**WN18**
+- MRR: SO3E 0.950, SU2E 0.950, RotatE 0.949.
+- Hits@1: RotatE 0.944, SO3E 0.944, SU2E 0.944.
+- Hits@3: SU2E 0.954, SO3E 0.953, RotatE 0.952.
+- Hits@10: SO3E 0.960, SU2E 0.960, RotatE 0.959.
+
+**FB15k**
+- MRR: RotatE 0.797, SO3E 0.794, SU2E 0.791.
+- Hits@1: RotatE 0.746, SO3E 0.740, SU2E 0.734.
+- Hits@3: SO3E 0.831, SU2E 0.831, RotatE 0.830.
+- Hits@10: SO3E 0.886, SU2E 0.886, RotatE 0.884.
+
+**WN18RR**
+- MRR: SO3E 0.477, RotatE 0.476, SU2E 0.476.
+- Hits@1: SO3E 0.432, SU2E 0.429, RotatE 0.428.
+- Hits@3: SO3E 0.493, SU2E 0.493, RotatE 0.492.
+- Hits@10: SU2E 0.575, SO3E 0.574, RotatE 0.571.
+
+**FB15k-237**
+- MRR: SO3E 0.340, SU2E 0.340, RotatE 0.338.
+- Hits@1: SO3E 0.244, SU2E 0.243, RotatE 0.241.
+- Hits@3: SO3E 0.378, SU2E 0.376, RotatE 0.375.
+- Hits@10: RotatE 0.533, SU2E 0.532, SO3E 0.530.
+
+**Extra rows for models with nothing kept**
+- TorusE: its best rank is WN18 Hits@1, where it places 4th with 0.943.
+- TransE: on WN18 it places 7th or worse everywhere. On WN18RR Hits@10 it places 5th with 0.501, behind DistMult. On FB15k-237 MRR it places 4th with 0.294, so I take that one.
+- DistMult: FB15k MRR 0.654 is 6th. WN18RR MRR 0.430 is 5th. WN18RR Hits@10 0.490 is 7th. WN18RR Hits@1 0.390 places 5th, behind ComplEx 0.410. On FB15k-237 MRR it places 6th. On WN18 Hits@3, 0.914 places 6th. So its best rank is 5th, and the first in table order is the WN18RR MRR score. WN18 has DistMult at 6th or 7th, so it is not earlier. I take WN18RR MRR 0.430.
+- ComplEx: WN18 MRR 0.946 places 5th, behind TorusE. WN18RR MRR 0.440 places 4th. On WN18 Hits@1 it places 5th (0.942). WN18RR Hits@1 0.410 is 4th. WN18RR MRR comes first in order, so I take that one.
+
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.950"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.950"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.949"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.944"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.944"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.944"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"TorusE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.943"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.954"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.953"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.952"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.960"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.960"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.959"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.797"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.794"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.791"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.746"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@1","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.740"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@1","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.734"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@3","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.831"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@3","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.831"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.830"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.886"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.886"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.884"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.477"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.476"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.476"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.440"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.430"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.432"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.429"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.428"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.493"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.493"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.492"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.575"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.574"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.571"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.340"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.340"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.338"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.294"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.244"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.243"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.241"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.378"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.376"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.375"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.533"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"SU2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.532"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"SO3E","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.530"}
+]}

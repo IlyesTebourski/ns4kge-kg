@@ -1,0 +1,1319 @@
+{
+ "article": "A026",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "SME",
+    "ns": "Unknown",
+    "val": "154"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "sme",
+    "unknown",
+    "154"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "negative sampling of potential topic similarities",
+    "val": "56"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe",
+    "negative-sampling-of-potential-topic-similarities",
+    "56"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "Bernoulli distributions",
+    "val": "95.7%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe-lts",
+    "bernoulli-negative-sampling",
+    "95.7"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE-LTS",
+    "ns": "Bernoulli distributions",
+    "val": "203"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe-lts",
+    "bernoulli-negative-sampling",
+    "203"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "Bernoulli distributions",
+    "val": "95.7%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe-lts",
+    "bernoulli-negative-sampling",
+    "95.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-GEO",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "Unknown",
+    "val": "12.64"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-geo",
+    "hits-10",
+    "transe-lts",
+    "unknown",
+    "12.64"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-GEO",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "6.71"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-geo",
+    "hits-10",
+    "transe",
+    "unknown",
+    "6.71"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE-SNS",
+    "ns": "uniform distribution",
+    "val": "56"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe-sns",
+    "uniform-distribution",
+    "56"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransD",
+    "ns": "uniform distributions",
+    "val": "67"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transd",
+    "uniform-distributions",
+    "67"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "LTS",
+    "val": "95.7%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "lts",
+    "95.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE-SNS",
+    "ns": "uniform distribution",
+    "val": "208"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe-sns",
+    "uniform-distribution",
+    "208"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "negative sampling of potential topic similarities",
+    "val": "83.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "negative-sampling-of-potential-topic-similarities",
+    "83"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "uniform distribution",
+    "val": "95.2"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe-lts",
+    "uniform-distribution",
+    "95.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "uniform distribution",
+    "val": "81.4"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe-lts",
+    "uniform-distribution",
+    "81.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransH",
+    "ns": "uniform distribution",
+    "val": "303"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transh",
+    "uniform-distribution",
+    "303"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransR",
+    "ns": "Bernoulli distributions",
+    "val": "77"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transr",
+    "bernoulli-negative-sampling",
+    "77"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "CTransR",
+    "ns": "Bernoulli distributions",
+    "val": "75"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "75"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "LFM",
+    "ns": "Unknown",
+    "val": "456"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "lfm",
+    "unknown",
+    "456"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE-SNS",
+    "ns": "uniform distributions",
+    "val": "208"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe-sns",
+    "uniform-distributions",
+    "208"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TranSparse",
+    "ns": "uniform distributions",
+    "val": "93.4%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transparse",
+    "uniform-distributions",
+    "93.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "251"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe",
+    "unknown",
+    "251"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-LGD",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "7.01"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-lgd",
+    "hits-10",
+    "transe",
+    "unknown",
+    "7.01"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE-SNS",
+    "ns": "Bernoulli distributions",
+    "val": "94.6%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe-sns",
+    "bernoulli-negative-sampling",
+    "94.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "negative sampling of potential topic similarities",
+    "val": "195"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe",
+    "negative-sampling-of-potential-topic-similarities",
+    "195"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "LTS",
+    "val": "84.3%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "lts",
+    "84.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TranSparse",
+    "ns": "uniform distributions",
+    "val": "66"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transparse",
+    "uniform-distributions",
+    "66"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "LFM",
+    "ns": "Unknown",
+    "val": "81.6%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "lfm",
+    "unknown",
+    "81.6"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "Bernoulli distributions",
+    "val": "84.3%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe-lts",
+    "bernoulli-negative-sampling",
+    "84.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "CTransR",
+    "ns": "Bernoulli distribution",
+    "val": "218"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "ctransr",
+    "bernoulli-negative-sampling",
+    "218"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "SME",
+    "ns": "Unknown",
+    "val": "533/509"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "sme",
+    "unknown",
+    "533"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE-SNS",
+    "ns": "Bernoulli distributions",
+    "val": "83.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe-sns",
+    "bernoulli-negative-sampling",
+    "83"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "GAN",
+    "val": "81"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe",
+    "gan-based-negative-sampling",
+    "81"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransR",
+    "ns": "uniform distribution",
+    "val": "219"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transr",
+    "uniform-distribution",
+    "219"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TranSparse",
+    "ns": "Bernoulli distributions",
+    "val": "79.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transparse",
+    "bernoulli-negative-sampling",
+    "79.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransH",
+    "ns": "uniform distributions",
+    "val": "84"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transh",
+    "uniform-distributions",
+    "84"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TranSparse",
+    "ns": "uniform distribution",
+    "val": "66"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transparse",
+    "uniform-distribution",
+    "66"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "SE",
+    "ns": "Unknown",
+    "val": "80.5%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "se",
+    "unknown",
+    "80.5"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE-LTS",
+    "ns": "uniform distributions",
+    "val": "62"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe-lts",
+    "uniform-distributions",
+    "62"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "negative sampling of potential topic similarities",
+    "val": "94.6%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "negative-sampling-of-potential-topic-similarities",
+    "94.6"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TranSparse",
+    "ns": "uniform distributions",
+    "val": "211"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transparse",
+    "uniform-distributions",
+    "211"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "SE",
+    "ns": "Unknown",
+    "val": "162"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "se",
+    "unknown",
+    "162"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-LGD",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "Unknown",
+    "val": "13.89"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-lgd",
+    "hits-10",
+    "transe-lts",
+    "unknown",
+    "13.89"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "SME",
+    "ns": "Unknown",
+    "val": "509"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "sme",
+    "unknown",
+    "509"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "GAN-scratch",
+    "val": "92.7%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "gan-scratch",
+    "92.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "SE",
+    "ns": "Unknown",
+    "val": "985"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "se",
+    "unknown",
+    "985"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransD",
+    "ns": "uniform distributions",
+    "val": "212"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transd",
+    "uniform-distributions",
+    "212"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE-LTS",
+    "ns": "uniform distribution",
+    "val": "62"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe-lts",
+    "uniform-distribution",
+    "62"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransE-SNS",
+    "ns": "Bernoulli distributions",
+    "val": "195"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transe-sns",
+    "bernoulli-negative-sampling",
+    "195"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "uniform distributions",
+    "val": "81.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe-lts",
+    "uniform-distributions",
+    "81.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE-SNS",
+    "ns": "uniform distributions",
+    "val": "56"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe-sns",
+    "uniform-distributions",
+    "56"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE-LTS",
+    "ns": "uniform distributions",
+    "val": "95.2%"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe-lts",
+    "uniform-distributions",
+    "95.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "GAN",
+    "val": "92.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "gan-based-negative-sampling",
+    "92.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MR",
+    "model": "TransD",
+    "ns": "Bernoulli distribution",
+    "val": "212"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mr",
+    "transd",
+    "bernoulli-negative-sampling",
+    "212"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 4905,
+   "output_tokens": 1425,
+   "reasoning_tokens": 963,
+   "cost_usd": 0.026511,
+   "latency_s": 17.71,
+   "text": "[\n  {\"id\":1,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"56 is from TransE-SNS; TransE-LTS reports 62/99 for filtered FB15K MR.\"},\n  {\"id\":2,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"95.7% is a WN18 score; FB15K filtered Hits@10 is 81.4/84.3% for TransE-LTS.\"},\n  {\"id\":5,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table II reports 12.64 but does not identify the metric.\"},\n  {\"id\":6,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table II reports 6.71 but does not identify the metric.\"},\n  {\"id\":11,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"83.0% is from TransE-SNS; TransE-LTS reports 81.4/84.3% for filtered FB15K Hits@10.\"},\n  {\"id\":21,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table II reports 7.01 but does not identify the metric.\"},\n  {\"id\":23,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"195 is from TransE-SNS; TransE-LTS reports 218/203 for filtered WN18 MR.\"},\n  {\"id\":38,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"94.6% is from TransE-SNS; TransE-LTS reports 95.2/95.7% for filtered WN18 Hits@10.\"},\n  {\"id\":39,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"211 is the Bernoulli score; uniform sampling gives 221.\"},\n  {\"id\":41,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table II reports 13.89 but does not identify the metric.\"},\n  {\"id\":45,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"212 is the Bernoulli score; uniform sampling gives 229.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 1,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "56 is from TransE-SNS; TransE-LTS reports 62/99 for filtered FB15K MR."
+  },
+  {
+   "id": 2,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "95.7% is a WN18 score; FB15K filtered Hits@10 is 81.4/84.3% for TransE-LTS."
+  },
+  {
+   "id": 5,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table II reports 12.64 but does not identify the metric."
+  },
+  {
+   "id": 6,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table II reports 6.71 but does not identify the metric."
+  },
+  {
+   "id": 11,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "83.0% is from TransE-SNS; TransE-LTS reports 81.4/84.3% for filtered FB15K Hits@10."
+  },
+  {
+   "id": 21,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table II reports 7.01 but does not identify the metric."
+  },
+  {
+   "id": 23,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "195 is from TransE-SNS; TransE-LTS reports 218/203 for filtered WN18 MR."
+  },
+  {
+   "id": 38,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "94.6% is from TransE-SNS; TransE-LTS reports 95.2/95.7% for filtered WN18 Hits@10."
+  },
+  {
+   "id": 39,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "211 is the Bernoulli score; uniform sampling gives 221."
+  },
+  {
+   "id": 41,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table II reports 13.89 but does not identify the metric."
+  },
+  {
+   "id": 45,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "212 is the Bernoulli score; uniform sampling gives 229."
+  }
+ ]
+}

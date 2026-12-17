@@ -1,0 +1,22 @@
+{
+  "proposedNSMethods": ["HaSa", "HaSa+"],
+  "proposedKGEModels": [],
+  "mentionedNSMethods": ["Simple InfoNCE", "Hard InfoNCE", "negative sampling loss", "self-adversarial negative sampling"],
+  "mentionedKGEModels": ["TransE", "RotatE", "DisMult", "ComplexE", "KBGAN", "KG-BERT", "StAR", "LASS"],
+  "trainingSettings": {
+    "learningRate": ["2e-5"],
+    "epochs": ["10", "5"],
+    "batchSize": ["64", "128", "256"],
+    "embeddingDimension": ["100", "500"],
+    "nsRatio": ["5(|T_batch|) - 1"],
+    "optimizers": ["AdamW"],
+    "lossFunctions": ["InfoNCE loss", "Simple InfoNCE", "Hard InfoNCE", "HaSa loss", "HaSa+ loss"],
+    "hardware": ["NVIDIA Tesla V100"]
+  },
+  "codeRepositories": [
+    {
+      "url": "https://github.com/honggen-zhang/HaSa-CKGE",
+      "context": "The code is available on https://github.com/honggen-zhang/HaSa-CKGE"
+    }
+  ]
+}

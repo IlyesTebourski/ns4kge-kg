@@ -1,0 +1,49 @@
+Table 2 (link prediction) and Table 5 (triple classification) are the main results tables. Tables 3 and 4 are skipped because they break scores down by relation category. In Table 2 only the filtered columns are used; the raw columns and the timing columns are dropped.
+
+**Table 2, filtered link prediction scores**
+
+- WN18, Hits@10: Sphere 94.4, Hyperplane 93.7, KG2E 92.8, TransR 92.0, TransE 89.2, TransH 82.3, SE 80.5. The top 3 are Sphere, Hyperplane and KG2E.
+- WN18, Hits@1: Hyperplane 90.8, KG2E 54.1, TransR 33.5, TransH 31.3. The top 3 are Hyperplane, KG2E and TransR.
+- FB15K, Hits@10: Sphere 79.5, Hyperplane 78.2, KG2E 74.0. These are the top 3.
+- FB15K, Hits@1: Hyperplane 54.0, Sphere 50.2, KG2E 40.4. These are the top 3.
+
+**Table 5, triple classification accuracy**
+
+- WN11: Sphere 87.5, Hyperplane 86.9, TransR 85.9. These are the top 3.
+- FB13: Hyperplane 87.3, Sphere 87.2, NTN 87.1. These are the top 3.
+- The AVG. column is not a dataset, so it is skipped.
+
+**Models with no score kept yet**
+
+Each of these gets exactly one extra score, chosen where it ranks closest to the top of its group:
+
+- TransE: best ranks are 5th on WN18 Hits@10, 4th on FB13 (81.5, behind KG2E 85.3) and 4th on WN11 (75.9). FB15K Hits@1 is checked in full: Hyperplane 54.0, Sphere 50.2, KG2E 40.4, TransH 24.8, TransE 24.4, TransR 20.0, so TransE is 5th there. The best rank is 4th, tied between WN11 and FB13; WN11 comes first in table order, so it gets WN11 75.9.
+- TransH: 4th on WN18 Hits@1 (31.3), WN18 Hits@10 and FB15K Hits@1. On FB15K Hits@10 the order is 79.5, 78.2, 74.0, 68.7, 64.4, so TransH is 5th. The first 4th-place score in table order is WN18 Hits@10: 94.4, 93.7, 92.8, 92.0, 89.2, 82.3 puts TransE 5th and TransH 6th, so that is not 4th. FB15K Hits@1 has TransH 4th (24.8). WN18 Hits@1 (31.3) is also 4th. Column order puts WN18 Hits@1 before FB15K Hits@1, so it gets WN18 Hits@1 31.3.
+- SE: its best is WN11 53.0 (8th) or FB13 75.2 (8th); elsewhere it ranks 7th on WN18 Hits@10 (80.5) and FB15K Hits@10 (39.8). It gets WN18 Hits@10 80.5, which comes first in table order.
+- NTN: already kept on FB13.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"ManifoldE Sphere","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.4%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"ManifoldE Hyperplane","NSMethod":"Unknown","EvaluationSetting":null,"result":"93.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"KG2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"92.8%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"Structured Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":"80.5%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"ManifoldE Hyperplane","NSMethod":"Unknown","EvaluationSetting":null,"result":"90.8%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"KG2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.1%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"33.5%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"TransH","NSMethod":"Unknown","EvaluationSetting":null,"result":"31.3%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"ManifoldE Sphere","NSMethod":"Unknown","EvaluationSetting":null,"result":"79.5%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"ManifoldE Hyperplane","NSMethod":"Unknown","EvaluationSetting":null,"result":"78.2%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"KG2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"74.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"ManifoldE Hyperplane","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"ManifoldE Sphere","NSMethod":"Unknown","EvaluationSetting":null,"result":"50.2%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@1","KGEModel":"KG2E","NSMethod":"Unknown","EvaluationSetting":null,"result":"40.4%"},
+{"sourceTable":"Table 5","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"ManifoldE Sphere","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.5%"},
+{"sourceTable":"Table 5","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"ManifoldE Hyperplane","NSMethod":"Unknown","EvaluationSetting":null,"result":"86.9%"},
+{"sourceTable":"Table 5","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"85.9%"},
+{"sourceTable":"Table 5","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"75.9%"},
+{"sourceTable":"Table 5","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"ManifoldE Hyperplane","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.3%"},
+{"sourceTable":"Table 5","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"ManifoldE Sphere","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.2%"},
+{"sourceTable":"Table 5","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"Neural Tensor Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.1%"}
+]}
+```

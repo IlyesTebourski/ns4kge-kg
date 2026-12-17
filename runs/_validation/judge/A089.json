@@ -1,0 +1,1753 @@
+{
+ "article": "A089",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "95.9"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "rotate",
+    "unknown",
+    "95.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "90.8"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-10",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "90.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "recurrent skipping networks (w/o cross-KG bias)",
+    "ns": "Unknown",
+    "val": "0.94"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "recurrent-skipping-networks-w-o-cross-kg-bias",
+    "unknown",
+    "0.94"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "MRR",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "0.74"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "mrr",
+    "bootea",
+    "unknown",
+    "0.74"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@10",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "91.9"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-10",
+    "bootea",
+    "unknown",
+    "91.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "MRR",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "0.80"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "mrr",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "0.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "94.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transe",
+    "unknown",
+    "94.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "MRR",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "0.79"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "mrr",
+    "rsn",
+    "unknown",
+    "0.79"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "JAPE",
+    "ns": "Unknown",
+    "val": "39.3"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "jape",
+    "unknown",
+    "39.3"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "95.0"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-10",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "95"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "80.2"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-1",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "80.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "95.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "conve",
+    "unknown",
+    "95.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@1",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "66.5"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-1",
+    "bootea",
+    "unknown",
+    "66.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "89.0"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-10",
+    "rsn",
+    "unknown",
+    "89"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.94"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.94"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.80"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "rotate",
+    "unknown",
+    "0.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "MRR",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "0.73"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "mrr",
+    "bootea",
+    "unknown",
+    "0.73"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@1",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "62.1"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-1",
+    "transd",
+    "unknown",
+    "62.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "MTransE",
+    "ns": "Unknown",
+    "val": "38.9"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "mtranse",
+    "unknown",
+    "38.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@1",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "68.2"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-1",
+    "bootea",
+    "unknown",
+    "68.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "92.5"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-10",
+    "rsn",
+    "unknown",
+    "92.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "90.8"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-10",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "90.8"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "MRR",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "0.87"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "mrr",
+    "rsn",
+    "unknown",
+    "0.87"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "IPTransE",
+    "ns": "Unknown",
+    "val": "43.5"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "iptranse",
+    "unknown",
+    "43.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "76.3"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "rsn",
+    "unknown",
+    "76.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "87.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "conve",
+    "unknown",
+    "87.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "MRR",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "0.76"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "mrr",
+    "bootea",
+    "unknown",
+    "0.76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "MRR",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "0.86"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "mrr",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "0.86"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@10",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "87.1"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-10",
+    "bootea",
+    "unknown",
+    "87.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks (w/o cross-KG bias)",
+    "ns": "Unknown",
+    "val": "72.2"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "recurrent-skipping-networks-w-o-cross-kg-bias",
+    "unknown",
+    "72.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "74.6"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "74.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.94"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.94"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@1",
+    "model": "MTransE",
+    "ns": "Unknown",
+    "val": "37.7"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-1",
+    "mtranse",
+    "unknown",
+    "37.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@10",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "89.8"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-10",
+    "bootea",
+    "unknown",
+    "89.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "88.4"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "rotate",
+    "unknown",
+    "88.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "67.8"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "bootea",
+    "unknown",
+    "67.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.95"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "rotate",
+    "unknown",
+    "0.95"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "71.0"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-1",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "71"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "90.7"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-10",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "90.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "87.2"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-10",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "87.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "MRR",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "0.77"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "mrr",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "0.77"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks (w/o cross-KG bias)",
+    "ns": "Unknown",
+    "val": "95.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "recurrent-skipping-networks-w-o-cross-kg-bias",
+    "unknown",
+    "95.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "MRR",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "0.82"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "mrr",
+    "rsn",
+    "unknown",
+    "0.82"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@1",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "54.9"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-1",
+    "transd",
+    "unknown",
+    "54.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "MRR",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "0.76"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "mrr",
+    "bootea",
+    "unknown",
+    "0.76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "74.6"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "rotate",
+    "unknown",
+    "74.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "95.8"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-10",
+    "rsn",
+    "unknown",
+    "95.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "75.6"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-1",
+    "rsn",
+    "unknown",
+    "75.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "73.7"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "unknown",
+    "73.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "92.4"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-10",
+    "rsn",
+    "unknown",
+    "92.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "94.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "transr",
+    "unknown",
+    "94.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@10",
+    "model": "GCN-Align",
+    "ns": "Unknown",
+    "val": "57.5"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-10",
+    "gcn-align",
+    "unknown",
+    "57.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@10",
+    "model": "JAPE",
+    "ns": "Unknown",
+    "val": "66.1"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-10",
+    "jape",
+    "unknown",
+    "66.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "GCN-Align",
+    "ns": "Unknown",
+    "val": "43.1"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "gcn-align",
+    "unknown",
+    "43.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "73.2"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-1",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "73.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-YG",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "82.6"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-yg",
+    "hits-1",
+    "rsn",
+    "unknown",
+    "82.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@1",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "93.5"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-1",
+    "conve",
+    "unknown",
+    "93.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "94.7"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-10",
+    "complex",
+    "unknown",
+    "94.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "93.6"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-1",
+    "complex",
+    "unknown",
+    "93.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "recurrent skipping networks (w/o cross-KG bias)",
+    "ns": "Unknown",
+    "val": "0.78"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "recurrent-skipping-networks-w-o-cross-kg-bias",
+    "unknown",
+    "0.78"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "94.4"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-1",
+    "rotate",
+    "unknown",
+    "94.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 61,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.75"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.75"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 62,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "67.0"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "conve",
+    "unknown",
+    "67"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 63,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@10",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "91.2"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-10",
+    "bootea",
+    "unknown",
+    "91.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 64,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "recurrent skipping networks (w/o cross-KG bias)",
+    "ns": "Unknown",
+    "val": "87.3"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "recurrent-skipping-networks-w-o-cross-kg-bias",
+    "unknown",
+    "87.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 65,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-FR",
+    "metric": "Hits@1",
+    "model": "BootEA",
+    "ns": "Unknown",
+    "val": "64.8"
+   },
+   "key": [
+    "entity-alignment",
+    "en-fr",
+    "hits-1",
+    "bootea",
+    "unknown",
+    "64.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 66,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "MRR",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "0.83"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "mrr",
+    "rsn",
+    "unknown",
+    "0.83"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 67,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "Hits@1",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "14.1"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "hits-1",
+    "transr",
+    "unknown",
+    "14.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 68,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "EN-DE",
+    "metric": "Hits@1",
+    "model": "recurrent skipping networks",
+    "ns": "Unknown",
+    "val": "73.9"
+   },
+   "key": [
+    "entity-alignment",
+    "en-de",
+    "hits-1",
+    "rsn",
+    "unknown",
+    "73.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 69,
+   "show": {
+    "task": "Entity Alignment",
+    "dataset": "DBP-WD",
+    "metric": "MRR",
+    "model": "recurrent skipping networks (w/o biases)",
+    "ns": "Unknown",
+    "val": "0.80"
+   },
+   "key": [
+    "entity-alignment",
+    "dbp-wd",
+    "mrr",
+    "recurrent-skipping-networks-w-o-biases",
+    "unknown",
+    "0.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 6544,
+   "output_tokens": 517,
+   "reasoning_tokens": 445,
+   "cost_usd": 0.0215285,
+   "latency_s": 6.51,
+   "text": "[\n  {\n    \"id\": 21,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"90.8 is dense DBP-WD Hits@10; EN-DE reports 87.2 (dense) and 69.2 (normal).\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 21,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "90.8 is dense DBP-WD Hits@10; EN-DE reports 87.2 (dense) and 69.2 (normal)."
+  }
+ ]
+}

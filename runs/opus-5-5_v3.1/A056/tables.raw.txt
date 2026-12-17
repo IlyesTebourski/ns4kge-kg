@@ -1,0 +1,39 @@
+Table 2 is the main results table. Table 4 has no dataset column; the text likely uses FB15k-401 (DISTMULT MRR 0.36 and HITS@10 58.5 match Table 2's FB15k-401 values), but the table itself does not name a dataset, so it is ambiguous. Since Table 4 has no dataset, I skip it to avoid guessing. The DISTMULT-tanh variants then get no scores; that is accepted.
+
+**Table 2 rankings**
+- FB15k MRR: DISTMULT 0.35, TransE 0.32, Bilinear 0.31.
+- FB15k HITS@10: 57.7, 53.9, 51.9.
+- FB15k-401 MRR: DISTMULT 0.36, then TransE 0.32 and Bilinear 0.32 (tied for 2nd), so the 3rd is Blinear+Linear 0.30.
+- FB15k-401 HITS@10: 58.5, 54.7, 52.2.
+- WN MRR: Bilinear 0.89, Blinear+Linear 0.87, DISTMULT 0.83.
+- WN HITS@10: DISTMULT 94.2, Bilinear 92.8, Blinear+Linear 91.6.
+
+**Extra row for NTN**
+NTN has no kept score. Its best placement is rank 5 in every group, so I take the first in table order: FB15k MRR 0.25.
+
+**Naming**
+- "Blinear+Linear" maps to "Bilinear+Linear".
+- "Bilinear-diag (DISTMULT)" maps to DISTMULT.
+- "TransE (DISTADD)" maps to TransE.
+
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.35"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.32"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"Bilinear","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.31"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"57.7"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"53.9"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"Bilinear","NSMethod":"Unknown","EvaluationSetting":null,"result":"51.9"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-401","Metric":"MRR","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.36"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-401","Metric":"MRR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.32"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-401","Metric":"MRR","KGEModel":"Bilinear","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.32"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-401","Metric":"Hits@10","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"58.5"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-401","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"54.7"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k-401","Metric":"Hits@10","KGEModel":"Bilinear","NSMethod":"Unknown","EvaluationSetting":null,"result":"52.2"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN","Metric":"MRR","KGEModel":"Bilinear","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.89"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN","Metric":"MRR","KGEModel":"Bilinear+Linear","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.87"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN","Metric":"MRR","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.83"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN","Metric":"Hits@10","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.2"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN","Metric":"Hits@10","KGEModel":"Bilinear","NSMethod":"Unknown","EvaluationSetting":null,"result":"92.8"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN","Metric":"Hits@10","KGEModel":"Bilinear+Linear","NSMethod":"Unknown","EvaluationSetting":null,"result":"91.6"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"NTN","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.25"}
+]}

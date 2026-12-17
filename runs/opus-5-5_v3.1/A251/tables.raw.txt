@@ -1,0 +1,83 @@
+Rows kept: the 3 best scores for each dataset and metric (ties with the 3rd included), plus one extra score for each model or method that otherwise has none.
+
+**MKG-W**
+- MRR: PairRE+Ours 35.03, PairRE+Uniform 34.40, GC-OTE+Ours 34.32.
+- MR: TransE+SANS 489, RotatE+SANS 768, PairRE+Uniform 823.
+- Hits@1: PairRE+Ours 28.59, PairRE+Uniform 28.24, RotatE+Ours 27.37.
+- Hits@3: PairRE+Ours 37.49, RotatE+Ours 37.48, GC-OTE+Ours 36.82.
+- Hits@10: PairRE+Ours 47.47, TransE+Ours 47.11, GC-OTE+Ours 47.01.
+
+**MKG-Y**
+- MRR: RotatE+Ours 35.93, RotatE+SANS 35.28, RotatE+Uniform 34.95.
+- MR: TransE+SANS 846, RotatE+SANS 1404, TransE+NS-KGE 1441.
+- Hits@1: ComplEx+Bernoulli 30.42 and RotatE+Ours 30.53.
+  - The table also shows DistMult+NS-KGE 31.35, ComplEx+NS-KGE 30.24 and RotatE+SANS 29.77.
+  - The top 3 are therefore 31.35, 30.53 and 30.42.
+- Hits@3: RotatE+Ours 39.07, RotatE+SANS 38.45, RotatE+Uniform 38.35.
+- Hits@10: RotatE+Ours 45.47, RotatE+Uniform 45.30, RotatE+SANS 44.93.
+
+**MMKB-DB15K**
+- MRR: TransE+Nscaching 33.03, GC-OTE+Ours 32.68, PairRE+Ours 31.92.
+- MR: PairRE+Uniform 597, TransE+SANS 602, PairRE+SANS 621.
+- Hits@1: ComplEx+Bernoulli 24.20, ComplEx+Nscaching 23.57, TransE+Nscaching 23.31.
+- Hits@3: TransE+KBGAN 39.72, TransE+Nscaching 38.74, GC-OTE+Ours 37.86.
+- Hits@10: GC-OTE+Uniform 51.18, RotatE+Ours 51.01, GC-OTE+Ours 50.96.
+
+**Coverage check (step 3)**
+- Models already covered: TransE, ComplEx, RotatE, PairRE, GC-OTE and DistMult (via DistMult+NS-KGE 31.35).
+- Methods already covered: Uniform, Bernoulli, KBGAN, Nscaching, SANS, NS-KGE and Ours.
+- All models and methods have a kept score, so no extra rows are added.
+
+**Name resolution**
+- "Ours" is mapped to "MultiModal Relation-enhanced Negative Sampling".
+- "Nscaching" is mapped to "NSCaching".
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"MRR","KGEModel":"PairRE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"35.03"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"MRR","KGEModel":"PairRE","NSMethod":"Uniform","EvaluationSetting":null,"result":"34.40"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"MRR","KGEModel":"GC-OTE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"34.32"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"MR","KGEModel":"TransE","NSMethod":"SANS","EvaluationSetting":null,"result":"489"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"MR","KGEModel":"RotatE","NSMethod":"SANS","EvaluationSetting":null,"result":"768"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"MR","KGEModel":"PairRE","NSMethod":"Uniform","EvaluationSetting":null,"result":"823"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@1","KGEModel":"PairRE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"28.59"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@1","KGEModel":"PairRE","NSMethod":"Uniform","EvaluationSetting":null,"result":"28.24"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"27.37"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@3","KGEModel":"PairRE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"37.49"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"37.48"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@3","KGEModel":"GC-OTE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"36.82"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@10","KGEModel":"PairRE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"47.47"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"47.11"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-W","Metric":"Hits@10","KGEModel":"GC-OTE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"47.01"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"MRR","KGEModel":"RotatE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"35.93"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"MRR","KGEModel":"RotatE","NSMethod":"SANS","EvaluationSetting":null,"result":"35.28"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Uniform","EvaluationSetting":null,"result":"34.95"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"MR","KGEModel":"TransE","NSMethod":"SANS","EvaluationSetting":null,"result":"846"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"MR","KGEModel":"RotatE","NSMethod":"SANS","EvaluationSetting":null,"result":"1404"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"MR","KGEModel":"TransE","NSMethod":"NS-KGE","EvaluationSetting":null,"result":"1441"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@1","KGEModel":"DistMult","NSMethod":"NS-KGE","EvaluationSetting":null,"result":"31.35"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"30.53"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Bernoulli","EvaluationSetting":null,"result":"30.42"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"39.07"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"SANS","EvaluationSetting":null,"result":"38.45"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Uniform","EvaluationSetting":null,"result":"38.35"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"45.47"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Uniform","EvaluationSetting":null,"result":"45.30"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MKG-Y","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"SANS","EvaluationSetting":null,"result":"44.93"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"MRR","KGEModel":"TransE","NSMethod":"NSCaching","EvaluationSetting":null,"result":"33.03"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"MRR","KGEModel":"GC-OTE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"32.68"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"MRR","KGEModel":"PairRE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"31.92"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"MR","KGEModel":"PairRE","NSMethod":"Uniform","EvaluationSetting":null,"result":"597"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"MR","KGEModel":"TransE","NSMethod":"SANS","EvaluationSetting":null,"result":"602"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"MR","KGEModel":"PairRE","NSMethod":"SANS","EvaluationSetting":null,"result":"621"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Bernoulli","EvaluationSetting":null,"result":"24.20"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"NSCaching","EvaluationSetting":null,"result":"23.57"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"NSCaching","EvaluationSetting":null,"result":"23.31"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@3","KGEModel":"TransE","NSMethod":"KBGAN","EvaluationSetting":null,"result":"39.72"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@3","KGEModel":"TransE","NSMethod":"NSCaching","EvaluationSetting":null,"result":"38.74"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@3","KGEModel":"GC-OTE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"37.86"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@10","KGEModel":"GC-OTE","NSMethod":"Uniform","EvaluationSetting":null,"result":"51.18"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"51.01"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"MMKB-DB15K","Metric":"Hits@10","KGEModel":"GC-OTE","NSMethod":"MultiModal Relation-enhanced Negative Sampling","EvaluationSetting":null,"result":"50.96"}
+]}
+```

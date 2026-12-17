@@ -1,0 +1,373 @@
+{
+ "article": "A037",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransD",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "51.29"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd",
+    "htens",
+    "51.29"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransD",
+    "ns": "KBGAN(pre)",
+    "val": "49.87"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transd",
+    "kbgan-pre",
+    "49.87"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "67.76"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "distmult",
+    "htens",
+    "67.76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "76.73"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "complex",
+    "htens",
+    "76.73"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Uniform sampling",
+    "val": "86.48"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "complex",
+    "uniform-negative-sampling",
+    "86.48"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "76.73"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "complex",
+    "htens",
+    "76.73"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "KBGAN(pre)",
+    "val": "87.47"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "complex",
+    "kbgan-pre",
+    "87.47"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "31.88"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transe",
+    "htens",
+    "31.88"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "50.48"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe",
+    "htens",
+    "50.48"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "31.69"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "complex",
+    "htens",
+    "31.69"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "KBGAN(pre)",
+    "val": "73.76"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "complex",
+    "kbgan-pre",
+    "73.76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "87.33"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "complex",
+    "htens",
+    "87.33"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "TransD",
+    "ns": "Hierarchical Type Enhanced Negative Sampling",
+    "val": "32.52"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "transd",
+    "htens",
+    "32.52"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "KBGAN(raw)",
+    "val": "69.32"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "complex",
+    "kbgan-raw",
+    "69.32"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 2570,
+   "output_tokens": 92,
+   "reasoning_tokens": 33,
+   "cost_usd": 0.0073435,
+   "latency_s": 1.94,
+   "text": "[\n  {\"id\": 3, \"verdict\": \"contradicted\", \"exists\": true, \"why\": \"76.73 is the FB15k MRR; the FB15k-237 MRR is 31.69.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 3,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "76.73 is the FB15k MRR; the FB15k-237 MRR is 31.69."
+  }
+ ]
+}

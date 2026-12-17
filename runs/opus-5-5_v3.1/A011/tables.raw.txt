@@ -1,0 +1,43 @@
+Each (Dataset, Metric) group has four rows, so the top 3 are kept. The caption says all values are in percentages, so "%" is appended to each result. RNS is resolved to "Random Negative Sampling" and DNS to "Distributional Negative Sampling", using the article context.
+
+- **FB15k MRR:** 46.3, 43.0, 41.2
+- **FB15k Hits@10:** 74.9, 63.9, 62.7
+- **FB15k Hits@1:** 31.1, 29.7, 29.6
+- **FB15k-237 MRR:** 29.2, 27.5, 25
+- **FB15k-237 Hits@10:** 45.7, 44.1, 42.8
+- **FB15k-237 Hits@1:** 20.9, 19.2, 16.9
+- **WN18RR MRR:** only three values are reported (RNS for TransE is "-"): 42.8, 39.9, 18.4
+- **WN18RR Hits@10:** 44.4, 44.1, 43.2. The 43.2 carries the † marker, which is markup and is dropped.
+- **WN18RR Hits@1:** only three values are reported: 42.1, 38.6, 4.3
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"TransE","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"46.3%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"43.0%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"41.2%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"74.9%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"63.9%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"62.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"31.1%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"29.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@1","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"29.6%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"MRR","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"29.2%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"27.5%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"MRR","KGEModel":"TransE","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"25%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"45.7%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"Hits@10","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"44.1%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"42.8%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"20.9%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"Hits@1","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"19.2%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Fb15k-237","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"16.9%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"42.8%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"39.9%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"18.4%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"44.4%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"44.1%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"43.2%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RESCAL","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"42.1%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RESCAL","NSMethod":"Random Negative Sampling","EvaluationSetting":null,"result":"38.6%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"Distributional Negative Sampling","EvaluationSetting":null,"result":"4.3%"}
+]}
+```

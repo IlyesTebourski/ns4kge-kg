@@ -1,0 +1,55 @@
+Only Table 3 is a main results table. Rows named NS-X use KGE model X with NSMethod "Efficient Non-Sampling Knowledge Graph Embedding"; plain baseline rows use "Unknown".
+
+**Top 3 per (Dataset, Metric)**
+
+**FB15K237**
+- MRR: NS-TransE 0.261, NS-ComplEx 0.243, ComplEx 0.240.
+- MR (lower is better): NS-ComplEx 326.57, NS-TransE 336.71, TransE 337.86.
+- HR@10: NS-TransE 0.447, ComplEx 0.415, NS-ComplEx 0.390.
+- HR@3: NS-TransE 0.296, ComplEx 0.271, NS-ComplEx 0.256.
+- HR@1: NS-TransE 0.167, NS-ComplEx 0.163, NS-SimplE 0.159.
+
+**WN18RR**
+- MRR: NS-ComplEx 0.429, NS-DistMult 0.411, NS-SimplE 0.406.
+- MR (lower is better): TransE 2900.32, SimplE 3950.82, NS-TransE 3948.07, DistMult 4019.98. Sorted, the top 3 are TransE 2900.32, NS-TransE 3948.07, SimplE 3950.82.
+- HR@10: NS-ComplEx 0.485, ComplEx 0.474, SimplE 0.463.
+- HR@3: NS-ComplEx 0.449, NS-DistMult 0.424, ComplEx 0.422.
+- HR@1: NS-ComplEx 0.396, NS-DistMult 0.384, NS-SimplE 0.377.
+
+**Coverage check (step 3)**
+- KGE models: DistMult (via NS-DistMult), SimplE, ComplEx and TransE all have kept scores.
+- NS methods: "Unknown" and the proposed method both have kept scores.
+- No extra rows are needed.
+
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MRR","KGEModel":"TransE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.261"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.243"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.240"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MR","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"326.57"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MR","KGEModel":"TransE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"336.71"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"337.86"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.447"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.415"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.390"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@3","KGEModel":"TransE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.296"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@3","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.271"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@3","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.256"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.167"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.163"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K237","Metric":"Hits@1","KGEModel":"SimplE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.159"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.429"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"DistMult","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.411"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"SimplE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.406"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"2900.32"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TransE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"3948.07"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"SimplE","NSMethod":"Unknown","EvaluationSetting":null,"result":"3950.82"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.485"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.474"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"SimplE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.463"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.449"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"DistMult","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.424"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.422"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.396"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"DistMult","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.384"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"SimplE","NSMethod":"Efficient Non-Sampling Knowledge Graph Embedding","EvaluationSetting":null,"result":"0.377"}
+]}

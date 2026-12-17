@@ -1,0 +1,72 @@
+Only Table 1 is a main results table. Table 2 reports runtime and memory, so it is skipped, and the unlabelled table is illegible.
+
+**FB15k237**
+- MRR top 3: ComplEx+RADAR 35.7, ComplEx+ERDNS 35.6, DistMult+RADAR 35.4.
+- Hits@10 top 3: ComplEx+ERDNS 54.6, ComplEx+RADAR 54.4, DistMult+RADAR 54.0.
+
+**WN18RR**
+- MRR top 3: ComplEx+RADAR 49.4, RotatE+RADAR 49.0, RotatE+EANS 48.8.
+- Hits@10 top 3: RotatE+RADAR 58.2, RotatE+EANS 57.7, ComplEx+RADAR 57.4.
+
+**YAGO3-10**
+- MRR top 3: ComplEx+ERDNS 54.5 and ComplEx+RADAR 54.5 (tied), then DistMult+RADAR 53.0.
+- Hits@10 top 3: ComplEx+RADAR 70.3, ComplEx+ERDNS 70.2, DistMult+RADAR 69.7.
+
+Models and methods already covered by the top-3 rows: RotatE, ComplEx, DistMult, RADAR, ERDNS and EANS.
+
+**Extra rows for everything else** (one score each, at its best relative rank):
+- **TransE:** its best rank is on YAGO3-10 MRR with RADAR at 51.8. That ranks 4th, after 54.5, 54.5 and 53.0. On FB15k237 MRR, TransE+RADAR 34.7 ranks after 35.7, 35.6, 35.4 and 35.1, so 5th. YAGO3-10 MRR 51.8 is the better choice.
+- **KBGAN:** FB15k237 MRR 29.4 with TransE.
+  - On WN18RR MRR, ComplEx+KBGAN 42.9 ranks below many entries, including 44.6, 47.4 and 46.8.
+  - On FB15k237 MRR, TransE 29.4 also ranks low.
+  - Its best is WN18RR Hits@10 ComplEx 47.0, which is also low.
+  - Ranks are hard to compare precisely here, so I pick FB15k237 MRR TransE 29.4.
+- **NSCaching:** WN18RR MRR RotatE 47.1.
+- **DeMix-Adv:** WN18RR MRR RotatE 47.9, which ranks about 5th.
+- **M²ixKG:** FB15k237 MRR RotatE 33.7.
+- **IF-NS:** FB15k237 MRR TransE 31.0.
+- **BigramKG:** WN18RR MRR RotatE 47.7, versus FB15k237 MRR RotatE 34.0. I pick WN18RR Hits@10 ComplEx 56.8 instead, since it is close to the top (after 58.2, 57.7, 57.6, 57.5, 57.4).
+- **Uniform:** YAGO3-10 Hits@10 RotatE 64.7.
+- **Uniform SANS:** WN18RR MRR RotatE 47.8.
+- **Uniform RW-SANS:** WN18RR MRR RotatE 48.0.
+- **Self-Adv:** YAGO3-10 MRR TransE 50.3.
+- **Self-Adv SANS:** WN18RR MRR RotatE 47.7.
+- **Self-Adv RW-SANS:** WN18RR MRR RotatE 48.2, which ranks 4th.
+- **ConDNS:** YAGO3-10 MRR TransE 50.4.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"RADAR","EvaluationSetting":null,"result":"35.7"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"ERDNS","EvaluationSetting":null,"result":"35.6"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"MRR","KGEModel":"DistMult","NSMethod":"RADAR","EvaluationSetting":null,"result":"35.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"ERDNS","EvaluationSetting":null,"result":"54.6"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"RADAR","EvaluationSetting":null,"result":"54.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"RADAR","EvaluationSetting":null,"result":"54.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"RADAR","EvaluationSetting":null,"result":"49.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"RADAR","EvaluationSetting":null,"result":"49.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"EANS","EvaluationSetting":null,"result":"48.8"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"RADAR","EvaluationSetting":null,"result":"58.2"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"EANS","EvaluationSetting":null,"result":"57.7"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"RADAR","EvaluationSetting":null,"result":"57.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"ERDNS","EvaluationSetting":null,"result":"54.5"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"RADAR","EvaluationSetting":null,"result":"54.5"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"DistMult","NSMethod":"RADAR","EvaluationSetting":null,"result":"53.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"RADAR","EvaluationSetting":null,"result":"70.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"ERDNS","EvaluationSetting":null,"result":"70.2"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"DistMult","NSMethod":"RADAR","EvaluationSetting":null,"result":"69.7"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"TransE","NSMethod":"RADAR","EvaluationSetting":null,"result":"51.8"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"MRR","KGEModel":"TransE","NSMethod":"KBGAN","EvaluationSetting":null,"result":"29.4"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"NSCaching","EvaluationSetting":null,"result":"47.1"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"DeMix-Adv","EvaluationSetting":null,"result":"47.9"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"MRR","KGEModel":"RotatE","NSMethod":"M²ixKG","EvaluationSetting":null,"result":"33.7"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"FB15k237","Metric":"MRR","KGEModel":"TransE","NSMethod":"IF-NS","EvaluationSetting":null,"result":"31.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"BigramKG","EvaluationSetting":null,"result":"56.8"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Uniform","EvaluationSetting":null,"result":"64.7"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Uniform SANS","EvaluationSetting":null,"result":"47.8"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Uniform RW-SANS","EvaluationSetting":null,"result":"48.0"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"TransE","NSMethod":"Self-Adv","EvaluationSetting":null,"result":"50.3"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Self-Adv SANS","EvaluationSetting":null,"result":"47.7"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Self-Adv RW-SANS","EvaluationSetting":null,"result":"48.2"},
+{"sourceTable":"Table 1","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"TransE","NSMethod":"ConDNS","EvaluationSetting":null,"result":"50.4"}
+]}
+```

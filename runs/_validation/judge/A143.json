@@ -1,0 +1,823 @@
+{
+ "article": "A143",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WikiKG90Mv2",
+    "metric": "MRR",
+    "model": "TransE+LRE+FTAI",
+    "ns": "Unknown",
+    "val": "0.1883"
+   },
+   "key": [
+    "link-prediction",
+    "wikikg90mv2",
+    "mrr",
+    "transe-lre-ftai",
+    "unknown",
+    "0.1883"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.5805"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "pairre",
+    "unknown",
+    "0.5805"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WikiKG90Mv2",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "0.0824"
+   },
+   "key": [
+    "link-prediction",
+    "wikikg90mv2",
+    "mrr",
+    "transe",
+    "unknown",
+    "0.0824"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "AutoSF+NodePiece",
+    "ns": "Unknown",
+    "val": "0.5703"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "autosf-nodepiece",
+    "unknown",
+    "0.5703"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "PairRE+LRE",
+    "ns": "Unknown",
+    "val": "0.284"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "pairre-lre",
+    "unknown",
+    "0.284"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.258"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "mrr",
+    "rotate",
+    "unknown",
+    "0.258"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.488"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "rotate",
+    "unknown",
+    "0.488"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Low Rank Entity Embedding",
+    "val": "0.284"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "pairre",
+    "lre",
+    "0.284"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "Hits@10",
+    "model": "PairRE+LRE",
+    "ns": "Unknown",
+    "val": "0.375"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "hits-10",
+    "pairre-lre",
+    "unknown",
+    "0.375"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "PairRE+LRE",
+    "ns": "Unknown",
+    "val": "0.5970"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "pairre-lre",
+    "unknown",
+    "0.597"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.495"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "rotate",
+    "unknown",
+    "0.495"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WikiKG90Mv2",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Low Rank Entity Embedding+FTAI",
+    "val": "0.1883"
+   },
+   "key": [
+    "link-prediction",
+    "wikikg90mv2",
+    "mrr",
+    "transe",
+    "low-rank-entity-embedding-ftai",
+    "0.1883"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "MRR",
+    "model": "PairRE+LRE",
+    "ns": "Unknown",
+    "val": "0.234"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "mrr",
+    "pairre-lre",
+    "unknown",
+    "0.234"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WikiKG90Mv2",
+    "metric": "MRR",
+    "model": "TransE-Concat",
+    "ns": "Unknown",
+    "val": "0.1761"
+   },
+   "key": [
+    "link-prediction",
+    "wikikg90mv2",
+    "mrr",
+    "transe-concat",
+    "unknown",
+    "0.1761"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "Hits@10",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.415"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "hits-10",
+    "pairre",
+    "unknown",
+    "0.415"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "AutoSF",
+    "ns": "Unknown",
+    "val": "0.5703"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "autosf",
+    "unknown",
+    "0.5703"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.387"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "hits-10",
+    "rotate",
+    "unknown",
+    "0.387"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Low Rank Entity Embedding",
+    "val": "0.234"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "mrr",
+    "pairre",
+    "lre",
+    "0.234"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-wikikg2",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Low Rank Entity Embedding",
+    "val": "0.5970"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-wikikg2",
+    "mrr",
+    "pairre",
+    "lre",
+    "0.597"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-biokg",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.8164"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-biokg",
+    "mrr",
+    "pairre",
+    "unknown",
+    "0.8164"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.693"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "pairre",
+    "unknown",
+    "0.693"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "Hits@10",
+    "model": "PairRE",
+    "ns": "Low Rank Entity Embedding",
+    "val": "0.375"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "hits-10",
+    "pairre",
+    "lre",
+    "0.375"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WikiKG90Mv2",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.0985"
+   },
+   "key": [
+    "link-prediction",
+    "wikikg90mv2",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.0985"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-biokg",
+    "metric": "MRR",
+    "model": "AutoSF",
+    "ns": "Unknown",
+    "val": "0.8309"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-biokg",
+    "mrr",
+    "autosf",
+    "unknown",
+    "0.8309"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-biokg",
+    "metric": "MRR",
+    "model": "PairRE+LRE",
+    "ns": "Unknown",
+    "val": "0.8360"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-biokg",
+    "mrr",
+    "pairre-lre",
+    "unknown",
+    "0.836"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "0.670"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "rotate",
+    "unknown",
+    "0.67"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "CoDEx-L",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.290"
+   },
+   "key": [
+    "link-prediction",
+    "codex-l",
+    "mrr",
+    "pairre",
+    "unknown",
+    "0.29"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.290"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "pairre",
+    "unknown",
+    "0.29"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@10",
+    "model": "RotatE+NodePiece",
+    "ns": "Unknown",
+    "val": "0.488"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-10",
+    "rotate-nodepiece",
+    "unknown",
+    "0.488"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "0.540"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "pairre",
+    "unknown",
+    "0.54"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "ogbl-biokg",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Low Rank Entity Embedding",
+    "val": "0.8360"
+   },
+   "key": [
+    "link-prediction",
+    "ogbl-biokg",
+    "mrr",
+    "pairre",
+    "lre",
+    "0.836"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 4474,
+   "output_tokens": 601,
+   "reasoning_tokens": 204,
+   "cost_usd": 0.0171935,
+   "latency_s": 7.81,
+   "text": "[\n  {\"id\":6,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.488 is for RotatE+NodePiece; plain RotatE scores 0.670.\"},\n  {\"id\":7,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.284 is for PairRE+LRE; LRE is a model modifier, not a sampling method.\"},\n  {\"id\":11,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.1883 is for TransE+LRE+FTAI, not TransE with a sampling method.\"},\n  {\"id\":15,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.5703 is for AutoSF+NodePiece; plain AutoSF scores 0.5458.\"},\n  {\"id\":17,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.234 is for PairRE+LRE; LRE is a model modifier, not a sampling method.\"},\n  {\"id\":18,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.5970 is for PairRE+LRE; LRE is a model modifier, not a sampling method.\"},\n  {\"id\":21,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.375 is for PairRE+LRE; LRE is a model modifier, not a sampling method.\"},\n  {\"id\":27,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"PairRE scores 0.290 on CoDEx-Large and 0.540 on YAGO3-10.\"},\n  {\"id\":30,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"0.8360 is for PairRE+LRE; LRE is a model modifier, not a sampling method.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 6,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.488 is for RotatE+NodePiece; plain RotatE scores 0.670."
+  },
+  {
+   "id": 7,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.284 is for PairRE+LRE; LRE is a model modifier, not a sampling method."
+  },
+  {
+   "id": 11,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.1883 is for TransE+LRE+FTAI, not TransE with a sampling method."
+  },
+  {
+   "id": 15,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.5703 is for AutoSF+NodePiece; plain AutoSF scores 0.5458."
+  },
+  {
+   "id": 17,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.234 is for PairRE+LRE; LRE is a model modifier, not a sampling method."
+  },
+  {
+   "id": 18,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.5970 is for PairRE+LRE; LRE is a model modifier, not a sampling method."
+  },
+  {
+   "id": 21,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.375 is for PairRE+LRE; LRE is a model modifier, not a sampling method."
+  },
+  {
+   "id": 27,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "PairRE scores 0.290 on CoDEx-Large and 0.540 on YAGO3-10."
+  },
+  {
+   "id": 30,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.8360 is for PairRE+LRE; LRE is a model modifier, not a sampling method."
+  }
+ ]
+}

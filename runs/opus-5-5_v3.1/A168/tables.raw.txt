@@ -1,0 +1,75 @@
+Only Table 2 is a main results table; the other tables are ablations, breakdowns, runtime/memory figures or chart values, so they are skipped. I took the top 3 scores per dataset and metric from Table 2. The "Without DA" rows are given NSMethod "Unknown".
+
+**ICEWS 14**
+- MRR: TNT+Booster 0.636, TEMP+Booster 0.623, TNT+KG-Mixup 0.619.
+- Hits@1: TNT+Booster 0.557, TNT+KG-Mixup 0.537, TNT+Unknown 0.532.
+- Hits@3: TEMP+Booster 0.690, TEMP+DeMix 0.684, TEMP+MeTA 0.682.
+
+**ICEWS 05-15**
+- MRR: TEMP+Booster 0.697, TEMP+KG-Mixup 0.684, TEMP+DeMix 0.682.
+- Hits@1: TNT+Booster 0.602, TNT+KG-Mixup 0.591, TNT+DeMix 0.590.
+- Hits@3: TEMP+Booster 0.779, TEMP+KG-Mixup 0.770, TEMP+Unknown 0.769, TEMP+DeMix 0.769 (tied for 3rd).
+
+**YAGO 11k**
+- MRR: TNT+Booster 0.195, TEMP+Booster 0.194, TNT+DeMix 0.188, TEMP+DeMix 0.188 (tied for 3rd).
+- Hits@1: TNT+Booster 0.131, TEMP+Booster 0.130, TNT+DeMix 0.129.
+- Hits@3: TNT+Booster 0.201, TEMP+Booster 0.195, TEMP+KG-Mixup 0.190.
+
+**Wikidata 12k**
+- MRR: TNT+Booster 0.342, TEMP+Booster 0.340, TNT+KG-Mixup 0.335.
+- Hits@1: TNT+Booster 0.239, TEMP+Booster 0.237, TNT+MeTA 0.234, TNT+KG-Mixup 0.234 (tied for 3rd).
+- Hits@3: TNT+Booster 0.367, TEMP+Booster 0.362, TEMP+DeMix 0.360, TEMP+KG-Mixup 0.360, TNT+DeMix 0.360 (tied for 3rd).
+
+**Extra rows for models and methods with nothing kept above**
+- NSCaching: its best rank is ICEWS 05-15 Hits@3 with TA, 0.550. It is still not in the top 3 there, but this is its closest position, so it gets one row.
+- HyTE: Booster on ICEWS 05-15 Hits@1, 0.223. All HyTE scores are far down, so I picked a candidate with a reasonably high rank.
+- DE: Booster on ICEWS 14 Hits@3, 0.578, at roughly 6th–7th place.
+- TA: Booster on ICEWS 05-15 Hits@3, 0.566, at 5th place. This beats DE's best placement of about 7th.
+
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"MRR","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.636"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"MRR","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.623"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"MRR","KGEModel":"TNT","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.619"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.557"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.537"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.532"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.690"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.684"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"MeTA","EvaluationSetting":null,"result":"0.682"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"MRR","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.697"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"MRR","KGEModel":"TEMP","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.684"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"MRR","KGEModel":"TEMP","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.682"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.602"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.591"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.590"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.779"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.770"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.769"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.769"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"MRR","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.195"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"MRR","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.194"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"MRR","KGEModel":"TEMP","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.188"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"MRR","KGEModel":"TNT","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.188"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.131"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"Hits@1","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.130"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.129"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"Hits@3","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.201"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.195"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"YAGO 11k","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.190"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"MRR","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.342"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"MRR","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.340"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"MRR","KGEModel":"TNT","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.335"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.239"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@1","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.237"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"MeTA","EvaluationSetting":null,"result":"0.234"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@1","KGEModel":"TNT","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.234"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@3","KGEModel":"TNT","NSMethod":"Booster","EvaluationSetting":null,"result":"0.367"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"Booster","EvaluationSetting":null,"result":"0.362"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.360"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@3","KGEModel":"TEMP","NSMethod":"KG-Mixup","EvaluationSetting":null,"result":"0.360"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"Wikidata 12k","Metric":"Hits@3","KGEModel":"TNT","NSMethod":"DeMix","EvaluationSetting":null,"result":"0.360"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@3","KGEModel":"TA","NSMethod":"NSCaching","EvaluationSetting":null,"result":"0.550"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@1","KGEModel":"HyTE","NSMethod":"Booster","EvaluationSetting":null,"result":"0.223"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 14","Metric":"Hits@3","KGEModel":"DE","NSMethod":"Booster","EvaluationSetting":null,"result":"0.578"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"ICEWS 05-15","Metric":"Hits@3","KGEModel":"TA","NSMethod":"Booster","EvaluationSetting":null,"result":"0.566"}
+]}

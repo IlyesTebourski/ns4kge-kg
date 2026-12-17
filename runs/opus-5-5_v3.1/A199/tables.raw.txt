@@ -1,0 +1,64 @@
+Main results tables: Table 3 (NBFNet), Table 8 (HAKE), Table 10 (NSCaching). Table 1 is a dimension efficacy study, so it is skipped. Tables 12 and 14 are ablation or hyperparameter tables, so they are skipped. The unlabelled table 11 holds hyperparameters and is skipped.
+
+**Table 3 (FB15K-237)**
+- "NBFNet (reported)" has no NS method stated, so it is NSMethod "Unknown".
+- "NBFNet (our experiments)" is also "Unknown". Its scores are lower than the reported row and it would duplicate that combination, so only the best is kept: the reported values (0.415, 0.321, 0.454, 0.599).
+- "NBFNet w.t. EMU" is NSMethod "Embedding MUtation".
+
+**Table 8**
+- HAKE with "uni" maps to Uniform Sampling.
+- HAKE with "uni_EMU" maps to Embedding MUtation.
+- These appear on FB15K-237, WN18RR and YAGO3-10.
+
+**Table 10 (FB15K-237)**
+- NSCaching rows map to NScaching.
+- NSCaching_EMU rows are a combination: NSMethod "NScaching" combined with EMU. If they were resolved to "Embedding MUtation", they would collide with ComplEX+EMU rows. These are distinct models anyway, so I name them "NSCaching_EMU" as written.
+
+**Ranking on FB15K-237**
+
+The dataset is written "FB15K-237" in all tables, so the names unify.
+
+| Metric | 1st | 2nd | 3rd |
+|---|---|---|---|
+| MRR | NBFNet+EMU 0.419 | NBFNet+Unknown 0.415 | ComplEX+NSCaching_EMU 0.394 |
+| Hits@10 | NBFNet+EMU 0.601 | NBFNet+Unknown 0.599 | ComplEX+NSCaching_EMU 0.585 |
+| Hits@1 | NBFNet+EMU 0.326 | NBFNet+Unknown 0.321 | (only two entries) |
+| Hits@3 | NBFNet+EMU 0.460 | NBFNet+Unknown 0.454 | (only two entries) |
+
+**WN18RR and YAGO3-10**
+
+These have only HAKE rows, so all of them are kept: 2 rows × 2 metrics on each dataset.
+
+**Extra scores for uncovered names**
+- DistMult and TransE have no score kept yet. Their best rank is in FB15K-237 MRR:
+  - DistMult+NSCaching_EMU 0.376 ranks 5th.
+  - TransE+NSCaching_EMU 0.323 ranks lower.
+  - TransE's Hits@10 0.470 would also rank low. Both MRR values are taken.
+- NScaching itself is uncovered. ComplEX+NScaching MRR 0.387 ranks 4th, so it is taken.
+- HAKE and Uniform Sampling are already covered via WN18RR and YAGO3-10.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"NBFNet","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.419"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"NBFNet","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.415"},
+{"sourceTable":"Table 10","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"ComplEX","NSMethod":"NSCaching_EMU","EvaluationSetting":null,"result":"0.394"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"NBFNet","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.326"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@1","KGEModel":"NBFNet","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.321"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"NBFNet","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.460"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@3","KGEModel":"NBFNet","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.454"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"NBFNet","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.601"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"NBFNet","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.599"},
+{"sourceTable":"Table 10","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"Hits@10","KGEModel":"ComplEX","NSMethod":"NSCaching_EMU","EvaluationSetting":null,"result":"0.585"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"HAKE","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.453"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"HAKE","NSMethod":"Uniform Sampling","EvaluationSetting":null,"result":"0.436"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"HAKE","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.526"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"HAKE","NSMethod":"Uniform Sampling","EvaluationSetting":null,"result":"0.487"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"HAKE","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.499"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"HAKE","NSMethod":"Uniform Sampling","EvaluationSetting":null,"result":"0.452"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"HAKE","NSMethod":"Embedding MUtation","EvaluationSetting":null,"result":"0.687"},
+{"sourceTable":"Table 8","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"HAKE","NSMethod":"Uniform Sampling","EvaluationSetting":null,"result":"0.651"},
+{"sourceTable":"Table 10","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"ComplEX","NSMethod":"NScaching","EvaluationSetting":null,"result":"0.387"},
+{"sourceTable":"Table 10","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"DistMult","NSMethod":"NSCaching_EMU","EvaluationSetting":null,"result":"0.376"},
+{"sourceTable":"Table 10","Task":"Link Prediction","Dataset":"FB15K-237","Metric":"MRR","KGEModel":"TransE","NSMethod":"NSCaching_EMU","EvaluationSetting":null,"result":"0.323"}
+]}
+```

@@ -1,0 +1,1460 @@
+{
+ "article": "A080",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "model-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "HOLEX, 4 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "47"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "holex-4-random-0-1-vectors",
+    "unknown",
+    "47"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Expanded Holographic Embeddings, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "87.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "expanded-holographic-embeddings-8-random-0-1-vectors",
+    "unknown",
+    "87.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "HOLEX, 4 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "83.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "holex-4-random-0-1-vectors",
+    "unknown",
+    "83.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE + Rev",
+    "ns": "Unknown",
+    "val": "70.2%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe-rev",
+    "unknown",
+    "70.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "HolE (reimplementation, dim=256)",
+    "ns": "Unknown",
+    "val": "51"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "hole-reimplementation-dim-256",
+    "unknown",
+    "51"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "HOLEX, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "75.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "holex-16-random-0-1-vectors",
+    "unknown",
+    "75"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "PTransE (ADD, len-3 path)",
+    "ns": "Unknown",
+    "val": "84.6%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "ptranse-add-len-3-path",
+    "unknown",
+    "84.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "HOLEX, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "86.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "holex-16-random-0-1-vectors",
+    "unknown",
+    "86"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "HOLE (original, dim=150)",
+    "ns": "Unknown",
+    "val": "40.2%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "hole-original-dim-150",
+    "unknown",
+    "40.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "RESCAL",
+    "ns": "Unknown",
+    "val": "44.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "rescal",
+    "unknown",
+    "44.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ProjE_listwise",
+    "ns": "Unknown",
+    "val": "82.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "proje-listwise",
+    "unknown",
+    "82.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "89.3%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "89.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "Expanded Holographic Embeddings, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "75.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "expanded-holographic-embeddings-16-random-0-1-vectors",
+    "unknown",
+    "75"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "Expanded Holographic Embeddings, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "85.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "expanded-holographic-embeddings-8-random-0-1-vectors",
+    "unknown",
+    "85"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "Expanded Holographic Embeddings, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "73.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "expanded-holographic-embeddings-8-random-0-1-vectors",
+    "unknown",
+    "73.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "HOLEX, 2 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "81.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "holex-2-random-0-1-vectors",
+    "unknown",
+    "81.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "ProjE_wlistwise* (dim=256)",
+    "ns": "Unknown",
+    "val": "57.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "proje-wlistwise-dim-256",
+    "unknown",
+    "57.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "HOLEX, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "87.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "holex-8-random-0-1-vectors",
+    "unknown",
+    "87.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "ProjE_listwise* (dim=256)",
+    "ns": "Unknown",
+    "val": "78.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "proje-listwise-dim-256",
+    "unknown",
+    "78.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "HOLEX, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "0.786"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "holex-8-random-0-1-vectors",
+    "unknown",
+    "0.786"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "Expanded Holographic Embeddings, 2 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "48"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "expanded-holographic-embeddings-2-random-0-1-vectors",
+    "unknown",
+    "48"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "77"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transr",
+    "unknown",
+    "77"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransR",
+    "ns": "Unknown",
+    "val": "68.7%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transr",
+    "unknown",
+    "68.7"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ProjE_pointwise",
+    "ns": "Unknown",
+    "val": "80.2%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "proje-pointwise",
+    "unknown",
+    "80.2"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "PTransE (ADD, len-2 path)",
+    "ns": "Unknown",
+    "val": "89.3%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "ptranse-add-len-2-path",
+    "unknown",
+    "89.3"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "Expanded Holographic Embeddings, 4 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "83.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "expanded-holographic-embeddings-4-random-0-1-vectors",
+    "unknown",
+    "83.9"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "HOLEX, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "47"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "holex-8-random-0-1-vectors",
+    "unknown",
+    "47"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "HOLE (reimplementation, dim=150)",
+    "ns": "Unknown",
+    "val": "72.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "hole-reimplementation-dim-150",
+    "unknown",
+    "72"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ProjE_wlistwise",
+    "ns": "Unknown",
+    "val": "82.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "proje-wlistwise",
+    "unknown",
+    "82.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "HOLE",
+    "ns": "Unknown",
+    "val": "78.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "hole",
+    "unknown",
+    "78.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Holographic embeddings",
+    "ns": "Unknown",
+    "val": "83.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "hole",
+    "unknown",
+    "83"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "ProjE_wlistwise",
+    "ns": "Unknown",
+    "val": "76.8%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "proje-wlistwise",
+    "unknown",
+    "76.8"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.798"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.798"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "Expanded Holographic Embeddings, 4 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "47"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "expanded-holographic-embeddings-4-random-0-1-vectors",
+    "unknown",
+    "47"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "HOLEX, 4 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "69.8%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "holex-4-random-0-1-vectors",
+    "unknown",
+    "69.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "PTransE (ADD, len-2 path)",
+    "ns": "Unknown",
+    "val": "83.4%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "ptranse-add-len-2-path",
+    "unknown",
+    "83.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "84.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "complex",
+    "unknown",
+    "84"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "59.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "complex",
+    "unknown",
+    "59.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "HolE (reimplementation, dim=256)",
+    "ns": "Unknown",
+    "val": "77.9%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "hole-reimplementation-dim-256",
+    "unknown",
+    "77.9"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "HOLEX, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "0.800"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "holex-16-random-0-1-vectors",
+    "unknown",
+    "0.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "Expanded Holographic Embeddings, 4 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "69.8%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "expanded-holographic-embeddings-4-random-0-1-vectors",
+    "unknown",
+    "69.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "HOLEX, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "85.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "holex-8-random-0-1-vectors",
+    "unknown",
+    "85"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "ProjE_listwise",
+    "ns": "Unknown",
+    "val": "78.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "proje-listwise",
+    "unknown",
+    "78.1"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "HOLEX, 8 Haar vectors",
+    "ns": "Unknown",
+    "val": "86.7%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "holex-8-haar-vectors",
+    "unknown",
+    "86.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "HolE (reimplemented baseline from above)",
+    "ns": "Unknown",
+    "val": "51"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "hole-reimplemented-baseline-from-above",
+    "unknown",
+    "51"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "47.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "transe",
+    "unknown",
+    "47.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "ProjE_pointwise* (dim=256)",
+    "ns": "Unknown",
+    "val": "74.8%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "proje-pointwise-dim-256",
+    "unknown",
+    "74.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "Expanded Holographic Embeddings, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "47"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "expanded-holographic-embeddings-8-random-0-1-vectors",
+    "unknown",
+    "47"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "Expanded Holographic Embeddings, 8 Haar vectors",
+    "ns": "Unknown",
+    "val": "51"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "expanded-holographic-embeddings-8-haar-vectors",
+    "unknown",
+    "51"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "42"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "distmult",
+    "unknown",
+    "42"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "RESCAL",
+    "ns": "Unknown",
+    "val": "683"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "rescal",
+    "unknown",
+    "683"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Expanded Holographic Embeddings, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "0.800"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "expanded-holographic-embeddings-16-random-0-1-vectors",
+    "unknown",
+    "0.8"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "125"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe",
+    "unknown",
+    "125"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "TransE + Rev",
+    "ns": "Unknown",
+    "val": "63"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "transe-rev",
+    "unknown",
+    "63"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Expanded Holographic Embeddings, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "88.6%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "expanded-holographic-embeddings-16-random-0-1-vectors",
+    "unknown",
+    "88.6"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "ProjE_pointwise",
+    "ns": "Unknown",
+    "val": "74.8%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "proje-pointwise",
+    "unknown",
+    "74.8"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Expanded Holographic Embeddings, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "0.786"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "expanded-holographic-embeddings-8-random-0-1-vectors",
+    "unknown",
+    "0.786"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@5",
+    "model": "Expanded Holographic Embeddings, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "86.0%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-5",
+    "expanded-holographic-embeddings-16-random-0-1-vectors",
+    "unknown",
+    "86"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "HOLEX, 16 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "88.6%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "holex-16-random-0-1-vectors",
+    "unknown",
+    "88.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "HOLEX, 2 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "48"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "holex-2-random-0-1-vectors",
+    "unknown",
+    "48"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "HOLEX, 8 random 0/1 vectors",
+    "ns": "Unknown",
+    "val": "73.1%"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "holex-8-random-0-1-vectors",
+    "unknown",
+    "73.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 5267,
+   "output_tokens": 229,
+   "reasoning_tokens": 158,
+   "cost_usd": 0.015456,
+   "latency_s": 3.84,
+   "text": "[\n  {\n    \"id\": 24,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"PTransE (ADD, len-2 path) has Hits@10 of 83.4%; 89.3% belongs to DistMult.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 24,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "PTransE (ADD, len-2 path) has Hits@10 of 83.4%; 89.3% belongs to DistMult."
+  }
+ ]
+}

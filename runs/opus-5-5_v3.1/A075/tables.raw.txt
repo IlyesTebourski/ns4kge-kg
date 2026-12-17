@@ -1,0 +1,44 @@
+Table 3 is the only results table; it has no NS method, so every row uses "Unknown". Hits@10 is given in % per the caption, so "%" is appended.
+
+**WN18RR**
+- MR (lower is better): ConvKB 2554, TransE 3384, DISTMULT 5110. Then ComplEx 5261, ConvE 5277.
+- MRR: ConvE 0.46, ComplEx 0.44, DISTMULT 0.43.
+- Hits@10: ConvKB 52.5, ComplEx 51, TransE 50.1.
+
+**FB15k-237**
+- MR: KBLRN 209, IRN 211, ConvE 246.
+- MRR: ConvKB 0.396, ConvE 0.316, KBLRN 0.309.
+- Hits@10: ConvKB 51.7, KBLRN 49.3, ConvE 49.1.
+
+**Models with no kept score, each given one extra row**
+- KBGAN: its best ranks are WN18RR MRR 0.213 (rank 6) and FB15k-237 MRR 0.278 (rank 6), and WN18RR H@10 48.1 (rank 5). FB15k-237 H@10 45.8 is rank 8. The closest to the top is WN18RR H@10 48.1, rank 5.
+- R-GCN+: FB15k-237 MRR 0.249 ranks after 0.396, 0.316, 0.309, 0.294, 0.293, 0.278, so rank 7. H@10 41.7 ranks lower, so MRR 0.249 is used.
+- Neural LP: FB15k-237 MRR 0.240 ranks last (rank 11), and H@10 36.2 is also last. Tied, so the first in table order is used: MRR.
+- Node+LinkFeat: FB15k-237 MRR 0.293 is rank 5. H@10 46.2: the order is 51.7, 49.3, 49.1, 46.5, 46.4, 46.2, so rank 6. MRR 0.293 is used.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"2554"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"3384"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MR","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"5110"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.46"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.44"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"DISTMULT","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.43"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"52.5%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"51%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"50.1%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"KBLRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"209"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"IRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"211"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"246"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.396"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.316"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"KBLRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.309"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"51.7%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"KBLRN","NSMethod":"Unknown","EvaluationSetting":null,"result":"49.3%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"49.1%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"KBGAN","NSMethod":"Unknown","EvaluationSetting":null,"result":"48.1%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"R-GCN+","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.249"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"Neural LP","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.240"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"Node+LinkFeat","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.293"}
+]}
+```

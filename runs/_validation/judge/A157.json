@@ -1,0 +1,1509 @@
+{
+ "article": "A157",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "model-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": ".409"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.409"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "DistMult (512)",
+    "ns": "Unknown",
+    "val": ".388"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "distmult-512",
+    "unknown",
+    "0.388"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "LN-ComplEx",
+    "ns": "Unknown",
+    "val": ".178"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "ln-complex",
+    "unknown",
+    "0.178"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "ComplEx (512)",
+    "ns": "Unknown",
+    "val": ".781"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "complex-512",
+    "unknown",
+    "0.781"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": ".781"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "complex",
+    "unknown",
+    "0.781"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": ".477"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "distmult",
+    "unknown",
+    "0.477"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "ComplEx (512)",
+    "ns": "Unknown",
+    "val": ".259"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "complex-512",
+    "unknown",
+    "0.259"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "LiftNet-TransH (16)",
+    "ns": "Unknown",
+    "val": ".989"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "liftnet-transh-16",
+    "unknown",
+    "0.989"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "TransH",
+    "ns": "Unknown",
+    "val": ".988"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "transh",
+    "unknown",
+    "0.988"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "TransH (16)",
+    "ns": "Unknown",
+    "val": ".668"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "transh-16",
+    "unknown",
+    "0.668"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "DualDE",
+    "ns": "Unknown",
+    "val": ".822"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "dualde",
+    "unknown",
+    "0.822"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "ComplEx (512)",
+    "ns": "Unknown",
+    "val": ".171"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "complex-512",
+    "unknown",
+    "0.171"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": ".171"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "complex",
+    "unknown",
+    "0.171"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": ".369"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "complex",
+    "unknown",
+    "0.369"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "TransH (512)",
+    "ns": "Unknown",
+    "val": ".988"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "transh-512",
+    "unknown",
+    "0.988"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "LN-TransH",
+    "ns": "Unknown",
+    "val": ".848"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "ln-transh",
+    "unknown",
+    "0.848"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransH (512)",
+    "ns": "Unknown",
+    "val": ".445"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transh-512",
+    "unknown",
+    "0.445"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": ".259"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.259"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "LiftNet-TransH (16)",
+    "ns": "Unknown",
+    "val": ".848"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "liftnet-transh-16",
+    "unknown",
+    "0.848"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "TransH (16)",
+    "ns": "Unknown",
+    "val": ".379"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "transh-16",
+    "unknown",
+    "0.379"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "GreenKGC",
+    "ns": "Unknown",
+    "val": ".463"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "greenkgc",
+    "unknown",
+    "0.463"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "LiftNet-TransH (16)",
+    "ns": "Unknown",
+    "val": ".730"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "liftnet-transh-16",
+    "unknown",
+    "0.73"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "DistMult (16)",
+    "ns": "Unknown",
+    "val": ".012"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "distmult-16",
+    "unknown",
+    "0.012"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "TransE (16)",
+    "ns": "Unknown",
+    "val": ".568"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "transe-16",
+    "unknown",
+    "0.568"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "LiftNet-DistMult (16)",
+    "ns": "Unknown",
+    "val": ".296"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "liftnet-distmult-16",
+    "unknown",
+    "0.296"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "DistMult (512)",
+    "ns": "Unknown",
+    "val": ".477"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "distmult-512",
+    "unknown",
+    "0.477"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "GreenKGC",
+    "ns": "Unknown",
+    "val": ".252"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "greenkgc",
+    "unknown",
+    "0.252"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransH",
+    "ns": "Unknown",
+    "val": ".445"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transh",
+    "unknown",
+    "0.445"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "TransE (512)",
+    "ns": "Unknown",
+    "val": ".986"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "transe-512",
+    "unknown",
+    "0.986"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "TransE (16)",
+    "ns": "Unknown",
+    "val": ".074"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "transe-16",
+    "unknown",
+    "0.074"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": ".329"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "distmult",
+    "unknown",
+    "0.329"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "LiftNet-ComplEx (16)",
+    "ns": "Unknown",
+    "val": ".441"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "liftnet-complex-16",
+    "unknown",
+    "0.441"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "LiftNet-ComplEx (16)",
+    "ns": "Unknown",
+    "val": ".332"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "liftnet-complex-16",
+    "unknown",
+    "0.332"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "ComplEx (512)",
+    "ns": "Unknown",
+    "val": ".369"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "complex-512",
+    "unknown",
+    "0.369"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": ".388"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.388"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "LN-ComplEx",
+    "ns": "Unknown",
+    "val": ".441"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "ln-complex",
+    "unknown",
+    "0.441"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": ".445"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe",
+    "unknown",
+    "0.445"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": ".471"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "complex",
+    "unknown",
+    "0.471"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "ComplEx (512)",
+    "ns": "Unknown",
+    "val": ".409"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "complex-512",
+    "unknown",
+    "0.409"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "LN-ComplEx",
+    "ns": "Unknown",
+    "val": ".684"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "ln-complex",
+    "unknown",
+    "0.684"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "LiftNet-ComplEx (16)",
+    "ns": "Unknown",
+    "val": ".684"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "liftnet-complex-16",
+    "unknown",
+    "0.684"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "LN-TransH",
+    "ns": "Unknown",
+    "val": ".730"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "ln-transh",
+    "unknown",
+    "0.73"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": ".870"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "complex",
+    "unknown",
+    "0.87"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "LiftNet-DistMult (16)",
+    "ns": "Unknown",
+    "val": ".166"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "liftnet-distmult-16",
+    "unknown",
+    "0.166"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "ComplEx (512)",
+    "ns": "Unknown",
+    "val": ".870"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "complex-512",
+    "unknown",
+    "0.87"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "ComplEx (16)",
+    "ns": "Unknown",
+    "val": ".751"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "complex-16",
+    "unknown",
+    "0.751"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "LN-ComplEx",
+    "ns": "Unknown",
+    "val": ".266"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "ln-complex",
+    "unknown",
+    "0.266"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "LN-DistMult",
+    "ns": "Unknown",
+    "val": ".296"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "ln-distmult",
+    "unknown",
+    "0.296"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "DualDE",
+    "ns": "Unknown",
+    "val": ".763"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "dualde",
+    "unknown",
+    "0.763"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "DistMult (16)",
+    "ns": "Unknown",
+    "val": ".100"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "distmult-16",
+    "unknown",
+    "0.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "MRR",
+    "model": "LiftNet-ComplEx (16)",
+    "ns": "Unknown",
+    "val": ".266"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "mrr",
+    "liftnet-complex-16",
+    "unknown",
+    "0.266"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "LightKG",
+    "ns": "Unknown",
+    "val": ".822"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "lightkg",
+    "unknown",
+    "0.822"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "MRR",
+    "model": "LiftNet-TransE (16)",
+    "ns": "Unknown",
+    "val": ".782"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "mrr",
+    "liftnet-transe-16",
+    "unknown",
+    "0.782"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@10",
+    "model": "TransE (512)",
+    "ns": "Unknown",
+    "val": ".445"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-10",
+    "transe-512",
+    "unknown",
+    "0.445"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": ".986"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "transe",
+    "unknown",
+    "0.986"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "ComplEx (16)",
+    "ns": "Unknown",
+    "val": ".608"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "complex-16",
+    "unknown",
+    "0.608"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@1",
+    "model": "DistMult (512)",
+    "ns": "Unknown",
+    "val": ".329"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-1",
+    "distmult-512",
+    "unknown",
+    "0.329"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "LiftNet-ComplEx (16)",
+    "ns": "Unknown",
+    "val": ".178"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "liftnet-complex-16",
+    "unknown",
+    "0.178"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "MRR",
+    "model": "LN-ComplEx",
+    "ns": "Unknown",
+    "val": ".332"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "mrr",
+    "ln-complex",
+    "unknown",
+    "0.332"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Hits@10",
+    "model": "ComplEx (512)",
+    "ns": "Unknown",
+    "val": ".471"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "hits-10",
+    "complex-512",
+    "unknown",
+    "0.471"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k-237",
+    "metric": "Hits@1",
+    "model": "LN-DistMult",
+    "ns": "Unknown",
+    "val": ".166"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-237",
+    "hits-1",
+    "ln-distmult",
+    "unknown",
+    "0.166"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 61,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@10",
+    "model": "LN-TransH",
+    "ns": "Unknown",
+    "val": ".989"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-10",
+    "ln-transh",
+    "unknown",
+    "0.989"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 62,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "UMLS",
+    "metric": "Hits@1",
+    "model": "LN-TransE",
+    "ns": "Unknown",
+    "val": ".631"
+   },
+   "key": [
+    "link-prediction",
+    "umls",
+    "hits-1",
+    "ln-transe",
+    "unknown",
+    "0.631"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 6750,
+   "output_tokens": 522,
+   "reasoning_tokens": 462,
+   "cost_usd": 0.0220935,
+   "latency_s": 8.52,
+   "text": "[\n  {\n    \"id\": 10,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"Table III reports UMLS MRR of .763 for DualDE and .822 for LightKG.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 10,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "Table III reports UMLS MRR of .763 for DualDE and .822 for LightKG."
+  }
+ ]
+}

@@ -1,0 +1,2840 @@
+{
+ "article": "A204",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Uniform",
+    "val": "24.86"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "transe",
+    "uniform-negative-sampling",
+    "24.86"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "41.24"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "rotate",
+    "mirans",
+    "41.24"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "53.70"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "rotate",
+    "reldins",
+    "53.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "53.70"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "reldins",
+    "53.7"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "35.13"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-1",
+    "rotate",
+    "reldins",
+    "35.13"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "RSME",
+    "ns": "Unknown",
+    "val": "24.15"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "rsme",
+    "unknown",
+    "24.15"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "36.61"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "-",
+    "reldins",
+    "36.61"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "IKRL",
+    "ns": "Unknown",
+    "val": "34.93"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "ikrl",
+    "unknown",
+    "34.93"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "24.76"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "rotate",
+    "mirans",
+    "24.76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "41.36"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "rotate",
+    "reldins",
+    "41.36"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "VBKGC",
+    "ns": "Unknown",
+    "val": "30.61"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "vbkgc",
+    "unknown",
+    "30.61"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "42.23"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "rotate",
+    "reldins",
+    "42.23"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "DHNS",
+    "val": "38.68"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "-",
+    "dhns",
+    "38.68"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "48.78"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "rotate",
+    "mirans",
+    "48.78"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "MMKRL",
+    "ns": "Unknown",
+    "val": "26.81"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "mmkrl",
+    "unknown",
+    "26.81"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "41.20"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "rotate",
+    "reldins",
+    "41.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "MMRNS",
+    "val": "38.63"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "-",
+    "mmrns",
+    "38.63"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "MANS",
+    "val": "38.54"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "rotate",
+    "mans",
+    "38.54"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "SANS",
+    "val": "26.33"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "transe",
+    "sans",
+    "26.33"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "38.67"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "pairre",
+    "unknown",
+    "38.67"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "41.23"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "rotate",
+    "dhns",
+    "41.23"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "34.58"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-1",
+    "rotate",
+    "mirans",
+    "34.58"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@1",
+    "model": "OTKGE",
+    "ns": "Unknown",
+    "val": "28.85"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-1",
+    "otkge",
+    "unknown",
+    "28.85"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "KBGAN",
+    "val": "51.93"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "rotate",
+    "kbgan",
+    "51.93"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "DHNS",
+    "val": "53.72"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "dhns",
+    "53.72"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "50.57"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "rotate",
+    "reldins",
+    "50.57"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "53.72"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "rotate",
+    "dhns",
+    "53.72"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "35.17"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "rotate",
+    "mirans",
+    "35.17"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@1",
+    "model": "TransE",
+    "ns": "RelDINS",
+    "val": "29.43"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-1",
+    "transe",
+    "reldins",
+    "29.43"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "DHNS",
+    "val": "41.56"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "dhns",
+    "41.56"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "AdaMF",
+    "ns": "Unknown",
+    "val": "39.67"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "adamf",
+    "unknown",
+    "39.67"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "MIRANS",
+    "val": "38.97"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "-",
+    "mirans",
+    "38.97"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "29.33"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-1",
+    "rotate",
+    "mirans",
+    "29.33"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "MIRANS",
+    "val": "41.24"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "mirans",
+    "41.24"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "41.36"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "-",
+    "reldins",
+    "41.36"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "RelDINS",
+    "val": "48.78"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "transe",
+    "reldins",
+    "48.78"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "RelDINS",
+    "val": "52.95"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "transe",
+    "reldins",
+    "52.95"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "MANS",
+    "val": "38.54"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "mans",
+    "38.54"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "MANS",
+    "val": "28.82"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "rotate",
+    "mans",
+    "28.82"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "GC-OTE",
+    "ns": "Unknown",
+    "val": "36.44"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "gc-ote",
+    "unknown",
+    "36.44"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "OTKGE",
+    "ns": "Unknown",
+    "val": "23.86"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "otkge",
+    "unknown",
+    "23.86"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "48.12"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "rotate",
+    "dhns",
+    "48.12"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "50.57"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "-",
+    "reldins",
+    "50.57"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "30.51"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-1",
+    "-",
+    "reldins",
+    "30.51"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "44.77"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "complex",
+    "unknown",
+    "44.77"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "35.13"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-1",
+    "-",
+    "reldins",
+    "35.13"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "MMRNS",
+    "val": "29.67"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "rotate",
+    "mmrns",
+    "29.67"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "Bernoulli",
+    "val": "30.11"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "transe",
+    "bernoulli-negative-sampling",
+    "30.11"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "TBKGC",
+    "ns": "Unknown",
+    "val": "37.03"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "tbkgc",
+    "unknown",
+    "37.03"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "39.11"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "mrr",
+    "rotate",
+    "dhns",
+    "39.11"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "KBGAN",
+    "val": "51.93"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "kbgan",
+    "51.93"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "52.83"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "rotate",
+    "mirans",
+    "52.83"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "36.61"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "rotate",
+    "reldins",
+    "36.61"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "21.52"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "transd",
+    "unknown",
+    "21.52"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "OTKGE",
+    "ns": "Unknown",
+    "val": "37.18"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "otkge",
+    "unknown",
+    "37.18"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "AdaMF",
+    "ns": "Unknown",
+    "val": "32.51"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "adamf",
+    "unknown",
+    "32.51"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "KBGAN",
+    "val": "25.73"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "rotate",
+    "kbgan",
+    "25.73"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Uniform",
+    "val": "49.66"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "rotate",
+    "uniform-negative-sampling",
+    "49.66"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "TransAE",
+    "ns": "Unknown",
+    "val": "28.09"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "transae",
+    "unknown",
+    "28.09"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Bernoulli",
+    "val": "30.42"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-1",
+    "distmult",
+    "bernoulli-negative-sampling",
+    "30.42"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "MMKRL",
+    "ns": "Unknown",
+    "val": "49.39"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "mmkrl",
+    "unknown",
+    "49.39"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 61,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "46.88"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-10",
+    "-",
+    "reldins",
+    "46.88"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 62,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "MIRANS",
+    "val": "48.78"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "-",
+    "mirans",
+    "48.78"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 63,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "GC-OTE",
+    "ns": "Unknown",
+    "val": "31.85"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "gc-ote",
+    "unknown",
+    "31.85"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 64,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@1",
+    "model": "IKRL",
+    "ns": "Unknown",
+    "val": "26.11"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-1",
+    "ikrl",
+    "unknown",
+    "26.11"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 65,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "TransE",
+    "ns": "NSCaching",
+    "val": "23.31"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "transe",
+    "nscaching",
+    "23.31"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 66,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "35.68"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "mrr",
+    "rotate",
+    "dhns",
+    "35.68"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 67,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "34.36"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "rotate",
+    "dhns",
+    "34.36"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 68,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "TBKGC",
+    "ns": "Unknown",
+    "val": "28.08"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "tbkgc",
+    "unknown",
+    "28.08"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 69,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Unknown",
+    "val": "46.49"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-10",
+    "rotate",
+    "unknown",
+    "46.49"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 70,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "Uniform",
+    "val": "46.73"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-10",
+    "rotate",
+    "uniform-negative-sampling",
+    "46.73"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 71,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "VBKGC",
+    "ns": "Unknown",
+    "val": "37.18"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "vbkgc",
+    "unknown",
+    "37.18"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 72,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "51.98"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "pairre",
+    "unknown",
+    "51.98"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 73,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "DHNS",
+    "val": "39.11"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "mrr",
+    "-",
+    "dhns",
+    "39.11"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 74,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "31.57"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "complex",
+    "unknown",
+    "31.57"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 75,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "PairRE",
+    "ns": "Unknown",
+    "val": "31.13"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "pairre",
+    "unknown",
+    "31.13"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 76,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "46.66"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-10",
+    "rotate",
+    "dhns",
+    "46.66"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 77,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "MMKRL",
+    "ns": "Unknown",
+    "val": "35.01"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "mmkrl",
+    "unknown",
+    "35.01"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 78,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "30.51"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-1",
+    "rotate",
+    "reldins",
+    "30.51"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 79,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "41.20"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "-",
+    "reldins",
+    "41.2"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 80,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "46.88"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-10",
+    "rotate",
+    "reldins",
+    "46.88"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 81,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "42.23"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "reldins",
+    "42.23"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 82,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "27.48"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "complex",
+    "unknown",
+    "27.48"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 83,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "NSCaching",
+    "val": "33.03"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "transe",
+    "nscaching",
+    "33.03"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 84,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "37.71"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "mrr",
+    "rotate",
+    "reldins",
+    "37.71"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 85,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "AdaMF",
+    "ns": "Unknown",
+    "val": "40.40"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "adamf",
+    "unknown",
+    "40.4"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 86,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "39.45"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "mrr",
+    "-",
+    "reldins",
+    "39.45"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 87,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "MRR",
+    "model": "GC-OTE",
+    "ns": "Unknown",
+    "val": "33.92"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "mrr",
+    "gc-ote",
+    "unknown",
+    "33.92"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 88,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "MMRNS",
+    "val": "38.63"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "rotate",
+    "mmrns",
+    "38.63"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 89,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "38.45"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "mrr",
+    "rotate",
+    "mirans",
+    "38.45"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 90,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "DHNS",
+    "val": "38.72"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-1",
+    "distmult",
+    "dhns",
+    "38.72"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 91,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "28.98"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-1",
+    "rotate",
+    "dhns",
+    "28.98"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 92,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "39.45"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "mrr",
+    "rotate",
+    "reldins",
+    "39.45"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 93,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "MRR",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "35.76"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "mrr",
+    "rotate",
+    "mirans",
+    "35.76"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 94,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "TransE",
+    "ns": "Bern",
+    "val": "49.86"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "transe",
+    "bernoulli-negative-sampling",
+    "49.86"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 95,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "41.56"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "rotate",
+    "dhns",
+    "41.56"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 96,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "RotatE",
+    "ns": "SANS",
+    "val": "50.72"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "rotate",
+    "sans",
+    "50.72"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 97,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "TransAE",
+    "ns": "Unknown",
+    "val": "37.17"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "transae",
+    "unknown",
+    "37.17"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 98,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "37.71"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "mrr",
+    "-",
+    "reldins",
+    "37.71"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 99,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "38.68"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "rotate",
+    "dhns",
+    "38.68"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 100,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "27.14"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "rotate",
+    "reldins",
+    "27.14"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 101,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "38.97"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "hits-3",
+    "rotate",
+    "mirans",
+    "38.97"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 102,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "RelDINS",
+    "val": "27.14"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "-",
+    "reldins",
+    "27.14"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 103,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "DHNS",
+    "val": "46.66"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-10",
+    "-",
+    "dhns",
+    "46.66"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 104,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "DHNS",
+    "val": "41.23"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "-",
+    "dhns",
+    "41.23"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 105,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "TransD",
+    "ns": "Unknown",
+    "val": "33.05"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "transd",
+    "unknown",
+    "33.05"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 106,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "MIRANS",
+    "val": "40.95"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "-",
+    "mirans",
+    "40.95"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 107,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "MIRANS",
+    "val": "35.17"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "-",
+    "mirans",
+    "35.17"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 108,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "IKRL",
+    "ns": "Unknown",
+    "val": "26.82"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "ikrl",
+    "unknown",
+    "26.82"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 109,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "RelDINS",
+    "val": "35.13"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "rotate",
+    "reldins",
+    "35.13"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 110,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@3",
+    "model": "RotatE",
+    "ns": "MIRANS",
+    "val": "40.95"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-3",
+    "rotate",
+    "mirans",
+    "40.95"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 111,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-W",
+    "metric": "MRR",
+    "model": "TransE",
+    "ns": "RelDINS",
+    "val": "36.40"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-w",
+    "mrr",
+    "transe",
+    "reldins",
+    "36.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 112,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "MIRANS",
+    "val": "24.76"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "-",
+    "mirans",
+    "24.76"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 113,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "MKG-Y",
+    "metric": "Hits@1",
+    "model": "RotatE",
+    "ns": "DHNS",
+    "val": "34.70"
+   },
+   "key": [
+    "link-prediction",
+    "mkg-y",
+    "hits-1",
+    "rotate",
+    "dhns",
+    "34.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 114,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "23.03"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "distmult",
+    "unknown",
+    "23.03"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 9528,
+   "output_tokens": 2405,
+   "reasoning_tokens": 1589,
+   "cost_usd": 0.0478685,
+   "latency_s": 27.39,
+   "text": "[\n  {\"id\":1,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":8,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":13,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":17,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MANS without a base model; Table 4 omits MANS.\"},\n  {\"id\":20,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 does not identify DHNS's base model; Table 4 omits Hit@3.\"},\n  {\"id\":21,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":23,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 gives no KBGAN base model; Table 4 lacks RotatE with KBGAN.\"},\n  {\"id\":27,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":32,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":38,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MANS without a base model; Table 4 omits MANS.\"},\n  {\"id\":51,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":56,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 gives no KBGAN base model; Table 4 lacks RotatE with KBGAN.\"},\n  {\"id\":88,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 does not identify MMRNS's base model; Table 4 omits Hit@3.\"},\n  {\"id\":89,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":93,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":95,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 does not identify DHNS's base model; Table 4 omits Hit@3.\"},\n  {\"id\":99,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 does not identify DHNS's base model; Table 4 omits Hit@3.\"},\n  {\"id\":101,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"},\n  {\"id\":109,\"verdict\":\"contradicted\",\"exists\":true,\"why\":\"RotatE with RelDINS scores 27.14 on DB15K Hit@1; 35.13 is for MKG-Y.\"},\n  {\"id\":110,\"verdict\":\"unverifiable\",\"exists\":true,\"why\":\"Table 3 reports MIRANS without a base model; Table 4 omits MIRANS.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 1,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 8,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 13,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 17,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MANS without a base model; Table 4 omits MANS."
+  },
+  {
+   "id": 20,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 does not identify DHNS's base model; Table 4 omits Hit@3."
+  },
+  {
+   "id": 21,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 23,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 gives no KBGAN base model; Table 4 lacks RotatE with KBGAN."
+  },
+  {
+   "id": 27,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 32,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 38,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MANS without a base model; Table 4 omits MANS."
+  },
+  {
+   "id": 51,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 56,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 gives no KBGAN base model; Table 4 lacks RotatE with KBGAN."
+  },
+  {
+   "id": 88,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 does not identify MMRNS's base model; Table 4 omits Hit@3."
+  },
+  {
+   "id": 89,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 93,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 95,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 does not identify DHNS's base model; Table 4 omits Hit@3."
+  },
+  {
+   "id": 99,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 does not identify DHNS's base model; Table 4 omits Hit@3."
+  },
+  {
+   "id": 101,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  },
+  {
+   "id": 109,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "RotatE with RelDINS scores 27.14 on DB15K Hit@1; 35.13 is for MKG-Y."
+  },
+  {
+   "id": 110,
+   "verdict": "unverifiable",
+   "exists": true,
+   "why": "Table 3 reports MIRANS without a base model; Table 4 omits MIRANS."
+  }
+ ]
+}

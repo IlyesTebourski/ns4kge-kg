@@ -1,0 +1,455 @@
+{
+ "article": "A181",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Adding Random Attack",
+    "val": "0.926"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "distmult",
+    "adding-random-attack",
+    "0.926"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "CRIAGE-FT",
+    "val": "0.865"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "conve",
+    "criage-ft",
+    "0.865"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "CRIAGE-Add",
+    "val": "0.897"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "conve",
+    "criage-add",
+    "0.897"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "ConvE",
+    "ns": "Adding Opposite Attack",
+    "val": "38"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "conve",
+    "adding-opposite-attack",
+    "38"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.94"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.94"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.458"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.458"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "37"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "distmult",
+    "unknown",
+    "37"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Adding Random Attack",
+    "val": "91.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-1",
+    "distmult",
+    "adding-random-attack",
+    "91.1"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.938"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "distmult",
+    "unknown",
+    "0.938"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "CRIAGE-Best",
+    "val": "0.849"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "mrr",
+    "conve",
+    "criage-best",
+    "0.849"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Adding Random Attack",
+    "val": "0.474"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "conve",
+    "adding-random-attack",
+    "0.474"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Adding Opposite Attack",
+    "val": "0.469"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "conve",
+    "adding-opposite-attack",
+    "0.469"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.94"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.94"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@1",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "93.1"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-1",
+    "distmult",
+    "unknown",
+    "93.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "ConvE",
+    "ns": "Adding Random Attack",
+    "val": "38.4"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "conve",
+    "adding-random-attack",
+    "38.4"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "MRR",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "0.497"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "mrr",
+    "conve",
+    "unknown",
+    "0.497"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18",
+    "metric": "Hits@1",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "93.3"
+   },
+   "key": [
+    "link-prediction",
+    "wn18",
+    "hits-1",
+    "conve",
+    "unknown",
+    "93.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "YAGO3-10",
+    "metric": "Hits@1",
+    "model": "ConvE",
+    "ns": "Unknown",
+    "val": "41.2"
+   },
+   "key": [
+    "link-prediction",
+    "yago3-10",
+    "hits-1",
+    "conve",
+    "unknown",
+    "41.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 5329,
+   "output_tokens": 200,
+   "reasoning_tokens": 135,
+   "cost_usd": 0.015321,
+   "latency_s": 3.53,
+   "text": "[\n  {\"id\": 12, \"verdict\": \"contradicted\", \"exists\": true, \"why\": \"0.94 is ConvE’s WN18 baseline MRR; YAGO3-10’s All-Test baseline MRR is 0.497.\"}\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 12,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "0.94 is ConvE’s WN18 baseline MRR; YAGO3-10’s All-Test baseline MRR is 0.497."
+  }
+ ]
+}

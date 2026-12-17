@@ -1,0 +1,54 @@
+Only Unlabelled table 3 holds results; Table 2 just defines the scoring functions. Its Hits@10 header says "(%)", so those values get a "%" suffix.
+
+**FB15k-237 MRR** (top 3)
+- RotatE + HNM-SF: 0.3292
+- ComplEx + HNM-SF: 0.3160
+- DistMult + HNM-SF: 0.3085
+
+**FB15k-237 Hits@10** (top 3)
+- RotatE + HNM-SF: 51.75
+- ComplEx + HNM-SF: 50.43
+- TransE + HNM-SF: 50.29
+
+**WN18RR MRR** (top 3)
+- RotatE + Uniform RW-SANS: 0.4796
+- RotatE + HNM-CES: 0.4753
+- RotatE + HNM-SF: 0.4731
+- ComplEx + HNM-SF: 0.4729 (4th, not kept)
+
+**WN18RR Hits@10** (top 3)
+- RotatE + Uniform RW-SANS: 57.12
+- RotatE + Uniform: 56.51
+- RotatE + HNM-CES: 56.37
+
+**Coverage check**
+- KGE models TransE, RotatE, ComplEx and DistMult all already have a kept score.
+- NS methods HNM-SF, HNM-CES, Uniform RW-SANS and Uniform already have a kept score.
+- The NS methods below have no kept score and each gets one extra row:
+
+- **KBGAN**: best placement is FB15k-237 MRR, TransE, 0.2926. Its other values are ranked lower.
+- **NSCaching**: possible values are FB15k-237 MRR ComplEx 0.3021, WN18RR MRR ComplEx 0.4463 and WN18RR Hits@10 50.89.
+  - For FB15k-237 MRR, the scores above 0.3021 are 0.3292, 0.3160, 0.3085, 0.3032 (TransE HNM-CES) and 0.3003. That puts 0.3021 at rank 6.
+  - For WN18RR MRR, the scores above 0.4463 are 0.4796, 0.4769, 0.4753, 0.4731, 0.4729, 0.4711 and 0.4543. That puts 0.4463 lower than rank 6.
+  - The FB15k-237 MRR value is therefore chosen.
+- **Uniform SANS**: possible values are WN18RR MRR RotatE 0.4769 and WN18RR Hits@10 RotatE 55.76.
+  - For WN18RR MRR, only 0.4796 is higher, so 0.4769 is rank 2. Rank 2 cannot be beaten, so this value is chosen.
+
+```json
+{"Configurations":[
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"RotatE","NSMethod":"HNM-SF","EvaluationSetting":null,"result":"0.3292"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"HNM-SF","EvaluationSetting":null,"result":"0.3160"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"DistMult","NSMethod":"HNM-SF","EvaluationSetting":null,"result":"0.3085"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"HNM-SF","EvaluationSetting":null,"result":"51.75%"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"HNM-SF","EvaluationSetting":null,"result":"50.43%"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"HNM-SF","EvaluationSetting":null,"result":"50.29%"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Uniform RW-SANS","EvaluationSetting":null,"result":"0.4796"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Uniform SANS","EvaluationSetting":null,"result":"0.4769"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"HNM-CES","EvaluationSetting":null,"result":"0.4753"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Uniform RW-SANS","EvaluationSetting":null,"result":"57.12%"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Uniform","EvaluationSetting":null,"result":"56.51%"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"HNM-CES","EvaluationSetting":null,"result":"56.37%"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"NSCaching","EvaluationSetting":null,"result":"0.3021"},
+{"sourceTable":"Unlabelled table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"TransE","NSMethod":"KBGAN","EvaluationSetting":null,"result":"0.2926"}
+]}
+```

@@ -1,0 +1,60 @@
+{
+  "proposedNSMethods": [
+    "in-batch negatives",
+    "pre-batch negatives",
+    "self-negatives"
+  ],
+  "proposedKGEModels": [
+    "SimKGC"
+  ],
+  "mentionedNSMethods": [
+    "self-adversarial negative sampling"
+  ],
+  "mentionedKGEModels": [
+    "TransE",
+    "RotatE",
+    "TransH",
+    "TuckER",
+    "KG-BERT",
+    "DKRL",
+    "StAR",
+    "BLP",
+    "GraIL",
+    "BERTRL",
+    "ConvE",
+    "KEPLER"
+  ],
+  "trainingSettings": {
+    "learningRate": [
+      "10^{-5}",
+      "3 \times 10^{-5}",
+      "5 \times 10^{-5}"
+    ],
+    "epochs": [
+      "50",
+      "10",
+      "1"
+    ],
+    "batchSize": [
+      "1024"
+    ],
+    "embeddingDimension": [],
+    "nsRatio": [],
+    "optimizers": [
+      "AdamW"
+    ],
+    "lossFunctions": [
+      "InfoNCE loss",
+      "margin-τ loss"
+    ],
+    "hardware": [
+      "V100 GPUs"
+    ]
+  },
+  "codeRepositories": [
+    {
+      "url": "https://github.com/intfloat/SimKGC",
+      "context": "Our code is available at https://github.com/intfloat/SimKGC."
+    }
+  ]
+}

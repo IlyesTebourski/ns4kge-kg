@@ -1,0 +1,223 @@
+{
+ "article": "A184",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15K-Wiki",
+    "metric": "Accuracy",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.761"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-wiki",
+    "accuracy",
+    "distmult",
+    "unknown",
+    "0.761"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15K-Wiki",
+    "metric": "Accuracy",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.871"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-wiki",
+    "accuracy",
+    "distmult",
+    "unknown",
+    "0.871"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "Unknown",
+    "val": "0.740"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "accuracy",
+    "transh",
+    "unknown",
+    "0.74"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15K-Wiki",
+    "metric": "Accuracy",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.908"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-wiki",
+    "accuracy",
+    "complex",
+    "unknown",
+    "0.908"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Accuracy",
+    "model": "TransE",
+    "ns": "Unknown",
+    "val": "0.739"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "accuracy",
+    "transe",
+    "unknown",
+    "0.739"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15K-Wiki",
+    "metric": "Accuracy",
+    "model": "TransH",
+    "ns": "Unknown",
+    "val": "0.858"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k-wiki",
+    "accuracy",
+    "transh",
+    "unknown",
+    "0.858"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Accuracy",
+    "model": "DistMult",
+    "ns": "Unknown",
+    "val": "0.761"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "accuracy",
+    "distmult",
+    "unknown",
+    "0.761"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "WN18RR",
+    "metric": "Accuracy",
+    "model": "ComplEx",
+    "ns": "Unknown",
+    "val": "0.781"
+   },
+   "key": [
+    "link-prediction",
+    "wn18rr",
+    "accuracy",
+    "complex",
+    "unknown",
+    "0.781"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 3509,
+   "output_tokens": 60,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.009371,
+   "latency_s": 1.54,
+   "text": "[\n  {\n    \"id\": 0,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"DistMult's 0.761 accuracy is for WN18RR, not FB15K-Wiki.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 0,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "DistMult's 0.761 accuracy is for WN18RR, not FB15K-Wiki."
+  }
+ ]
+}

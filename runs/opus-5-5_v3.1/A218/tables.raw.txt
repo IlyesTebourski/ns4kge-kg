@@ -1,0 +1,75 @@
+Table 3 and Table 5 are the results tables. Table 3 has no NS method, so every row gets NSMethod "Unknown". HAKE is mapped to "Hierarchy-Aware Knowledge Graph Embedding".
+
+**Step 2 – top 3 per dataset/metric (Table 3)**
+
+| Dataset | Metric | 1st | 2nd | 3rd |
+|---|---|---|---|---|
+| WN18RR | MRR | HAKE .497 | RotatE .476 | ModE .472 |
+| WN18RR | H@1 | HAKE .452 | RotatE .428 | ModE .427 |
+| WN18RR | H@3 | HAKE .516 | RotatE .492 | ModE .486 |
+| WN18RR | H@10 | HAKE .582 | RotatE .571 | ModE .564 |
+| FB15k-237 | MRR | HAKE .346 | ModE .341 | RotatE .338 |
+| FB15k-237 | H@1 | HAKE .250 | ModE .244 | RotatE .241 |
+| FB15k-237 | H@3 | HAKE .381 | ModE .380 | RotatE .375 |
+| FB15k-237 | H@10 | HAKE .542 | ModE .534 | RotatE .533 |
+| YAGO3-10 | MRR | HAKE .545 | ModE .510 | RotatE .495 |
+| YAGO3-10 | H@1 | HAKE .462 | ModE .421 | RotatE .402 |
+| YAGO3-10 | H@3 | HAKE .596 | ModE .562 | RotatE .550 |
+| YAGO3-10 | H@10 | HAKE .694 | RotatE .670 | ModE .660 |
+
+**Table 5 – FB15k, Hits@10:** HAKE .884, WHE+STC .734, RHE+STC .731.
+
+**Step 3 – one extra score for models with nothing kept**
+- **TransE:** its best ranks are 4th on WN18RR MRR, 4th on FB15k-237 MRR and 4th on WN18RR H@10. The first in table order is WN18RR MRR .226.
+- **DistMult:** best rank is 5th, on WN18RR H@1 (.39), WN18RR H@3 (.44), FB15k-237 H@3 and others. WN18RR MRR (.43) is 6th, so the first 5th place in table order is WN18RR H@1 .39.
+- **ConvE:** best rank is 4th. WN18RR MRR (.43) ties with DistMult at 5th, so it is not 4th. WN18RR H@1 is not 4th either: ComplEx .41 is 4th and ConvE .40 is 5th. WN18RR H@10 .52 is 5th behind TransE .501? No — ConvE .52 ranks above TransE .501, making ConvE 4th there. Earlier in table order, FB15k-237 MRR .325 is 4th and comes before H@10, but WN18RR columns are earlier. So the first 4th place in table order is WN18RR H@10 .52.
+- **ComplEx:** WN18RR MRR .44 is 4th, which is the first in table order.
+- **RHE and WHE:** each needs one score. They rank 5th (RHE .694) and 4th (WHE .696) on FB15k Hits@10.
+
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".497"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".476"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".472"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".452"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".428"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".427"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".516"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".492"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".486"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".582"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".571"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".564"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".346"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".341"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".338"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".250"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".244"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".241"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".381"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".380"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".375"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".542"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".534"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".533"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".545"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".510"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".495"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@1","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".462"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@1","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".421"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".402"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@3","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".596"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@3","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".562"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".550"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".694"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Unknown","EvaluationSetting":null,"result":".670"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"YAGO3-10","Metric":"Hits@10","KGEModel":"ModE","NSMethod":"Unknown","EvaluationSetting":null,"result":".660"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"Hierarchy-Aware Knowledge Graph Embedding","NSMethod":"Unknown","EvaluationSetting":null,"result":".884"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"WHE+STC","NSMethod":"Unknown","EvaluationSetting":null,"result":".734"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RHE+STC","NSMethod":"Unknown","EvaluationSetting":null,"result":".731"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"WHE","NSMethod":"Unknown","EvaluationSetting":null,"result":".696"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RHE","NSMethod":"Unknown","EvaluationSetting":null,"result":".694"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":".226"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":".39"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":".52"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":".44"}
+]}

@@ -1,0 +1,43 @@
+Tables 5 and 9 are the main results tables. Tables 6, 7 and 8 break scores down by relation category, prediction direction or individual relation, so they are skipped; Tables 1, 2 and 4 are not results tables.
+
+**Table 5, filtered values only**
+
+- FB15K, MR (lower is better): TransHR 67, TransR 78, CTransR 82.
+- FB15K, Hits@10: TransHR 70.0, CTransR 66.3, TransR 65.5.
+- FB38K, MR: TransHR 183, CTransR 186, TransR 189.
+- FB38K, Hits@10: CTransR 76.7, TransHR 76.5, TransR 73.7.
+
+**Table 9, Triple Classification, Accuracy**
+
+- FB38K: TransHR 81.8, TransE 80.6, TransR 80.2.
+
+**Extra rows for models with no kept score**
+
+- TransE already has a kept score (Triple Classification).
+- TransH has none. Its closest-to-top placements are:
+  - FB15K MR: 84 is 4th (67, 78, 82, 84).
+  - FB15K Hits@10: 58.5 is 4th.
+  - FB38K MR: 190 is 4th (183, 186, 189, 190).
+  - Triple Classification: 78.6 is 5th.
+- The tie between the 4th places is resolved by table order, so FB15K MR (84) is the one extra TransH row.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransHR","NSMethod":"Unknown","EvaluationSetting":null,"result":"67"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"78"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"CTransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"82"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15K","Metric":"MR","KGEModel":"TransH","NSMethod":"Unknown","EvaluationSetting":null,"result":"84"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"TransHR","NSMethod":"Unknown","EvaluationSetting":null,"result":"70.0%"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"CTransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"66.3%"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB15K","Metric":"Hits@10","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"65.5%"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB38K","Metric":"MR","KGEModel":"TransHR","NSMethod":"Unknown","EvaluationSetting":null,"result":"183"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB38K","Metric":"MR","KGEModel":"CTransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"186"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB38K","Metric":"MR","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"189"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB38K","Metric":"Hits@10","KGEModel":"CTransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"76.7%"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB38K","Metric":"Hits@10","KGEModel":"TransHR","NSMethod":"Unknown","EvaluationSetting":null,"result":"76.5%"},
+{"sourceTable":"Table 5","Task":"Link Prediction","Dataset":"FB38K","Metric":"Hits@10","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"73.7%"},
+{"sourceTable":"Table 9","Task":"Triple Classification","Dataset":"FB38K","Metric":"Accuracy","KGEModel":"TransHR","NSMethod":"Unknown","EvaluationSetting":null,"result":"81.8%"},
+{"sourceTable":"Table 9","Task":"Triple Classification","Dataset":"FB38K","Metric":"Accuracy","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"80.6%"},
+{"sourceTable":"Table 9","Task":"Triple Classification","Dataset":"FB38K","Metric":"Accuracy","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"80.2%"}
+]}
+```

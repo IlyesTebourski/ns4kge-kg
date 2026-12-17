@@ -1,0 +1,1579 @@
+{
+ "article": "A247",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "F1",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "96.7"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "f1",
+    "-",
+    "adaptive-negative-sampling",
+    "96.7"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "SANS",
+    "val": "0.387"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "sans",
+    "0.387"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Accuracy",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "88.0"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "accuracy",
+    "-",
+    "adaptive-negative-sampling",
+    "88"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "0.307"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "-",
+    "mans-t",
+    "0.307"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.351"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "-",
+    "mans-h",
+    "0.351"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.493"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "-",
+    "mans-h",
+    "0.493"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Precision",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "95.9"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "precision",
+    "-",
+    "mans-h",
+    "95.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.749"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "-",
+    "adaptive-negative-sampling",
+    "0.749"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Precision",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "96.1"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "precision",
+    "-",
+    "adaptive-negative-sampling",
+    "96.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.420"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "adaptive-negative-sampling",
+    "0.42"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "96.5"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "-",
+    "mans-h",
+    "96.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 11,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "F1",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "88.1"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "f1",
+    "-",
+    "adaptive-negative-sampling",
+    "88.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 12,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "F1",
+    "model": "Unknown",
+    "ns": "Visual Negative Sampling",
+    "val": "96.5"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "f1",
+    "-",
+    "mans-v",
+    "96.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 13,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "0.546"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "mans-t",
+    "0.546"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 14,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Precision",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "87.3"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "precision",
+    "-",
+    "mans-h",
+    "87.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 15,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "0.485"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "-",
+    "mans-t",
+    "0.485"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 16,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "Normal Negative Sampling",
+    "val": "0.604"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-3",
+    "-",
+    "normal-negative-sampling",
+    "0.604"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 17,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.541"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "mans-h",
+    "0.541"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 18,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MR",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "553"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mr",
+    "-",
+    "mans-h",
+    "553"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 19,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.204"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "-",
+    "adaptive-negative-sampling",
+    "0.204"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 20,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "SANS",
+    "val": "0.394"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "-",
+    "sans",
+    "0.394"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 21,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "EANS",
+    "val": "0.327"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "-",
+    "eans",
+    "0.327"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1"
+   ]
+  },
+  {
+   "id": 22,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "F1",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "87.3"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "f1",
+    "-",
+    "mans-t",
+    "87.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 23,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Accuracy",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "87.9"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "accuracy",
+    "-",
+    "mans-h",
+    "87.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 24,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.606"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-3",
+    "-",
+    "mans-h",
+    "0.606"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 25,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Precision",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "88.1"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "precision",
+    "-",
+    "mans-t",
+    "88.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 26,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.353"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "-",
+    "adaptive-negative-sampling",
+    "0.353"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 27,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MR",
+    "model": "Unknown",
+    "ns": "Visual Negative Sampling",
+    "val": "506"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mr",
+    "-",
+    "mans-v",
+    "506"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 28,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.756"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "-",
+    "mans-h",
+    "0.756"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 29,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Precision",
+    "model": "Unknown",
+    "ns": "Visual Negative Sampling",
+    "val": "95.8"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "precision",
+    "-",
+    "mans-v",
+    "95.8"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 30,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Recall",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "86.4"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "recall",
+    "-",
+    "mans-t",
+    "86.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 31,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "0.333"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-1",
+    "-",
+    "mans-t",
+    "0.333"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 32,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Recall",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "88.9"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "recall",
+    "-",
+    "mans-h",
+    "88.9"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 33,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "92"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "-",
+    "mans-h",
+    "92"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 34,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Normal NS",
+    "val": "0.542"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "normal-ns",
+    "0.542"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 35,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Precision",
+    "model": "Unknown",
+    "ns": "Normal Negative Sampling",
+    "val": "88.1"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "precision",
+    "-",
+    "normal-negative-sampling",
+    "88.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 36,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MR",
+    "model": "Unknown",
+    "ns": "No-Samp",
+    "val": "456"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mr",
+    "-",
+    "no-samp",
+    "456"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 37,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Recall",
+    "model": "Unknown",
+    "ns": "Visual Negative Sampling",
+    "val": "97.2"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "recall",
+    "-",
+    "mans-v",
+    "97.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 38,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.601"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-3",
+    "-",
+    "adaptive-negative-sampling",
+    "0.601"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 39,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "Unknown",
+    "ns": "CAKE",
+    "val": "68"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "-",
+    "cake",
+    "68"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 40,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.550"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "adaptive-negative-sampling",
+    "0.55"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 41,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Recall",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "89.2"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "recall",
+    "-",
+    "adaptive-negative-sampling",
+    "89.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 42,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "Unknown",
+    "ns": "Visual Negative Sampling",
+    "val": "96.5"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "-",
+    "mans-v",
+    "96.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 43,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "F1",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "88.1"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "f1",
+    "-",
+    "mans-h",
+    "88.1"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 44,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.204"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "-",
+    "mans-h",
+    "0.204"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 45,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "0.485"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "-",
+    "mans-t",
+    "0.485"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 46,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MR",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "549"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mr",
+    "-",
+    "adaptive-negative-sampling",
+    "549"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 47,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.332"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "-",
+    "adaptive-negative-sampling",
+    "0.332"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 48,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@1",
+    "model": "Unknown",
+    "ns": "NSCaching",
+    "val": "0.192"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-1",
+    "-",
+    "nscaching",
+    "0.192"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 49,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MR",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "88"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mr",
+    "-",
+    "adaptive-negative-sampling",
+    "88"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 50,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Recall",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "97.3"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "recall",
+    "-",
+    "mans-h",
+    "97.3"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 51,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "Normal NS",
+    "val": "0.604"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-3",
+    "-",
+    "normal-ns",
+    "0.604"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 52,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Normal NS",
+    "val": "0.755"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "-",
+    "normal-ns",
+    "0.755"
+   ],
+   "canary": false,
+   "runs": [
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 53,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.329"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "mrr",
+    "-",
+    "mans-h",
+    "0.329"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 54,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Recall",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "97.2"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "recall",
+    "-",
+    "adaptive-negative-sampling",
+    "97.2"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 55,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Normal Negative Sampling",
+    "val": "0.755"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "hits-10",
+    "-",
+    "normal-negative-sampling",
+    "0.755"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 56,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "0.411"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "mans-t",
+    "0.411"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 57,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "EANS",
+    "val": "0.483"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "-",
+    "eans",
+    "0.483"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 58,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "F1",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "96.5"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "f1",
+    "-",
+    "mans-h",
+    "96.5"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 59,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "FB15k",
+    "metric": "MRR",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "0.499"
+   },
+   "key": [
+    "link-prediction",
+    "fb15k",
+    "mrr",
+    "-",
+    "adaptive-negative-sampling",
+    "0.499"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 60,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "DB15K",
+    "metric": "Accuracy",
+    "model": "Unknown",
+    "ns": "Two-Stage Negative Sampling",
+    "val": "87.4"
+   },
+   "key": [
+    "triple-classification",
+    "db15k",
+    "accuracy",
+    "-",
+    "mans-t",
+    "87.4"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 61,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@3",
+    "model": "Unknown",
+    "ns": "Hybrid Negative Sampling",
+    "val": "0.414"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-3",
+    "-",
+    "mans-h",
+    "0.414"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  },
+  {
+   "id": 62,
+   "show": {
+    "task": "Link Prediction",
+    "dataset": "DB15K",
+    "metric": "Hits@10",
+    "model": "Unknown",
+    "ns": "Normal Negative Sampling",
+    "val": "0.542"
+   },
+   "key": [
+    "link-prediction",
+    "db15k",
+    "hits-10",
+    "-",
+    "normal-negative-sampling",
+    "0.542"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1"
+   ]
+  },
+  {
+   "id": 63,
+   "show": {
+    "task": "Triple Classification",
+    "dataset": "FB15k",
+    "metric": "Accuracy",
+    "model": "Unknown",
+    "ns": "Adaptive Negative Sampling",
+    "val": "96.6"
+   },
+   "key": [
+    "triple-classification",
+    "fb15k",
+    "accuracy",
+    "-",
+    "adaptive-negative-sampling",
+    "96.6"
+   ],
+   "canary": false,
+   "runs": [
+    "deepseek-v4-pro-0813_v3.1",
+    "gemma-4-31b_v3.1",
+    "opus-5-5_v3.1"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 4773,
+   "output_tokens": 533,
+   "reasoning_tokens": 466,
+   "cost_usd": 0.017261,
+   "latency_s": 7.14,
+   "text": "[\n  {\n    \"id\": 45,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"MANS-T MRR is 0.307 on DB15K; 0.485 is its FB15K MRR.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 45,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "MANS-T MRR is 0.307 on DB15K; 0.485 is its FB15K MRR."
+  }
+ ]
+}

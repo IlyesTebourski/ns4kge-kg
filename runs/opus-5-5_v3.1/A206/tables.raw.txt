@@ -1,0 +1,64 @@
+Table 3 (link prediction, filtered results only):
+
+WN18 MR (lower is better): TransE 251, TransH unif 303, Unstructured 304, TransH bern 388. Top 3 are TransE, TransH unif and Unstructured.
+
+WN18 Hits@10: TransE 89.2, TransH unif 86.7, TransH bern 82.3, LFM 81.6. Top 3 are TransE, TransH unif and TransH bern.
+
+FB15k MR: TransH unif 84, TransH bern 87, TransE 125.
+
+FB15k Hits@10: TransH bern 64.4, TransH unif 58.5, TransE 47.1.
+
+Table 6 (triple classification, accuracy):
+
+WN11: TransH bern 78.80, TransH unif 77.68, TransE bern 75.87.
+
+FB13: NTN 87.1, Single Layer 85.3, Bilinear 84.3.
+
+FB15k: TransH bern 87.7, TransE bern 87.3, TransH unif 80.2.
+
+Table 4 is skipped because it breaks scores down by relation category, and Table 2 is dataset statistics.
+
+**Models with no score kept yet**
+
+- RESCAL: best ranking is WN18 Hits@10 52.8 (rank 8) or FB15k Hits@10 44.1 (rank 5). Compare FB15k MR 683, which ranks 9th. Best is FB15k Hits@10 at rank 5.
+- SE: FB15k MR 162 ranks 5th (84, 87, 125, 154, 162). FB15k Hits@10 39.8 ranks after 64.4, 58.5, 47.1, 44.1, 41.3, 40.8, so 7th. WN18 Hits@10 80.5 ranks 5th, after LFM 81.6. WN18 MR 985 ranks low. Tied at rank 5; first in table order is the WN18 Hits@10 column, so take that.
+- SME (Linear): FB15k MR 154 ranks 4th. Pick that.
+- SME (Bilinear): FB15k MR 158 ranks 5th once SE is counted. FB15k Hits@10 41.3 ranks 5th (64.4, 58.5, 47.1, 44.1, 41.3). WN18 MR 509 ranks 6th. Tied at rank 5; the table order puts the MR column before Hits@10, so take FB15k MR 158.
+- LFM: WN18 Hits@10 81.6 ranks 4th. Pick that.
+- Distant Model: FB13 75.2 ranks after 87.1, 85.3, 84.3, 83.3, 81.5, 76.5, so 7th. WN11 53.0 ranks last. Pick FB13.
+- Hadamard Model: WN11 70.0 ranks after 78.8, 77.68, 75.87, 75.85, 73.8, 70.4, so 7th. FB13 63.7 ranks last. Pick WN11.
+
+The NS methods unif and bern both already have kept scores.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"251"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"TransH","NSMethod":"unif","EvaluationSetting":null,"result":"303"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"Unstructured","NSMethod":"Unknown","EvaluationSetting":null,"result":"304"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"89.2"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"TransH","NSMethod":"unif","EvaluationSetting":null,"result":"86.7"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"TransH","NSMethod":"bern","EvaluationSetting":null,"result":"82.3"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"TransH","NSMethod":"unif","EvaluationSetting":null,"result":"84"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"TransH","NSMethod":"bern","EvaluationSetting":null,"result":"87"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"125"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransH","NSMethod":"bern","EvaluationSetting":null,"result":"64.4"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransH","NSMethod":"unif","EvaluationSetting":null,"result":"58.5"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"47.1"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"TransH","NSMethod":"bern","EvaluationSetting":null,"result":"78.80%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"TransH","NSMethod":"unif","EvaluationSetting":null,"result":"77.68%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"TransE","NSMethod":"bern","EvaluationSetting":null,"result":"75.87%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"NTN","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.1%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"Single Layer Model","NSMethod":"Unknown","EvaluationSetting":null,"result":"85.3%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"Bilinear Model","NSMethod":"Unknown","EvaluationSetting":null,"result":"84.3%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB15k","Metric":"Accuracy","KGEModel":"TransH","NSMethod":"bern","EvaluationSetting":null,"result":"87.7%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB15k","Metric":"Accuracy","KGEModel":"TransE","NSMethod":"bern","EvaluationSetting":null,"result":"87.3%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB15k","Metric":"Accuracy","KGEModel":"TransH","NSMethod":"unif","EvaluationSetting":null,"result":"80.2%"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"RESCAL","NSMethod":"Unknown","EvaluationSetting":null,"result":"44.1"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"SE","NSMethod":"Unknown","EvaluationSetting":null,"result":"80.5"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"SME (Linear)","NSMethod":"Unknown","EvaluationSetting":null,"result":"154"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k","Metric":"MR","KGEModel":"SME (Bilinear)","NSMethod":"Unknown","EvaluationSetting":null,"result":"158"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"LFM","NSMethod":"Unknown","EvaluationSetting":null,"result":"81.6"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB13","Metric":"Accuracy","KGEModel":"Distant Model","NSMethod":"Unknown","EvaluationSetting":null,"result":"75.2%"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN11","Metric":"Accuracy","KGEModel":"Hadamard Model","NSMethod":"Unknown","EvaluationSetting":null,"result":"70.0%"}
+]}
+```

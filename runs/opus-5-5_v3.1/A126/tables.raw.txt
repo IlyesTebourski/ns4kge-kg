@@ -1,0 +1,51 @@
+Only Table 4 holds results; Table 1 lists scoring functions. Dataset is WN18, task is Link Prediction, and NSMethod is "Unknown" for every row because no NS method appears in the table. The three MöbiusE variants are kept as separate models named as written.
+
+**MRR** (top 3, with ties at the 3rd value):
+- TorusE, MöbiusE(2,1) and MöbiusE(3,1) all score 0.947 and tie for first. That fills the top 3.
+- MöbiusE(3,2) at 0.944 is 4th and is dropped.
+
+**MR** (lowest is best):
+- MöbiusE(3,2) 425.51, MöbiusE(3,1) 531.80, MöbiusE(2,1) 539.80.
+
+**Hits@10**:
+- TorusE and all three MöbiusE variants tie at 0.954, so all four are kept.
+
+**Hits@3**:
+- TorusE, MöbiusE(2,1) and MöbiusE(3,1) score 0.950, filling the top 3.
+- MöbiusE(3,2) at 0.949 is dropped.
+
+**Hits@1**:
+- MöbiusE(2,1) 0.944, then TorusE and MöbiusE(3,1) tied at 0.943.
+
+**Extra rows for models with nothing kept (step 3):**
+- **TransE:** its best ranks are 0.414 MRR (8th), 0.688 Hits@10 (9th), 0.534 Hits@3 (8th) and 0.247 Hits@1 (8th). MRR comes first in table order, so 0.414 MRR is kept.
+- **TransR:** its ranks are MRR 9th, Hits@10 9th of 9, Hits@3 9th and Hits@1 9th. With no MR entry, it is last everywhere, so the first in table order, 0.218 MRR, is kept.
+- **RESCAL:** MRR 0.890 ranks 7th, Hits@10 0.928 ranks 8th, Hits@3 0.904 ranks 7th and Hits@1 0.842 ranks 7th. The first tie in table order is MRR, so 0.890 is kept.
+- **DistMult:** MR 655 ranks 5th of 5, MRR 0.797 ranks 8th and Hits@10 0.946 ranks 7th. Its best is MR rank 5, so 655 is kept.
+- **ComplEx:** MRR 0.941 ranks 5th, Hits@10 0.947 ranks 5th, Hits@3 0.945 ranks 5th and Hits@1 0.936 ranks 5th. MRR comes first in table order, so 0.941 is kept.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"TorusE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.947"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"MöbiusE(2,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.947"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"MöbiusE(3,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.947"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"MöbiusE(3,2)","NSMethod":"Unknown","EvaluationSetting":null,"result":"425.51"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"MöbiusE(3,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"531.80"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"MöbiusE(2,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"539.80"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"TorusE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.954"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"MöbiusE(2,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.954"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"MöbiusE(3,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.954"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"MöbiusE(3,2)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.954"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"TorusE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.950"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"MöbiusE(2,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.950"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@3","KGEModel":"MöbiusE(3,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.950"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"MöbiusE(2,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.944"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"TorusE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.943"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@1","KGEModel":"MöbiusE(3,1)","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.943"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MR","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"655"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.941"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"RESCAL","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.890"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.414"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"TransR","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.218"}
+]}
+```

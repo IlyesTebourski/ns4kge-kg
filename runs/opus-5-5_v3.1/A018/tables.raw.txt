@@ -1,0 +1,61 @@
+Results tables: Table 2 (link prediction), Table 4 (path-based link prediction), Table 6 (triple classification accuracy). Tables 3 and 5 are qualitative examples and are skipped.
+
+**Naming**
+- "Proposed KCGANs (G)" → KGEModel "Knowledge Completion GAN", NSMethod "Unknown".
+- KBGAN is listed as an NS method, so it becomes NSMethod "KBGAN" with KGEModel "Unknown".
+- "Path-KCGAN [2 hop]" and "Path-KCGAN [3 hop]" are distinct rows. Resolving them to "path-KCGAN" would make them identical, so they keep their table names.
+- "PathG-RNN" resolves to "PathG-RNNs" and "PTransE" stays as written, both keeping their hop labels.
+- Table 2 and Table 4 HIT@10 values are percentages per the caption, so "%" is appended. Table 4 has no caption stating percent, so its values stay as written.
+
+**Link prediction, top 3 per dataset/metric (Tables 2 and 4 together)**
+- WN18 MRR: Path-KCGAN 3hop 0.60, 2hop 0.58, PTransE 3hop 0.54.
+- WN18 HIT@10: Path-KCGAN 3hop 87.7, 2hop 85.4, PTransE 3hop 80.5.
+- FB15k MRR: Path-KCGAN 3hop 0.67, 2hop 0.63, PTransE 3hop 0.58.
+- FB15k HIT@10: Path-KCGAN 3hop 91.3, 2hop 87.1, PTransE 3hop 84.6.
+
+**Triple classification (Table 6), top 3**
+- WN18: KCGANs (discriminator) 89.5, ConvKB 87.6, TransG 87.4.
+- FB15k: KCGANs 94.5, ConvKB 88.8, TransG 87.3.
+
+The proposed discriminator row is also "Knowledge Completion GAN". It is a different task from Table 2, so the configurations stay distinct.
+
+**Extra rows for models/methods with nothing kept**
+- KBGAN: best rank is WN18 HIT@10 48.1 (5th of 6 in Table 2), versus MRR rank 4 among Table 2's four rows. Over all tables, WN18 MRR has 10 entries and KBGAN 0.213 is last. WN18 HIT@10 has 10 entries with KBGAN 48.1 ahead of ConvE 48.0, ranking 9th. FB15k values are last. So the pick is WN18 HIT@10 48.1%.
+- Knowledge Completion GAN (G): it already has kept scores in Table 6 under the same name, so no extra row.
+- ConvE: best is WN18 MRR 0.46, which ranks 4th behind 0.60, 0.58 and 0.54. Pick it.
+- PathG-RNNs [3 hop]: candidates are WN18 MRR 0.43 (rank 6), WN18 HIT@10 75.0 (rank 7), FB15k MRR 0.48 (rank 7). Pick WN18 MRR 0.43.
+- PathG-RNNs [2 hop]: WN18 MRR 0.41, rank 8; FB15k MRR 0.47 has 0.472 above it, rank 8. Tied, so the first in table order is WN18 MRR 0.41.
+- PTransE [2 hop]: WN18 MRR 0.49, rank 4.
+- TransE: Table 6 WN18 70.9 vs NTN 70.6, so rank 5. FB15k 79.6 is last. Pick WN18 70.9.
+- NTN: FB15k 87.2 is rank 5 of 5; WN18 70.6 is also rank 5. Tied, so the first in table order is WN18 70.6.
+- ConvKB is already kept.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"Path-KCGAN[3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.60"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"Path-KCGAN[2 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.58"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"PTransE [3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.54"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"Path-KCGAN[3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.7"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"Path-KCGAN[2 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"85.4"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"PTransE [3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"80.5"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"Path-KCGAN[3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.67"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"Path-KCGAN[2 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.63"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"MRR","KGEModel":"PTransE [3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.58"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"Path-KCGAN[3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"91.3"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"Path-KCGAN[2 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.1"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"FB15k","Metric":"Hits@10","KGEModel":"PTransE [3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"84.6"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN18","Metric":"Accuracy","KGEModel":"Knowledge Completion GAN","NSMethod":"Unknown","EvaluationSetting":null,"result":"89.5"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN18","Metric":"Accuracy","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.6"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN18","Metric":"Accuracy","KGEModel":"TransG","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.4"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB15k","Metric":"Accuracy","KGEModel":"Knowledge Completion GAN","NSMethod":"Unknown","EvaluationSetting":null,"result":"94.5"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB15k","Metric":"Accuracy","KGEModel":"ConvKB","NSMethod":"Unknown","EvaluationSetting":null,"result":"88.8"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"FB15k","Metric":"Accuracy","KGEModel":"TransG","NSMethod":"Unknown","EvaluationSetting":null,"result":"87.3"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"Hits@10","KGEModel":"Unknown","NSMethod":"KBGAN","EvaluationSetting":null,"result":"48.1%"},
+{"sourceTable":"Table 2","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.46"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"PathG-RNNs [3 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.43"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"PathG-RNNs [2 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.41"},
+{"sourceTable":"Table 4","Task":"Link Prediction","Dataset":"WN18","Metric":"MRR","KGEModel":"PTransE [2 hop]","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.49"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN18","Metric":"Accuracy","KGEModel":"TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"70.9"},
+{"sourceTable":"Table 6","Task":"Triple Classification","Dataset":"WN18","Metric":"Accuracy","KGEModel":"NTN","NSMethod":"Unknown","EvaluationSetting":null,"result":"70.6"}
+]}
+```

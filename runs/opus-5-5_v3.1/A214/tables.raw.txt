@@ -1,0 +1,49 @@
+Only Table 3 is a main results table. Table 1 lists scoring functions, Table 4 is a kernel-size analysis and Table 5 is an indegree breakdown, so all three are skipped.
+
+SACN is resolved to its full name from the context, "Structure-Aware Convolutional Network". The row "SACN using FB15k-237-Attr" is kept as a separate model, written as given in the table, because resolving it to the same name would make two different rows identical. No NS method is stated anywhere, so every row uses "Unknown".
+
+**FB15k-237 (best three per metric)**
+- Hits@10: SACN-Attr 0.55, SACN 0.54, Conv-TransE 0.51.
+- Hits@3: SACN-Attr 0.40, SACN 0.39, Conv-TransE 0.37.
+- Hits@1: SACN-Attr 0.27, SACN 0.26, then a tie at 0.24 between ConvE and Conv-TransE, so both are kept.
+- MRR: SACN-Attr 0.36, SACN 0.35, Conv-TransE 0.33.
+
+**WN18RR (best three per metric)**
+- Hits@10: SACN 0.54, Conv-TransE 0.52, ComplEx 0.51.
+- Hits@3: SACN 0.48, Conv-TransE 0.47, ComplEx 0.46.
+- Hits@1: SACN and Conv-TransE tied at 0.43, then ComplEx 0.41.
+- MRR: SACN 0.47, then ConvE and Conv-TransE tied at 0.46, so both are kept.
+
+**Extra rows for models with no score kept**
+- DistMult: its best rank is 4th on WN18RR MRR (0.43) and on WN18RR Hits@3 (0.44). Table order puts Hits@3 earlier, so that score is used.
+- R-GCN: its best rank is about 5th, on FB15k-237 MRR at 0.25 (tied with ComplEx). On Hits@10 it ties at 0.42 for 6th, and on Hits@3 it is 6th or 7th. FB15k-237 MRR 0.25 is used.
+
+{"Configurations":[
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"SACN using FB15k-237-Attr","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.55"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.54"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.51"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"SACN using FB15k-237-Attr","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.40"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.39"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.37"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"SACN using FB15k-237-Attr","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.27"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.26"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.24"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.24"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"SACN using FB15k-237-Attr","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.36"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.35"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.33"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.54"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.52"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.51"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.48"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.47"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.46"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.43"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.43"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ComplEx","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.41"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"Structure-Aware Convolutional Network","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.47"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ConvE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.46"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"Conv-TransE","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.46"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"DistMult","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.44"},
+{"sourceTable":"Table 3","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"R-GCN","NSMethod":"Unknown","EvaluationSetting":null,"result":"0.25"}
+]}

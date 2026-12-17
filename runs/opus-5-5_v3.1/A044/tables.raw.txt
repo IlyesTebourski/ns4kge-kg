@@ -1,0 +1,69 @@
+Names resolved from the article context: "Rand." is random uniform sampling, "T.C." is Type-Constrained, and "Ours" is Ontology-based Negative Sampling. All four KGE models and all three NS methods end up with at least one kept score, so no extra rows are needed.
+
+**WN18RR**
+- MRR: 0.52 (RotatE+Ours), then 0.51 (ComplEx T.C., ComplEx Ours, RotatE Rand., RotatE T.C.), all tied for 2nd.
+- Hits@1: 0.48 (ComplEx Ours, RotatE Ours), then 0.47 (ComplEx T.C., RotatE Rand., RotatE T.C.).
+- Hits@3: 0.53 (ComplEx T.C., ComplEx Ours, RotatE Rand., RotatE T.C., RotatE Ours).
+- Hits@10: 0.60 (three RotatE rows), then 0.58 (ComplEx T.C., ComplEx Ours).
+
+**FB15k-237**
+- MRR: 0.32 (ComplEx Ours), then 0.31 (TransE Ours, RotatE Ours).
+- Hits@1: 0.23 (TransE Ours, ComplEx Ours), then 0.22 (DistMult Ours, RotatE Ours).
+- Hits@3: 0.35 (TransE Ours, ComplEx Ours, RotatE Ours).
+- Hits@10: 0.50 (RotatE Ours), then 0.49 (TransE Ours, ComplEx Ours).
+
+**Hetionet**
+- MRR: 0.26 (RotatE Ours), 0.25 (ComplEx Ours), 0.24 (ComplEx T.C.).
+- Hits@1: 0.18 (RotatE Ours), 0.17 (ComplEx Ours), 0.16 (ComplEx T.C.).
+- Hits@3: 0.29 (RotatE Ours), then 0.27 (ComplEx T.C., ComplEx Ours).
+- Hits@10: 0.42 (RotatE Ours), 0.41 (ComplEx Ours), 0.40 (ComplEx T.C.).
+
+```json
+{"Configurations":[
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.52"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.51"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.51"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"random uniform sampling","EvaluationSetting":null,"result":"0.51"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.51"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.48"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.48"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.47"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"random uniform sampling","EvaluationSetting":null,"result":"0.47"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.47"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.53"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.53"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"random uniform sampling","EvaluationSetting":null,"result":"0.53"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.53"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.53"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"random uniform sampling","EvaluationSetting":null,"result":"0.60"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.60"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.60"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.58"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"WN18RR","Metric":"Hits@10","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.58"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.32"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"TransE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.31"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.31"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"TransE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.23"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.23"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"DistMult","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.22"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.22"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"TransE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.35"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.35"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.35"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.50"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"TransE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.49"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"FB15k-237","Metric":"Hits@10","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.49"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"MRR","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.26"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"MRR","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.25"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"MRR","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.24"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@1","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.18"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@1","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.17"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@1","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.16"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@3","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.29"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@3","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.27"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@3","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.27"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@10","KGEModel":"RotatE","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.42"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@10","KGEModel":"ComplEx-N3","NSMethod":"Ontology-based Negative Sampling","EvaluationSetting":null,"result":"0.41"},
+{"sourceTable":"Unlabelled table 1","Task":"Link Prediction","Dataset":"Hetionet","Metric":"Hits@10","KGEModel":"ComplEx-N3","NSMethod":"Type-Constrained","EvaluationSetting":null,"result":"0.40"}
+]}
+```
