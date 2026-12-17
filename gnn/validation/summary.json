@@ -1,0 +1,65 @@
+{
+ "articles": 10,
+ "configurations": 238,
+ "per_article": {
+  "G001": 23,
+  "G002": 31,
+  "G003": 16,
+  "G004": 10,
+  "G005": 25,
+  "G006": 22,
+  "G007": 29,
+  "G008": 16,
+  "G009": 30,
+  "G010": 36
+ },
+ "text_check": {
+  "gnn model": {
+   "found": 60,
+   "total": 61,
+   "precision": 98.4
+  },
+  "pooling method": {
+   "found": 102,
+   "total": 106,
+   "precision": 96.2
+  },
+  "dataset": {
+   "found": 65,
+   "total": 65,
+   "precision": 100.0
+  },
+  "training setting": {
+   "found": 20,
+   "total": 26,
+   "precision": 76.9
+  },
+  "misses": {
+   "training setting": [
+    "G001:SGD",
+    "G001:link prediction loss",
+    "G005:entropy regularization",
+    "G005:L2 penalty",
+    "G007:cross-entropy loss",
+    "G009:entropy regularization"
+   ],
+   "pooling method": [
+    "G002:Jumping Knowledge Networks",
+    "G010:SAGPool(G)",
+    "G010:SAGPool(H)",
+    "G010:max pooling"
+   ],
+   "gnn model": [
+    "G010:GraphSAGE"
+   ]
+  }
+ },
+ "judge": {
+  "configurations": 238,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "confirmed_pct": 100.0,
+  "canaries_caught": "10/10",
+  "cost_usd": 0.107
+ }
+}

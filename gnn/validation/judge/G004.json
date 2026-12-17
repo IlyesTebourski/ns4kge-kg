@@ -1,0 +1,280 @@
+{
+ "article": "G004",
+ "model": "openai/gpt-6.2-sol",
+ "effort": "high",
+ "canary_kind": "dataset-swap",
+ "lines": [
+  {
+   "id": 0,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "COLLAB",
+    "metric": "Accuracy",
+    "model": "g-U-Nets",
+    "ns": "Unknown",
+    "val": "82.43%"
+   },
+   "key": [
+    "Graph Classification",
+    "collab",
+    "accuracy",
+    "gunets",
+    "-",
+    "82.43"
+   ],
+   "canary": true,
+   "runs": []
+  },
+  {
+   "id": 1,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "PROTEINS",
+    "metric": "Accuracy",
+    "model": "DGCNN",
+    "ns": "Unknown",
+    "val": "76.26%"
+   },
+   "key": [
+    "Graph Classification",
+    "proteins",
+    "accuracy",
+    "dgcnn",
+    "-",
+    "76.26"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 2,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "COLLAB",
+    "metric": "Accuracy",
+    "model": "g-U-Nets",
+    "ns": "Unknown",
+    "val": "77.56%"
+   },
+   "key": [
+    "Graph Classification",
+    "collab",
+    "accuracy",
+    "gunets",
+    "-",
+    "77.56"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 3,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "PROTEINS",
+    "metric": "Accuracy",
+    "model": "-",
+    "ns": "DiffPool",
+    "val": "76.25%"
+   },
+   "key": [
+    "Graph Classification",
+    "proteins",
+    "accuracy",
+    "-",
+    "diffpool",
+    "76.25"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 4,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "D&D",
+    "metric": "Accuracy",
+    "model": "PSCN",
+    "ns": "Unknown",
+    "val": "76.27%"
+   },
+   "key": [
+    "Graph Classification",
+    "d&d",
+    "accuracy",
+    "patchysan",
+    "-",
+    "76.27"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 5,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "D&D",
+    "metric": "Accuracy",
+    "model": "g-U-Nets",
+    "ns": "Unknown",
+    "val": "82.43%"
+   },
+   "key": [
+    "Graph Classification",
+    "d&d",
+    "accuracy",
+    "gunets",
+    "-",
+    "82.43"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 6,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "COLLAB",
+    "metric": "Accuracy",
+    "model": "-",
+    "ns": "DiffPool-NOLP",
+    "val": "75.58%"
+   },
+   "key": [
+    "Graph Classification",
+    "collab",
+    "accuracy",
+    "-",
+    "diffpoolnolp",
+    "75.58"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 7,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "PROTEINS",
+    "metric": "Accuracy",
+    "model": "g-U-Nets",
+    "ns": "Unknown",
+    "val": "77.68%"
+   },
+   "key": [
+    "Graph Classification",
+    "proteins",
+    "accuracy",
+    "gunets",
+    "-",
+    "77.68"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 8,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "D&D",
+    "metric": "Accuracy",
+    "model": "-",
+    "ns": "DiffPool",
+    "val": "80.64%"
+   },
+   "key": [
+    "Graph Classification",
+    "d&d",
+    "accuracy",
+    "-",
+    "diffpool",
+    "80.64"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 9,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "D&D",
+    "metric": "Accuracy",
+    "model": "-",
+    "ns": "DiffPool-NOLP",
+    "val": "79.98%"
+   },
+   "key": [
+    "Graph Classification",
+    "d&d",
+    "accuracy",
+    "-",
+    "diffpoolnolp",
+    "79.98"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  },
+  {
+   "id": 10,
+   "show": {
+    "task": "Graph Classification",
+    "dataset": "COLLAB",
+    "metric": "Accuracy",
+    "model": "-",
+    "ns": "DiffPool-DET",
+    "val": "82.13%"
+   },
+   "key": [
+    "Graph Classification",
+    "collab",
+    "accuracy",
+    "-",
+    "diffpooldet",
+    "82.13"
+   ],
+   "canary": false,
+   "runs": [
+    "opus-5-5_gnn"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "model_returned": "openai/gpt-6.2-sol",
+   "served_by": "OpenAI",
+   "finish_reason": "stop",
+   "input_tokens": 2686,
+   "output_tokens": 94,
+   "reasoning_tokens": 27,
+   "cost_usd": 0.0076535,
+   "latency_s": 2.27,
+   "text": "[\n  {\n    \"id\": 0,\n    \"verdict\": \"contradicted\",\n    \"exists\": true,\n    \"why\": \"Table 4 reports 82.43% for D&D; g-U-Nets scores 77.56% on COLLAB.\"\n  }\n]"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": 0,
+   "verdict": "contradicted",
+   "exists": true,
+   "why": "Table 4 reports 82.43% for D&D; g-U-Nets scores 77.56% on COLLAB."
+  }
+ ]
+}

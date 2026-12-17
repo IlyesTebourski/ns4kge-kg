@@ -1,0 +1,54 @@
+Table 1 is node clustering, so it is skipped. Only Table 2 (graph classification accuracy) is extracted.
+
+The context names are resolved as follows:
+- "NDP" becomes "Node decimation pooling".
+- "SAGpool" becomes "SAGPool".
+- "WL" is a graph kernel. It goes in KGEModel "WL" with NSMethod "Unknown".
+- "Dense" is a baseline with no pooling. It goes in KGEModel "Dense" with NSMethod "Unknown".
+- "No-pool" goes in KGEModel "Unknown" with NSMethod "No-pool".
+- The pooling-method columns (Graclus, Node decimation pooling, DiffPool, Top-K, SAGPool, MinCutPool) have no stated backbone, so KGEModel is "Unknown".
+
+Top 3 per dataset (higher accuracy is better):
+- **Bench-easy:** MinCutPool 99.0, DiffPool 98.6, No-pool 98.5.
+- **Bench-hard:** MinCutPool 73.8, Node decimation pooling 72.6, DiffPool 69.9.
+- **Mutagenicity:** WL 81.7, MinCutPool 79.9, No-pool 78.0.
+- **Proteins:** MinCutPool 76.5, Node decimation pooling 73.3, DiffPool 72.7.
+- **DD:** MinCutPool 80.8, DiffPool 79.3, WL 78.6.
+- **COLLAB:** MinCutPool 83.4, No-pool 82.1, DiffPool 81.8.
+- **Reddit-Binary:** MinCutPool 91.4, DiffPool 86.8, Node decimation pooling 84.3.
+
+Methods with no kept score get one extra row at their best rank:
+- **Dense:** COLLAB 79.3 ranks 4th, tied with Top-K. That is its best rank; elsewhere it is much lower.
+- **Graclus:** Bench-hard 69.0 ranks 4th. This is its best rank, so it is chosen.
+- **Top-K:** COLLAB 79.3 ranks 4th, tied with Dense.
+- **SAGPool:** Bench-hard 37.7 ranks last and DD 71.5 ranks about 7th. COLLAB 79.2 ranks 6th (after 83.4, 82.1, 81.8, 79.3, 79.3). On Proteins, 70.5 ranks 6th (after 76.5, 73.3, 72.7, 72.6, 71.2). On Mutagenicity, 72.4 ranks 7th. The first 6th-place result in table order is Proteins, so it is chosen.
+
+```json
+{"Configurations":[
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Bench-easy","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"MinCutPool","EvaluationSetting":null,"result":"99.0"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Bench-easy","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"DiffPool","EvaluationSetting":null,"result":"98.6"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Bench-easy","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"No-pool","EvaluationSetting":null,"result":"98.5"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Bench-hard","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"MinCutPool","EvaluationSetting":null,"result":"73.8"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Bench-hard","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"Node decimation pooling","EvaluationSetting":null,"result":"72.6"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Bench-hard","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"DiffPool","EvaluationSetting":null,"result":"69.9"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Mutagenicity","Metric":"Accuracy","KGEModel":"WL","NSMethod":"Unknown","EvaluationSetting":null,"result":"81.7"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Mutagenicity","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"MinCutPool","EvaluationSetting":null,"result":"79.9"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Mutagenicity","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"No-pool","EvaluationSetting":null,"result":"78.0"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Proteins","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"MinCutPool","EvaluationSetting":null,"result":"76.5"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Proteins","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"Node decimation pooling","EvaluationSetting":null,"result":"73.3"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Proteins","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"DiffPool","EvaluationSetting":null,"result":"72.7"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"DD","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"MinCutPool","EvaluationSetting":null,"result":"80.8"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"DD","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"DiffPool","EvaluationSetting":null,"result":"79.3"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"DD","Metric":"Accuracy","KGEModel":"WL","NSMethod":"Unknown","EvaluationSetting":null,"result":"78.6"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"COLLAB","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"MinCutPool","EvaluationSetting":null,"result":"83.4"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"COLLAB","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"No-pool","EvaluationSetting":null,"result":"82.1"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"COLLAB","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"DiffPool","EvaluationSetting":null,"result":"81.8"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Reddit-Binary","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"MinCutPool","EvaluationSetting":null,"result":"91.4"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Reddit-Binary","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"DiffPool","EvaluationSetting":null,"result":"86.8"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Reddit-Binary","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"Node decimation pooling","EvaluationSetting":null,"result":"84.3"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"COLLAB","Metric":"Accuracy","KGEModel":"Dense","NSMethod":"Unknown","EvaluationSetting":null,"result":"79.3"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Bench-hard","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"Graclus","EvaluationSetting":null,"result":"69.0"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"COLLAB","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"Top-K","EvaluationSetting":null,"result":"79.3"},
+{"sourceTable":"Table 2","Task":"Graph Classification","Dataset":"Proteins","Metric":"Accuracy","KGEModel":"Unknown","NSMethod":"SAGPool","EvaluationSetting":null,"result":"70.5"}
+]}
+```

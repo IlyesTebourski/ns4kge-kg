@@ -16,6 +16,10 @@ The V2 release used by the ISWC 2026 poster is tag `v1.0.2-paper` (DOI [10.5281/
 - `reports/v3/` — statistics of the graph and builder report (counts, rejected rows).
 - `corpus/` — selection of the 217 articles: screening decisions, candidates, full-text criteria
   C1–C5 with per-article verdicts, and the scripts.
+- `gnn/` — GNN study (paper, Section 5): ten arXiv graph classification articles (`articles.csv`)
+  processed by Claude Opus 5.5 with prompts adapted to GNNs; raw outputs (`runs/`), text check and
+  judge results (`validation/`), and the 238 confirmed configurations as RDF with the GNN module
+  (`ns4kge_gnn_study.ttl`, conforms to the core and GNN shapes). Not part of the main graph.
 - `links/external_links.ttl` — VoID alignment of the main benchmarks with the knowledge graphs they
   are sampled from.
 - `kg/ns4kge_populated.ttl`, `per_article/`, `provenance/`, `dcat.ttl`, `croissant.json` — V2 graph
